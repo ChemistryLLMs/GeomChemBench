@@ -70,7 +70,7 @@ not attributed to another model, even with `--summary_only`.
 ## Project layout
 
 ```
-ChemBench_3D_2D_final/
+ChemBench_3D_2D/
 ├── README.md
 ├── pyproject.toml, uv.lock, .python-version   ← pinned environment
 ├── Branches/                                  ← the three benchmarks and shared code
