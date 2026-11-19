@@ -1,0 +1,10 @@
+{
+ "model": "chemllm_7b",
+ "conditions": [
+  "bare",
+  "rdkit"
+ ],
+ "reason": "its chat template renders no tools and drops tool messages; the authors document no tool format",
+ "source": "registry",
+ "time": "2026-10-29 19:31:16"
+}

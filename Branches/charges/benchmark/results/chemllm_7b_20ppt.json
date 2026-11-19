@@ -1,0 +1,1677 @@
+{
+  "model": "chemllm_7b",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "charge_sign.test.1",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "7d0d319c41ff5c3c6b3a86ffff4cfb6c2622b5a9abb79282a398d3bbb5a7a7f4",
+      "inference_fingerprint": "b4af46665a1aebf0ddfe7ae5a8276aaa1e741a346631c9778e063cff5d1323db",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.2",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "56bc5903c2a620bad2435cbcfb8a5241ddb995dbbb1dc9c36bc5b76191a31ad6",
+      "inference_fingerprint": "89c1faa2018d781029c2dffaff5cee05322fb2854a4f2dc2cfc943740253ffe8",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.3",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "e038f775dc7999f2df704bbc7bdaffbdb2debd44119448f8937ced7aaf40edad",
+      "inference_fingerprint": "369bdb668d0173889e634ce1282de36b3e9063b5e919caa30e8493e6ee32c423",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.4",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "23af4a157f056e5d95d8d2f39971ee7fb50210517220981a3f6e8172dfdac571",
+      "inference_fingerprint": "6b44c6b1a23b4b4891ecca7b24c1b18c75e2867c97500aff0c5d6be01df8c8a1",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.5",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "a9f3d26c419eeb047e1c7abedbcc2fd94849d2700c427e162290cddce6355d5b",
+      "inference_fingerprint": "13b6e3a605ce21f597303e4b908d6770499da9892647727970ff151806cf3b53",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.6",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "c3dbbb83a06886b9c18b70104bfa5c18f3d5771868fa48a137bd8d723ea51ff6",
+      "inference_fingerprint": "04c274839e3ffab6a18a698cf0d704b46d47d1511187aa5e008e12809095738b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.7",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "cc71dcb2af2cc90e163340df2d2be42eae1cf2c5d466917e5b1479bb4b56fd28",
+      "inference_fingerprint": "b7828c8d21e96c0a520351787e5260cf8e343b8588a4e61d3ee4025397e9444b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.8",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "d72814988a4c5444b591a833225b0184e0bf164089dca963da3610abc3e81ba1",
+      "inference_fingerprint": "e2f3e52494c443d5fd199ad5871687e291c44eb9e7ea5f2a549a21b34feb0706",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.9",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "e88572a924f281780e0ef645d0822d01a46e0dd2c2727015bed81834c2136af2",
+      "inference_fingerprint": "e0fdbfbc77d3b23a718ef19a6578e28bec0c912455606d92d8d754497a33c78d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.10",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "9f2f0cf3e7ff07ae86149b85824d8ac090a1709fe4f74634c5f17e1cbab4dad6",
+      "inference_fingerprint": "e6f2cd9b6fb8fdb49d43918c7d487696576c9e77371d4020b098e5ce098a8524",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.11",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "36d1b4b652158ae852d505826ac509e1f2d4a76445a7e2ef2da72b014cc3a614",
+      "inference_fingerprint": "b6a70bf06be456095d8cca5d47918bb89735e09970d98ce85f3948872f79f6c1",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.12",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "feb6df0f743d208d2896f9b86a0960f69e8e2927e61e719dfad439351faa9af7",
+      "inference_fingerprint": "ac356dc568ec83fdd6706947f9a717aa296ab9b5c74cfd38bdc8b10add7fecad",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.13",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "2885faed30c16caaa568788ea3337fc4aad6937b9fbaa0ad002d2d150f1e75f7",
+      "inference_fingerprint": "f51209ce2fddc9149e3a774cbc361421af78b9cd4b9ddb3bfcef0b1cd5bb97a3",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.14",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "061b6fa48d7a70174f066d2fbb047c0402b3e4aaaa8567815f1f43feac6a337c",
+      "inference_fingerprint": "ddc58f9ccf769b62bd5295fd0b9c1a2407c28c6d2126a3e89a78be48a400cde4",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.15",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "619513607563f5449a9875cd834b8ae256b2e1238631e7217a5f9c1c083d0e76",
+      "inference_fingerprint": "3e22ec8253176b7cc2058c96cb511fe2467129833f27e4836ba9b2497e3f7ffa",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.16",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "eb5dbb3f82cc7327932fc311173d86766bc60e11cf46b1bbd83cfc8f8ef71e04",
+      "inference_fingerprint": "1bdc969f3e71e50c4660c0fb69d71ad1134b35a44f39ade66c82b4f5180e5d37",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.17",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "e612d53726a7eb4c538c1d03f87e145dfb683a1189769b60f145c5c583360cbd",
+      "inference_fingerprint": "beb85b9a2a6a61e288f314c086b1d9ac7fa189dbe8756b7a61c150465e36e846",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.18",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "748449d675d566b54923c9b3437270b9376bd1f8e2a46c87f3583b760f69efc7",
+      "inference_fingerprint": "2b939e3f7e86d031c4aa4f4d83293092c93fddf297eae9d71ba2c7b6b671acba",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.19",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "35d5d7626381c938df30e6de8c614302edd87783b63fd648697d82aab52144a2",
+      "inference_fingerprint": "e0736ddb1a8cbce6f08d5d52a8a757d8e53f0bdb74c3dc1d3a5d3b9a58d79e9d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.20",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "bfa7d6b83f14155e77a10b1e78a26baa6b0963c7610b7d729e4961d6495d7547",
+      "inference_fingerprint": "8c16127f525232a2a6b5a1c59c2d095237d9e6f39b1ad043dd969ba91f98b23d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.1",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "330a52e52764bee49e3ed5b1033db404a86d1fc13450bc8f438963bca48c76b7",
+      "inference_fingerprint": "cf8ca47e29d5f4fb8da3b18e7e30962ad841f05fe0e5b381f086c16e14f5fdf3",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.2",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "1226aac762016744275fa997a83bbbb77f60970eff0257d2936e273a5dcccfc6",
+      "inference_fingerprint": "571a4c8dcd54e43f8762becdc74d050ac2cd32b827b90e62e1fa6d2d5d98e4ab",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.3",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "6d7dc7c0b925935bbbd2e49db96e43c33bd6bffc90bbc0b6e345bf22ab836788",
+      "inference_fingerprint": "484067ad21504fbacbe439df258eea7d518d16d208ac1119ac16ad6fc5d45eaa",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.4",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "c2b0b38ab863f7e17f4e6f5527e5252fdae35279f5e81740c77b3ae479ca73c6",
+      "inference_fingerprint": "b3bf96e34703a6e53a93a5dd583d6389ae89a6c9f1962f5131f055ff5967dfb0",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.5",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "1e95edb4973ad493c5d59213a1096d30c8f60da4873fc353db074e0bcbd93a3d",
+      "inference_fingerprint": "c53a01cd6fb4b399b79623380b4cd9430a1d51eefb0dffa351a7a85b320dc3a8",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.6",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "a3ac19e9c883ad8bd789ce8d23a1ec749cbe5366aa542fdd4e055c88fdfb0bdf",
+      "inference_fingerprint": "f17c78dc82d914af49aba3aaf2ea8fd0f1c5eb5e7cc049444c587f4130078367",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.7",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "08160255db9b805e11568261fd2b580e143b085d6bbb543e85c345d841b800ca",
+      "inference_fingerprint": "3a19183d3bcd4cc132a009bf2292cbc91b56bcd2ae2d78909644f7488e05beb7",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.8",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "7f9e38c7927fa15ab3bcfda3254ea1cd91499546f1204d60f0ccee0790d21dcf",
+      "inference_fingerprint": "9930c800f037d08767eda895f96557b1d994ea240cd174570ec84b431fe58a8d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.9",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "a49d7e8be277a1fd7a129fcfb355f76a5ec79c70af0f39b382a52548ebb9c5ec",
+      "inference_fingerprint": "faced5dc579376fec5556000b32f95783ac341a9ef5a32b098d3efb483086ce0",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.10",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "6fe92bee0ad6ada67fbbed74fd1bbd38d1257a1a608b484e3f96f977b3944235",
+      "inference_fingerprint": "103e69eb36d2b7052d9411c7e477ebf79094c8b95eeeb49e4f4b5f13dc5288b1",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.11",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"",
+      "parsed": "C",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "359b174c9fa2ae4ed9c91a0e6bf9084e1d824426101f33c44ab95171848b9824",
+      "inference_fingerprint": "280507f751222e7247ca8cefb15ec1697455b418938d11d30533b9a9d9987ed6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.12",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "e1e35c722ffbbba24e3070af631e1a4cb876d8c39fbfee8348e3e1ba3b3e6d62",
+      "inference_fingerprint": "52478458a10e84a23467de0a5b7319419b3f789019f5888c07c83402e350ffec",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.13",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "4f212fc710579eb78e5d101193765a17842ada27452e8280694cc357baed17b6",
+      "inference_fingerprint": "bf4b13e662dcb5161f034f7b3f76b8ab0c194bdd3e41a32211e6f7a2c9eea327",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.14",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "17aaf0dd4ef92b23abd144257244590c5cb30937d67082bb28ed387d714f93a0",
+      "inference_fingerprint": "91a3f9855f9a66e161d5386a1bcd68ce8bc5395bbefc82488135dc509557937c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.15",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "ba73d4721edaf1d23e6a7b1f17d366097724d69eba69e0b19b0bfcbc4486e8fa",
+      "inference_fingerprint": "43412cbc9915ac23b9690ab8826d9527a9077a9608d17858e689fde0d58ef995",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.16",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "a5de2b5243a9e5dc9f5b95da7ab72f5e61fbd0cde579c0aee20924479028b4db",
+      "inference_fingerprint": "12198bd81f050119bb72b07d0ace6816ae60d9deab674f214fd1df8acc9747d2",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.17",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "617a154ce0a1a1a33f7ea0b05b4575a55abf1e0e3c356c8a031cba18869edbea",
+      "inference_fingerprint": "ee500786888028bb0a92ed3ba55074524d0d2d05a86429f80a5d39d2c5152d51",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.18",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "3876e6d0303afa976f9648c5395613fc8ddcdcc64c6b48ead8d870e4035b0791",
+      "inference_fingerprint": "5434e07bfb16ee1268acff1f6068ec9c3d3ba9eeb21ca10d57aede4f8bd9edff",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.19",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "bcaa7cfb5d38907650b4f554c8d44a631f58a4d9157446db503cfa66646ee5ad",
+      "inference_fingerprint": "791b792e42086007006b16870c3236a284752ad844f9b8623cd120e93fdbf54d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.20",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "91f41a5733b2c5b338bd238bc2a9dbefecdfa3e7397bc565c7530f323d940611",
+      "inference_fingerprint": "9356e25a7745db65d5e22a4b60acba12eef61619b44770929bba7d73817da19c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.1",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"4\",\"3\",\"2\"]}",
+      "parsed": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "45eb8fbd551be5938ff195ee1a7e352baa567192181b855043c1ecd87ec03f5d",
+      "inference_fingerprint": "0a1ff6d9717a02056cbb484d9177680b27f1fe57ce063482609b0f06aaadea90",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.2",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "376ca4f8d2b96db1a7b6a9265708f918b1ce783f1ba3c536718072868438da9a",
+      "inference_fingerprint": "bdc04b8195ce4f9c16a6f8dfd8e1a91b1dcd8147ac7cd5b8dd0230a087aa76ac",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.3",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"2\",\"1\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "3f88784cf188ebb22505cffcaaff627fe635e8adf6914c00e4f4561cdd4d0731",
+      "inference_fingerprint": "b16ec5d5761896aea8de12116aa66ebd6a81f5220768303a3519dece545c7597",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.4",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"3\",\"1\",\"4\"]}",
+      "parsed": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "0773f6cf5e50f3cd9b43a55733d67f61f89f4f819ce003b32d8d0dacae4d3cdb",
+      "inference_fingerprint": "1715726c7ea5d14ebc67450d1ed6ef5fccded6ccfaa0835e0773592b538eaf63",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.5",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"4\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "e03cd64c5b0c92cd91538ca8e3850226b2e38859694fbbdccaec66b2832739e6",
+      "inference_fingerprint": "2d2587fb01d87a46aebc4f853ad599197124b2b88a1af0a915a54ca093648cd5",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.6",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"2\",\"1\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "264d0accaca7994d2e9aeb74f20debbd39182564070f1023fd47c44e92eaea4c",
+      "inference_fingerprint": "8101ff8b200a56e97eaf502adc277335fa0b7759e641a019a8af4ae9d48e4d04",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.7",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"3\",\"1\",\"4\"]}",
+      "parsed": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "62496698581f45f13b768787e4be65010034531358c1924089be71755112320d",
+      "inference_fingerprint": "0d3347bacee50989f6f7bd5d1415d3ef9bd381af601e941a98a2ba1ce6ccbc9c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.8",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"3\",\"1\",\"4\"]}",
+      "parsed": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "adfd63a8dadeccf6f57cefc7dd924946dff64a23ab38a15002b431de4a43b28c",
+      "inference_fingerprint": "600977d9433004af142076976d20391f194bf6dc6c7ea5ce9f5ec41494ae62ed",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.9",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"1\",\"4\",\"3\"]}",
+      "parsed": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"1\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "1118cf1cac84e41af9a110ebbe57cdfb0082ad8907f636cc185fca816dd28b7f",
+      "inference_fingerprint": "8816d4a940cb97ae237dcae09ce4e065535b6d21c669dd3ffa4bbb79ff168076",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.10",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "45f0a5fc65b9c79e2642da94c630903de1ac5c2535412afd93c5de5138d571c4",
+      "inference_fingerprint": "b7963ba7330f7a7527de7b6f477f9b7fb9b6184df189c48d041f73d93b883d2f",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.11",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "0c755077fa985bf5099b25754f86dc2288c17199df27df1137c1081cceef59e4",
+      "inference_fingerprint": "f0c02ccd3e27e2927a671d1e9bd48c7b3ef030392ea79ddc3ed063c33e7b04e1",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.12",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"3\",\"1\",\"4\"]}",
+      "parsed": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"2\", \"1\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "07de3a641efe0206518f7724ea275cc9930a59edca53bf5ac16158eec7c55e55",
+      "inference_fingerprint": "b4065bcfb1ef1b1bd9ea420f18f0e33d56f0f91c7e88049a3835b8afcec62180",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.13",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "8a1304d7a3b9df8b501383c24510f5d8bb6c192a746b994a368f02afe0e4a823",
+      "inference_fingerprint": "4b0e70377f08669b21938a05d5174b3b8197c1b53f3394847b1ba368043bedbe",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.14",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "b3767788c0e465b6d45f9706e69b6709668e6fc11be52487793a56bcb7867fd2",
+      "inference_fingerprint": "41c7267807606e1ac44aaa422c27540b18ec2aa749c2adf4ba5476a27a81267a",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.15",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"1\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "b6d4e36f3351e11fdc1f8f71057dfa64c149fffe6677e108f58a9b33bf39c826",
+      "inference_fingerprint": "873f59dc96ba966884a6886644c87167571bc3d2d984e000be3e9dd87ff18e13",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.16",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"4\", \"2\", \"1\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "9a39ffab905d17fac54cbc2fe20f6b971855ccbb90b593d6133a49efaedd2a9c",
+      "inference_fingerprint": "bf129c8e27a66114bc169974da3bf36476397ee555377cc92d7988b55e93c604",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.17",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"2\",\"1\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "ground_truth": "[\"1\", \"2\", \"4\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "51ffe3efa101112d5f4c08792a27aabf5d5db3d8077e9393a07c710a21b8d0eb",
+      "inference_fingerprint": "7470195b8173a463c17d1717c13b559dc503c8edfca2243af6b9c6ebdfc1ba72",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.18",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"3\",\"1\",\"4\"]}",
+      "parsed": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "8a5d0bb80e84b43751c52ed3d43644eebc9bdaedf2f1001b68f3905520da8544",
+      "inference_fingerprint": "2fb75cfe4323d6a1961b1545ba43b208dc485d19be3a143e39a6f4bfed330c9b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.19",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\",\"2\",\"1\",\"4\"]}",
+      "parsed": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"3\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "4c3329c214b1f3088f8f066da7eafb1382b0d8676405ada7334108a9f096a67e",
+      "inference_fingerprint": "dea577072c960592084de1321bd35c69778649f1a7bf7330748a36b967692043",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.20",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"4\",\"3\",\"2\"]}",
+      "parsed": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "17fa7f44cde3243bf45351980ebcab94b046388787812026e925700dc491ed86",
+      "inference_fingerprint": "f9ccdaedfdef87662c5b58527a8de1f0eecd5c6e94a3ac12463999e001afaa50",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.1",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "05af279fc8576a832847d73cf4db964199a0702c98bb9278d31119c6c465d592",
+      "inference_fingerprint": "4f309b8ea3a934f6cb3df64945955eb25a692009f97bafa35d34cfaeedac081f",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.2",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\" }",
+      "parsed": "C",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "47ae12dddfd9c87a189d6e36259614a7b4ae72c5d37950fe18434342f9cf7a17",
+      "inference_fingerprint": "60faa2ef32de3cb1ce2e6f1b24c386a31320f34c853661dc06df3549f6b29117",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.3",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "0158ea2b233a0c870dbfa9f87f4ce39f6f4639f565b99b3ed5468733d1d4db58",
+      "inference_fingerprint": "25ae25f0f97e2b9a07410f56b2222993c1dca8830772abeff69ae9165fea0398",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.4",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "423ad20ab7c1f977455f551144925f1616626c91368ef49b99e9a3a317666c3b",
+      "inference_fingerprint": "d04ba2ac3464c60245054dfd42e3172d929b716b14b9fd88b7bd47f860647b70",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.5",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "d398b33fc3752e5265f955d5cc6deff2f28252ac8b6c8acf3bf95272bbdbcdaf",
+      "inference_fingerprint": "f1de765171178d2c380a8ec7776fea1b14b844f4fcd1536be94114e97c90e3d2",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.6",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "67027f67494ae04075954cadcf26871a25da5dfb4fb4ddd89f8744908941edf6",
+      "inference_fingerprint": "fba2c57b89e9cd067f68c1267002c8a4c33ad9d6835e9d9a88ad36eb5c211508",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.7",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "df34d362920b5536974031aabd8fdeedca9c31e1fe3c107fc8a2052a877e4e8e",
+      "inference_fingerprint": "dac21c8c9ce4fa63c19423d7aa8614c5ef4929dfd07c0f556052874e998bf40a",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.8",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\" }",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "c8fcd98c3abe4b818aefe71809c574e6c904a48a78343f918e141a1ecfb485e6",
+      "inference_fingerprint": "360b45e891686ff31f52219581fa947c84fec854460f6821b7024452590ce6ae",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.9",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "c9bf44ed943fced4760927ae03f1623957c81cc199191c0724ae148df7151798",
+      "inference_fingerprint": "a9e598a593d81c3799543b352910c4c1570d02c0622927d9c54b256a7cd02acd",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.10",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "c497dcbeda287f5bcb806a1d6c582c98fcf5b90c97f80f52c26dbf9665389058",
+      "inference_fingerprint": "65465d6421d59d77cece3bb3793f6c20191602347f0e606c669fb3866300192d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.11",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "3853139fcd9704acdc72f0dcefa49f9aa24890679e07b858b1f8863d493af4eb",
+      "inference_fingerprint": "6934902ed029ab36e192330c92abba4db03838a25102b62ab4d3b9351aef186a",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.12",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "d704f141dad0022b7562a70bda721b2be6df0315e490270a99dc0dfab7cb095a",
+      "inference_fingerprint": "16cf68dcbe73939aae934cf865cb5f6a1a3955a56246ac20978fa127969056d3",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.13",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "4556267aa955d1183656d6b882e8d5d8c6eb32428f4f171577f76a3ceff7560a",
+      "inference_fingerprint": "78e4c9a739e57ec7c1c466ae1d94017ba54365bd570b3f54fa60869ce83dd2d3",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.14",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "70fec3e38918ab429e00dca1bf4e500b3dbc5f1cae670cb0c663c6919f9a6ecf",
+      "inference_fingerprint": "caffa46d38401cf0fc32c2d0b042ca75ff53cce3d1acfcff4260ad0bff0fc099",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.15",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "218bf37a1f86fc596b94a90d448ed32d8dbdd4fddd52d755ad69f2b6e620853a",
+      "inference_fingerprint": "ff09212c46c92d1e8d3ce745b9b1030b211cf904c33174fd399592a8b4d7d55c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.16",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "789da2ac4a7fd7fdef321aad0bdd2b5eb2d0cde54e6423cda099bd5f806658b9",
+      "inference_fingerprint": "7a79cc7cc9996bb877e7b563f753ae76c3b54577fc8e9811d152ea40fe9f43a6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.17",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "0c7c8692fea13ea3374a9bdf28e8a4fb1642ecf0fd318cb01c32c96ece2f4980",
+      "inference_fingerprint": "33dd82c5e03a17b873e3bb910e5e72dc7790008a3dfe30c8b9ff48eb6a52e133",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.18",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "bb2b1105f84ef425425c363a624515ea3b8db9d3ff24a9b8229a7e7ca823dde6",
+      "inference_fingerprint": "cbfc530d3ceba34859c88e1b0c518389076ee606078daf9107d521cd921e1319",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.19",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\" }",
+      "parsed": "C",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "9c8cc7aac88d596840e84bc92f3cf2ed66e0ecac898fd0a078ecf570e470c82c",
+      "inference_fingerprint": "3d0afff1fe600a17f7313d18dc45138481d1741003a533240aedba6d5dc08f95",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.20",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\" }",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "chemllm_7b",
+      "sample_fingerprint": "752eb10bbb30c9e9f987c7541f9384f52e56a3dcac9974c0a91a26ead01e767c",
+      "inference_fingerprint": "bf9aac27eeed0db1d50a329d49dfcc48ee3fb9a7d5cb7c12f362b9161a613ad1",
+      "evaluator_version": "charge-evaluator-v4"
+    }
+  ],
+  "summary": {
+    "charge_sign": {
+      "correct": 11,
+      "total": 20,
+      "accuracy": 0.55
+    },
+    "charge_comparison": {
+      "correct": 6,
+      "total": 20,
+      "accuracy": 0.3
+    },
+    "charge_ranking": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0,
+      "mean_kendall_tau": -0.35
+    },
+    "charge_acidic": {
+      "correct": 2,
+      "total": 20,
+      "accuracy": 0.1
+    },
+    "coverage": {
+      "requested": 80,
+      "scored": 80,
+      "api_errors": 0,
+      "parse_failures_counted_incorrect": 0,
+      "low_confidence_parses": 14
+    },
+    "reasoning_enabled": null
+  }
+}

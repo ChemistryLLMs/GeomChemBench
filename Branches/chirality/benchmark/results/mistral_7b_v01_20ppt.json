@@ -1,0 +1,1579 @@
+{
+  "model": "mistral_7b_v01",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "chirality_enantiomer.test.1",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "f5dae3781b9b4a693cee9f1dd8e11b5340fa4ff5263997343c4051eae9b32cdb",
+      "inference_fingerprint": "476fdc1dc305d4ecf035a52af3436b046dfffab2671652d1f36167a8bde1ee64",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.2",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "3198813519240925e9f21c75e28ea44081d1d46c9e9c076591a44732a77fd694",
+      "inference_fingerprint": "ae2216489af8eef331b39d6c454c0ebd4986bd6764bab2233164fa63edda59de",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.3",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "b973e8ddf16f926c3644745c7ac5251727d175e9674ffef272a5c16b5c740026",
+      "inference_fingerprint": "4a6f7b668b3eafd1ce2c6f01b67bd6cf3a34ad19d27ff5a48593340dda3ea6ac",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.4",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "7e944345b78301326b1b39ed1ab6e3bd270c8b5ea5a55d5656cf568221355806",
+      "inference_fingerprint": "ee852ad722d30fb78509f69d4f96f32803312cac33d4d62a746b9f677b9d00a0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.5",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "36c20aa264fe0a5e397d419757a3fabd344dab897fcf0082805eac918bad452d",
+      "inference_fingerprint": "a9a3be5612f5dd596998e72eca99b96d5c89feeb15a575468331c18fc3202a9e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.6",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "d7beccaf1780030cc39eeb2e1681ddee47107b8ae451c6998ec38733253f5f08",
+      "inference_fingerprint": "a73bdfa3f4f5759c60f217b50dc50afce3e1d1897be6b0f98d0f3b8fe30e05a2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.7",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "70284c95dfe2aecac424df74d742abbef501262508b97b49db77d062e25723a4",
+      "inference_fingerprint": "60ccb8c47dec4f8316df15a6c5e7df0973dad57b6071c123b092ab9a15a0c194",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.8",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "904f043b1ab165566d6bf7641364e3fbbc2eff8194162d2a6c5592e49469fb32",
+      "inference_fingerprint": "4cf8f6e7a894d419b6ec7abb58799d88ee5297220c81a7fa3c1bbe0b5b4ee044",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.9",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "da8c0e44b125bce837c41cd275745e5dda0cebae13722ca48ee9321f51deedd6",
+      "inference_fingerprint": "ec47846f0e48bcfe0a0e34aaf0a76e7581a5d29f5cd10a233f5291cc61cb4485",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.10",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "8e58e7fc23ace07ab4be3d81dd3dae5f508fd7530368c68374b3b30993fdeb9d",
+      "inference_fingerprint": "5e658b89ba6402c9fe72dd50601650015ce4d4c4e440a49cdcee51e0f36d33d5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.11",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "ca935e5d1187a9ed9fec85e3866939c3b4b5559d2b24e0a7721ecc9593a3dc55",
+      "inference_fingerprint": "b3942e46a570e4ad5b0f1cdecf2bfeff34b831727e61c69f2f0488078a51fa7c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.12",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "a5532ceabc62ebc927c222048090686ff331c222cee5d6498555eca47aeaaf91",
+      "inference_fingerprint": "b8201530ecd46293a8b9e42b9832842afee3b7a651f379e4a6c585e32e511186",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.13",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "5b362cb0cd2dca9b4f008d985a709e56d7896b2ad75b704355f205766c73c98f",
+      "inference_fingerprint": "682b538a298822c0ead96b45676335a9df90f27d9b7bdbb4d73612a9c2b483f1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.14",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "0e4ddb61dab531b46b69259d7634c2041f30e0a2273a96fc138c63111b328ad4",
+      "inference_fingerprint": "3b65ee9f937619b56955fe9eba6af7479389bb65581f30421c1876d11d6d4431",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.15",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "266427d33b3ea9dcc30e98fdb9db6812137d2ad9251e25fae51ae59484886fcb",
+      "inference_fingerprint": "50151bb07c7ae9ccde9816980c55679ed8dc113f9f5db481c5ffc05946d5011d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.16",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "6b69739b432a1e97e6179b3e2163444b1e4f5b565c90352b3109c40b1c1c4f75",
+      "inference_fingerprint": "df6f1b7c79234c5ff0681669fbd066bff5e2d42a741a45797487fce2f5f0d181",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.17",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "ee250da7bd956e8286ff00347c2ae0d19b60e9f7c0f6c76752a4e239df9b56d8",
+      "inference_fingerprint": "b8f5bcf297e50a37c3310a9a463ffa8e2163c3fcde1ab09276cc1c17c903661c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.18",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "008d987396ce207eb48575592f9aec6f702bcad153eedfe5f8d95acff811b8f3",
+      "inference_fingerprint": "3df73b345ed6e4e28ddd0895c1b28da3ab33d226e927ae5a6c8e1a894b2f44a0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.19",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "e3196aecec07c07e17e991b04418cef7b0d93bddd5e60b49d7a69ad1ce45f9ed",
+      "inference_fingerprint": "ab2cb780f5fddb7e6b295b91d24b2d96e8576d838a46be817b33a6e6def13aa9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.20",
+      "task": "chirality_enantiomer",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "f0741d0c0f1514f86a3b772d3952bdd7467b0e055a1cb657356fb601a9ea9bad",
+      "inference_fingerprint": "f9f438a2a1d1e00e7e211da1fcc75dcaef144fc0486ed695812b8a13b54f890a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "e3a91374302b0cf191ef1020af1c94d2cef94fb3a92d59b46fbda7cc5c0917fb",
+      "inference_fingerprint": "9bfae989b58df571104b68ff30aad8f1dfe0b8d400bf03802c1c4e9efb72ab4e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "c6125230c362e4cb0b10db349d5c2f5bb6c38f0984f08661143d6f5b67999792",
+      "inference_fingerprint": "bd54e61d63d083371b285104c08c35aebf8cd5259a66dc29f2f0c4d0311c5e87",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.3",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "36f1c18912dacd47d91ae60090ebe37c16bff6256cd1749d42ff765718809863",
+      "inference_fingerprint": "ec8603b4171ce1fbd126dda73a2c92d9e98f36fd672fc5a49bb9952ac736877e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.4",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "c09aeaca88241deb675cebc2fe943f7cbbba89d5a2f1e47b34a3b40f3dd6ad3b",
+      "inference_fingerprint": "0e8999d5187201267156e3f1f14e2c3ef54173ac97ef91d58e15c8a2d3633a03",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.5",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "3620b3b0c2f43c7e93b2ab6d07a664730451235692195d4f08c30f9b45d3643b",
+      "inference_fingerprint": "729f792fdd54109478586377ca8671bafa559ae80b8dbd893efe254d4b122aeb",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.6",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "43a8b538f1efaade0066e3e7783165545c78af26cc828ec165821fb90a0ddec2",
+      "inference_fingerprint": "25129b47b963c331eb2ef748e308645e0d2064d77c236697bad091a9f87b4d9f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.7",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "e45469b6a975fbc18352bbc465edd59bc4c8eb2ad5d38ea8ede03597986050d9",
+      "inference_fingerprint": "3a075a29fa23d7187b137f7e46a34a020586157936d2c2acd89f76819de663b0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.8",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "2db42106c86a66819b7d126840ed32fa2e61b0c37c40f891927e9e8123714d4c",
+      "inference_fingerprint": "9447e3eabf7c0babba22cfa3ebbc451233e11ebff4b4624c4c1cab700e9d7781",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.9",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "24b10d24ea5c06d0f025bfffd64206b4af2528acb9746764728a59c9204ab77f",
+      "inference_fingerprint": "3e4c3dd7c2aa413474816ee6a6b05d7d8245b6e1f1eee9441a01eb60e1db0aa4",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.10",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "3877c73fd780adc9c168fa93043988dafd13d2a5e5cdeb77309ae83f633cc26b",
+      "inference_fingerprint": "0d6ebf1e13e1aa263b52d6e9387da8c31d4121b9f2f16df489aaab8e965bd858",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.11",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "781ae389e9bf57ef6551243cac1e766dbf7362a123ea93e534eb80451165e14e",
+      "inference_fingerprint": "1006732db9c7da10fdb270110f468016390d64faeb590dd869429368664d6867",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.12",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "fed49c8de8946da108ea002aa6407b4082e71298b6fe9406ba0ff634978fdadc",
+      "inference_fingerprint": "d8d0d9a409b9160c1b405d4337ac47d92f5f7839f2577bab456f0804d80758d7",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.13",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "38cff33ec8a25f9164444f2139553b74c2db126518ea578203562f55e717b0b5",
+      "inference_fingerprint": "663209493c5c08f3cdebe37802fe988ccbd6d605766648a178314f06d425dce6",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.14",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "712315426cb0de8f0fc243b0e8640e53e436fa47f3f0cb949f12662b4a80c9d7",
+      "inference_fingerprint": "1511dc3533ed6addea901162eb8dbb51620d1deab5da955c90213b9d0f104cda",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.15",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "425e8fef4c54239805b402c7d410d4e659a6e102b3ec9910a64a323c1137bc47",
+      "inference_fingerprint": "011743e040c8662c9a3a8c83eb4ca808f25186223128eeec82fb3d18840cf7e9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.16",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "8651b84583dc9701dc820a47eabd84fe7c8618d1ca49c8388aa0ef3b80cba23c",
+      "inference_fingerprint": "f5e06fe0974cdd58574d48e510d47a82e3e0e706a210cb4254edcf3fa426459c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.17",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "1e0841bcebb01dc01ec7ae1acc5f6fc9732b74337beeb32a7447dbfdae6b3b4d",
+      "inference_fingerprint": "15c91b0d743af13a275c6cc050513fca3e56f61cabfd12b1de1472bb95b7ef2e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.18",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "17cbaca211bb98b02cdf6824d12c4b0d218026673defbc17fba8e1bc0dbcf901",
+      "inference_fingerprint": "6f382929bc1e1977729553e03a0d6599f4a1e99f666554828be317b2fc6fc586",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.19",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "a535493ce6596b2692b89d585eca66a8884ec74932eedaac7c3d9b689ec6b875",
+      "inference_fingerprint": "0ce3003aafa5110c36fd76c9fc0bf8edfaf90830e1dd06a73ef473a090ce80b0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.test.20",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "8421922b5ce29581cd927f6fabe786d6ad76b0dada2cc3fdb0abb49236e47fdf",
+      "inference_fingerprint": "f1bc05acb30f804a87f28d226129e16e30c259f68b7405f9af7bddf1763dfe9e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.1",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[O=C(O)COc1cccc2c1CC[C@@H](CCCOC(c1ccccc1)c1ccccc1)C2]\"}",
+      "parsed": "[O=C(O)COc1cccc2c1CC[C@@H](CCCOC(c1ccccc1)c1ccccc1)C2]",
+      "ground_truth": "O=C(O)COc1cccc2c1CC[C@H](CCCOC(c1ccccc1)c1ccccc1)C2",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "b4eba784b2681caef4cdf65358a9e58143387d8b1c57c6cd0ed8ab131a9788c4",
+      "inference_fingerprint": "4f5b96d2c8215ed19adad28ff4af2d74570200f9b30eedca970c9c2fb6cac39d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.2",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](C(=O)O)[C@@H](NS(=O)(=O)c1ccc(-c2ccc(F)cc2)cc1)C(C)C\"}",
+      "parsed": "[C@H](C(=O)O)[C@@H](NS(=O)(=O)c1ccc(-c2ccc(F)cc2)cc1)C(C)C",
+      "ground_truth": "COC(=O)[C@H](NS(=O)(=O)c1ccc(-c2ccc(F)cc2)cc1)C(C)C",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "1299f0b087ec0522080591b5c9451777cad57d5929d042eeac7791508534d56c",
+      "inference_fingerprint": "cdd1ff824ca3acab8fe7984aef0705086f2ee6932aaf6f83d381d58f8a6889cd",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.3",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H]1O[C@H](O[C@H]2[C@H](O[C@H]3O[C@@H](CO)[C@@H](O)[C@H](S(=O)(=O)[O-])[C@H]3O)[C@H](CO)OC[C@H]2O)[C@H](O)[C@H](O)[C@H]1O.[Na+]\"}",
+      "parsed": "[C@H]1O[C@H](O[C@H]2[C@H](O[C@H]3O[C@@H](CO)[C@@H](O)[C@H](S(=O)(=O)[O-])[C@H]3O)[C@H](CO)OC[C@H]2O)[C@H](O)[C@H](O)[C@H]1O.[Na+]",
+      "ground_truth": "C[C@H]1O[C@@H](O[C@@H]2[C@@H](O[C@@H]3O[C@H](CO)[C@H](O)[C@@H](S(=O)(=O)[O-])[C@@H]3O)[C@@H](CO)OC[C@@H]2O)[C@@H](O)[C@@H](O)[C@@H]1O.[Na+]",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "fcc1af8095ddbbc5c8b73ba97524491d8d3a3185f1d165f0ef8a199513125f07",
+      "inference_fingerprint": "1497b663b7094bc5fa97728b1887b385d95fe5145cc0d0dba270882520f8938d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.4",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[N@C](C(=O)O)Cc2cc(O)c(O)cc21\"}",
+      "parsed": "[N@C](C(=O)O)Cc2cc(O)c(O)cc21",
+      "ground_truth": "NC[C@@H]1OCc2cc(O)c(O)cc21",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "7d29df503f18c8587d8d9ce05bd6259fcaecb0e4e76d05bab6f49b8793956960",
+      "inference_fingerprint": "fdeadbeffd1568ca2251d28c820400c3da8d2972e8a64a15a14053d30b2b8995",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.5",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](C(=O)N[C@@H]1[C@H](O[C@H](C)C(=O)N[C@H](C)C(=O)N[C@@H](CCC(=O)O)C(N)=O)[C@@H]([C@H](COC(C)=O)OC(C)=O)O[C@@H]1O\"}",
+      "parsed": "[C@H](C(=O)N[C@@H]1[C@H](O[C@H](C)C(=O)N[C@H](C)C(=O)N[C@@H](CCC(=O)O)C(N)=O)[C@@H]([C@H](COC(C)=O)OC(C)=O)O[C@@H]1O",
+      "ground_truth": "CC(=O)N[C@H]1[C@@H](O[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@H](CCC(=O)O)C(N)=O)[C@H]([C@@H](COC(C)=O)OC(C)=O)O[C@H]1O",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "2dd8c61377fefa0d1b2dc038542ac86ae7bdc08420ac1b47895a5901b2ece7fe",
+      "inference_fingerprint": "ce59071ffb4b437915e1434988337f630d91413f535a38fecd626ee9188fa5ce",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.6",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H]1[C@H](O)[C@](CO)(CCc4ccccc4)C[C@H]4[C@H](C2)N(CC2CC2)CC[C@]341\"}",
+      "parsed": "[C@H]1[C@H](O)[C@](CO)(CCc4ccccc4)C[C@H]4[C@H](C2)N(CC2CC2)CC[C@]341",
+      "ground_truth": "COc1ccc2c3c1O[C@@H]1[C@@H](O)[C@@](CO)(CCc4ccccc4)C[C@@H]4[C@@H](C2)N(CC2CC2)CC[C@@]341",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "8a7f96dbb6d968ebea401e0b0b27d8d70e62c893873f6a1110708848611d3e5c",
+      "inference_fingerprint": "2c5514a622a53939a73d7d23f7722f7d618ff21dc9bcbdda2b1e99c66b5a37be",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.7",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](C)CC(=O)Nc1cc(N(C)C)c2c(c1O)C(=O)C1=C(O)[C@@]3(O)C(O)=C(C(N)=O)C(=O)[C@H](N(C)C)[C@@H]3C[C@H]1C2\"}",
+      "parsed": "[C@H](C)CC(=O)Nc1cc(N(C)C)c2c(c1O)C(=O)C1=C(O)[C@@]3(O)C(O)=C(C(N)=O)C(=O)[C@H](N(C)C)[C@@H]3C[C@H]1C2",
+      "ground_truth": "CN(C)CC(=O)Nc1cc(N(C)C)c2c(c1O)C(=O)C1=C(O)[C@]3(O)C(O)=C(C(N)=O)C(=O)[C@@H](N(C)C)[C@H]3C[C@@H]1C2",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "29c2835c8e6997b03f06fe6c866f66e9fa77a5948c3e71a0d2ef0f0df6fca9bd",
+      "inference_fingerprint": "4e9a2349755b05dd2530bb49bfab2f5664c1de88c4a5f781e54b99ee31c73a5a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.8",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](NC(=O)[C@@H](C)CC(=O)[C@@H](N)CC(C)C)C(C)C\"}",
+      "parsed": "[C@H](NC(=O)[C@@H](C)CC(=O)[C@@H](N)CC(C)C)C(C)C",
+      "ground_truth": "CC(C)CCNC(=O)[C@@H](NC(=O)[C@H](C)CC(=O)[C@H](N)CC(C)C)C(C)C",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "08bb7fac60be6ffaa5befb1087c97a7f1261042340ea8dbf1887483ed58baa0a",
+      "inference_fingerprint": "115ee42a578fc2893f9c0cec4cfccc09f510e824be354f347d1e4d96aebd8919",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.9",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](C(=O)[O-])N2C(=O)C(=CC(=O)[O-])[C@@H]2S1(=O)=O.[Na+].[Na+]\"}",
+      "parsed": "[C@H](C(=O)[O-])N2C(=O)C(=CC(=O)[O-])[C@@H]2S1(=O)=O.[Na+].[Na+]",
+      "ground_truth": "C[C@@]1(COC(=O)CCl)[C@H](C(=O)[O-])N2C(=O)C(=CC(=O)[O-])[C@H]2S1(=O)=O.[Na+].[Na+]",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "1012a8ced5865f9675f7f06421e02d4840795e79493fee931e32612a29d67042",
+      "inference_fingerprint": "7b067e723dafec4170f5c986091b969d5fb9f78f50498671d2af17c8a8f9efe4",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.10",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](C(=O)O)[C@H]1CCn2c1nc1c2C(=O)C(C)=C(NC(C)=O)C1=O\"}",
+      "parsed": "[C@H](C(=O)O)[C@H]1CCn2c1nc1c2C(=O)C(C)=C(NC(C)=O)C1=O",
+      "ground_truth": "CCCCC(=O)O[C@@H]1CCn2c1nc1c2C(=O)C(C)=C(NC(C)=O)C1=O",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "ff87f9b716ac237ee90c5b75be5c3fabd7b6a63afccba57b6f1b1cd1f61f4177",
+      "inference_fingerprint": "a6c742f36d090e6d1676f5e3f6d0e6cfdeb4c55a5463e64ff4f9a8ebedacfa40",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.11",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[O=C(O)CCCC=C1C[C@@H]2C[C@@H](O)[C@H](C=NNC(=O)Nc3cccc(Cl)c3)[C@@H]2C1\"}",
+      "parsed": "[O=C(O)CCCC=C1C[C@@H]2C[C@@H](O)[C@H](C=NNC(=O)Nc3cccc(Cl)c3)[C@@H]2C1",
+      "ground_truth": "O=C(O)CCCC=C1C[C@H]2C[C@H](O)[C@@H](C=NNC(=O)Nc3cccc(Cl)c3)[C@H]2C1",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "ce09527ef1eff6ad8b11cb1cf9c38042cbcbfba344baa2165431e7337757ae08",
+      "inference_fingerprint": "c03d29ebe21a5ad286f7fec39543d99273f24ca38d8c02a08680b2293f243c72",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.12",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H]12CC[C@@H](O)C[C@H]1CC[C@@H]1[C@H]2CC[C@]2(C)C(=O)CC[C@H]12\"}",
+      "parsed": "[C@H]12CC[C@@H](O)C[C@H]1CC[C@@H]1[C@H]2CC[C@]2(C)C(=O)CC[C@H]12",
+      "ground_truth": "C[C@@]12CC[C@H](O)C[C@@H]1CC[C@H]1[C@@H]2CC[C@@]2(C)C(=O)CC[C@@H]12",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "7b1998da0fcec564c6c74ca0917ffff3ef81d23854fca74392f9bd50c91bfc9f",
+      "inference_fingerprint": "d6cfe6e0e8c2d32e7ea6259b285c1da0c6d586a4ba696b49642b7711b4ad21a4",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.13",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](Cc1ccccc1)(C(=O)O)N[C@H](Cc1ccccc1)C(=O)CCC(=O)N1CCC[C@@H]1C(=O)O\"}",
+      "parsed": "[C@H](Cc1ccccc1)(C(=O)O)N[C@H](Cc1ccccc1)C(=O)CCC(=O)N1CCC[C@@H]1C(=O)O",
+      "ground_truth": "CCCCOC(=O)N[C@@H](Cc1ccccc1)C(=O)CCC(=O)N1CCC[C@H]1C(=O)O",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "6518ac892ed14697ce1556f8878993c46b48b6caab347b75249765f1a6f079b3",
+      "inference_fingerprint": "1bb7d8d07457b04a0330ebf05c1bb4fe3f0aff224ea980a93de0fea5f66e36e0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.14",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](C(C)N(CC[C@@]1(c2ccccc2Cl)C[C@H]2CCCCN2C1=O)C(C)C\"}",
+      "parsed": "[C@H](C(C)N(CC[C@@]1(c2ccccc2Cl)C[C@H]2CCCCN2C1=O)C(C)C",
+      "ground_truth": "CC(C)N(CC[C@]1(c2ccccc2Cl)C[C@@H]2CCCCN2C1=O)C(C)C",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "2eefee6abee5816079f8d9f5881e35023f43fc0d2bf1b289029355a139a254eb",
+      "inference_fingerprint": "2908d22445edd811e5fedd477861a847710346d09bb0ea79752f5ff0fdb8b0a1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.15",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[N@C](CC(=CC=Cc1ccccc1)C(=O)O)C(=O)O\"}",
+      "parsed": "[N@C](CC(=CC=Cc1ccccc1)C(=O)O)C(=O)O",
+      "ground_truth": "N[C@H](CC(=CC=Cc1ccccc1)C(=O)O)C(=O)O",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "a9f660d5868976fdf8c3e261f55907de2c7de6a8417705eb2b5555e2306c9164",
+      "inference_fingerprint": "8d2759fd7ba828703d57746a415fc7c41b11da343f4bcf87f780a5f7a7c6990c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.16",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](Cc1ccc(OCc2ccccc2)cc1)NCCCc1ccccc1\"}",
+      "parsed": "[C@H](Cc1ccc(OCc2ccccc2)cc1)NCCCc1ccccc1",
+      "ground_truth": "C[C@@H](Cc1ccc(OCc2ccccc2)cc1)NCCCc1ccccc1",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "912e5cc2d4510b30a97190d21b6bb80b27c2cb96a791f34624a5961f232388af",
+      "inference_fingerprint": "7fc781303596b998bb5fd9a2196a4f7b119355e8c8afa5c4c1f3e2ba13bf1218",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.17",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C(C(=O)O)C",
+      "parsed": null,
+      "ground_truth": "COc1cc(C[C@H]2c3cc(O)c(O)cc3CCN2Cc2ccc([N+](=O)[O-])cc2)cc(OC)c1OC",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "4755b908e33bb85409650c7dd0f674fa755173a0650108016f5b7a50b2697519",
+      "inference_fingerprint": "2d0c5eade47cee523381f26cb16da49620f174494e1f5eaccd07f8ac7168de27",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.18",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H](C[C@H](NC(=O)Nc2ccc3c(CNC4CCCC4)cn(Cc4ccc(F)cc4)c3c2)C(=O)N[C@@H](CCCN=C(N)N)C(=O)NCc2ccccc2)cc1\"}",
+      "parsed": "[C@H](C[C@H](NC(=O)Nc2ccc3c(CNC4CCCC4)cn(Cc4ccc(F)cc4)c3c2)C(=O)N[C@@H](CCCN=C(N)N)C(=O)NCc2ccccc2)cc1",
+      "ground_truth": "COc1ccc(C[C@@H](NC(=O)Nc2ccc3c(CNC4CCCC4)cn(Cc4ccc(F)cc4)c3c2)C(=O)N[C@H](CCCN=C(N)N)C(=O)NCc2ccccc2)cc1",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "b724cc91847e227707c21702b4d0f55e8e26d4f2be528219aad2637796e0805b",
+      "inference_fingerprint": "b760bc479b0ad7634af235eee95e19e8df62f86b18754c70c0e9c2f6609ed7c0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.19",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[O=C1CCCN1CCN([C@]1(C(=O)O)C[C@@H]1c1ccccc1)S(=O)(=O)c1ccc(-c2ccncc2)cc1]\"}",
+      "parsed": "[O=C1CCCN1CCN([C@]1(C(=O)O)C[C@@H]1c1ccccc1)S(=O)(=O)c1ccc(-c2ccncc2)cc1]",
+      "ground_truth": "O=C1CCCN1CCN([C@@]1(C(=O)O)C[C@H]1c1ccccc1)S(=O)(=O)c1ccc(-c2ccncc2)cc1",
+      "score": {
+        "correct": false,
+        "valid_smiles": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "f12980ba6db0904a166b61bd6f002abece362a28b2bdaeca042b9ba4e11a5dca",
+      "inference_fingerprint": "afaa3644caffaa386864488c73c11f0cbfd3f47c540b8346e17f1fd9aab8243d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_convert.test.20",
+      "task": "chirality_convert",
+      "raw_response": "{\"smiles\": \"[C@H]2C3=C(O)C[C@H](c4ccccc4)CC3=NC(C)=C2C(=O)OCC(C)C\"}",
+      "parsed": "[C@H]2C3=C(O)C[C@H](c4ccccc4)CC3=NC(C)=C2C(=O)OCC(C)C",
+      "ground_truth": "COc1ccc([C@H]2C3=C(O)C[C@@H](c4ccccc4)CC3=NC(C)=C2C(=O)OCC(C)C)cc1OC",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "a6c190fe0ec83dc618bbf819c53fd0e2e6a6421854e497c8884b45fd46b3a2c5",
+      "inference_fingerprint": "846d31583f8cf0975a9a99ff262b5e06efea7e133f66134d5bb45705d5110762",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.1",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "12",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "1ecc317313f57c7b7a28536746969e9fca69b145110ee8f24d9b035014a7a49a",
+      "inference_fingerprint": "da735308b094b5ceedf36129342df2b91dd08004f62168b2dbe8b89ecde45182",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.2",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "4",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "34ddc1aa99b8e090556aafc33560f6478dfac53d78c45d13f738e85e8c094ad9",
+      "inference_fingerprint": "54139f1c3679af1262dc43f7ea665c3b27cb05d7ba761c58e0e034ff18e0af7a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.3",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "20",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "2132e1dea0845b176ccc71880294e87dfdc3dfc542ba62e3d1cbd36cf57980c8",
+      "inference_fingerprint": "e8f3c7024d4f2842c5879072fe80504ea52a93e863335171fb47d6fbf51d658f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.4",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "12",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "cb2da4638c0e998a9d063aa1bc3d5e9a3ab70c3f4d8cc83d599336f37f4607a8",
+      "inference_fingerprint": "ed9b052541af49c6301a2c50d13d209f4f608a3f3f76a116b77f14883007e7df",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.5",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "3",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "bb79658148e0bb4a42e3b53a7d925f69e09a06bb6c629481dda57150b29d6b5a",
+      "inference_fingerprint": "59a71c851f9301a781000bf6fc83e81ff89e555ec3bd1b397ae8e8b58f1848ea",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.6",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "2",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "6b8a09630ef0f1d11884193d5049f8ef30459052e54ef0ce07b3c734624abb66",
+      "inference_fingerprint": "7827b4421e5528989e4bd92ebb5cdb04e85da14108f23798c6e9a2dae1970d80",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.7",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 2}",
+      "parsed": "2",
+      "ground_truth": "1",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "988a5f13a6a29532c334b946b7ee50ea9b01dd0c4b6b1ff57fe9afc5ce0dc43c",
+      "inference_fingerprint": "eccb2c49d72edf0c49409c6e83a03ef3249722b6ac7081cce6a2eef6ef1c7879",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.8",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "1",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "3c39564a6680bd7274e28ccc7af8ff404ce3ba58c1a1e1c178a25bcab1d9d2de",
+      "inference_fingerprint": "6283072b6af6f05ad18c27dd49dadbf792d2960398cb627357defdd2b6a4f200",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.9",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "7",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "62343862351a4d2efbf6cb5c3ef97c4259849472dd5a1ed322bb85bc683e4165",
+      "inference_fingerprint": "3837d05ee4484716d7d7db85276b792a86cc27bc4ae359bd1e01d54aa9c884b4",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.10",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "4",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "595d262552b09b2f1fbaa1581c587d3eb51a69241f9265ca8d36382fbda34dd0",
+      "inference_fingerprint": "a1a6cd38c8579816874aa6b93c522c05944f876b59b312d1a51709f31f050b55",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.11",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 2}",
+      "parsed": "2",
+      "ground_truth": "1",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "dd23c853c7059ae5eb24e9abcd49f20a264b8a530ea76ccc255450a837ce1d6b",
+      "inference_fingerprint": "41e0c5bf213222bf0ec1ed90e01b9d63957b701b75a259c42b4cdf6fb1e88855",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.12",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "1",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "0142e087746ba0f51726fd26dae4725f830776c16d736d77cf0f4b3f4bdc0b18",
+      "inference_fingerprint": "fcf6ad4f35ea4883227220ac8cdb759fd497b05752bfcfc300b2b241c9d989f0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.13",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "6",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "fe03c648f2897e7132e48b75aa685430b847d8e590bba0ab5dc1c14bca820b0f",
+      "inference_fingerprint": "71f3f7476995863a841767a5c022ed0febdba7c8644ab36bf5c67e5fd108ddfa",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.14",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "20",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "0996917dae86200499132e3ecf2d9909242f6043f99911f834fe1bfce8191ce8",
+      "inference_fingerprint": "f56cda74ddf7d901bd414735b8122634eb61dba00b80cfc52f0f67e81d3af70d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.15",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "2",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "f04e0d30922bb4bc6ab79fb397aedfa9e713bd4bdfab08d701da7324726c2629",
+      "inference_fingerprint": "5e162a6d771a7c36e51fd9d50c5bee1995156151f91bc6b29fe0f4983ccbf6c2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.16",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "6",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "d77e376517a4ce13816dc7ff5eee5a072d89170bf69c00595031392fd4bed3a9",
+      "inference_fingerprint": "29f93f0c4a3cb3f3c73835c939363ad358d5f72f2ba631211e876e6d212ae5b9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.17",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "7",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "ca39bce2af2374651ef1a950ab27f1e57a56b161dd5d05a2704a0519d7e79fd4",
+      "inference_fingerprint": "1d8a8d942c7a36877f2d68910ff6585bda9bb2593fb07e64912ef6b08403595c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.18",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 3}",
+      "parsed": "3",
+      "ground_truth": "3",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "d8f7844b836493ba19e51a76379e6dc78e71ea09ac8f957a6ce9f67330da9c78",
+      "inference_fingerprint": "b44a32204bc87b6053f76b72b40ad60a90c471d1379d6bfdc3ad005d645a2130",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.19",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "10",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "db484e05cf1816dbc4c0e4552ce1b07f9d76afd9adc47761920988a8858cf446",
+      "inference_fingerprint": "79f8ef5bcdfddcc514b06fb84377bf89bc7a47b8324fa11bccc1ebc315fde4df",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_count.test.20",
+      "task": "chirality_count",
+      "raw_response": "{\"count\": 1}",
+      "parsed": "1",
+      "ground_truth": "13",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_7b_v01",
+      "sample_fingerprint": "adddb56eea1c2692c60413036aa3431030859318d2cc5b213cec050fdc543e69",
+      "inference_fingerprint": "d0ffbf1751b1eb848a46300e326a18f4f0645118aead2b6374f0081175e42e27",
+      "evaluator_version": "chirality-evaluator-v4"
+    }
+  ],
+  "summary": {
+    "chirality_enantiomer": {
+      "correct": 12,
+      "total": 20,
+      "accuracy": 0.6
+    },
+    "chirality_rs": {
+      "correct": 9,
+      "total": 20,
+      "accuracy": 0.45
+    },
+    "chirality_convert": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0,
+      "valid_smiles": 9,
+      "pct_valid_smiles": 0.45
+    },
+    "chirality_count": {
+      "correct": 3,
+      "total": 20,
+      "accuracy": 0.15
+    },
+    "corrections_used": 1,
+    "coverage": {
+      "requested": 80,
+      "scored": 80,
+      "api_errors": 0,
+      "parse_failures_counted_incorrect": 1,
+      "low_confidence_parses": 0
+    },
+    "reasoning_enabled": null
+  }
+}

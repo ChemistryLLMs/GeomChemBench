@@ -1,0 +1,71 @@
+{
+  "model": "openrouter/openai/gpt-oss-120b",
+  "results": [
+    {
+      "sample_id": "tautomer_enum.test.1",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\n  \"smiles\": [\n    \"O=C1C=C(C=CN1C)C\",\n    \"Oc1c(C)cn(C)c1\"\n  ]\n}",
+      "parsed": "O=C1C=C(C=CN1C)C\nOc1c(C)cn(C)c1",
+      "ground_truth": "O=C1C=C(C=CN1C)C.CC=1C=CN(C)C(=O)C=1",
+      "score": {
+        "jaccard": 0.3333,
+        "sorensen": 0.5
+      },
+      "error": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.2",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\n  \"smiles\": [\n    \"ON=C3C=C2C4CCC1C=C(O)CCC1(C)C4(CCC2(C)C3(O))\",\n    \"NC(=O)C3C=C2C4CCC1C=C(O)CCC1(C)C4(CCC2(C)C3(O))\"\n  ]\n}",
+      "parsed": "ON=C3C=C2C4CCC1C=C(O)CCC1(C)C4(CCC2(C)C3(O))\nNC(=O)C3C=C2C4CCC1C=C(O)CCC1(C)C4(CCC2(C)C3(O))",
+      "ground_truth": "ON=C3C=C2C4CCC1C=C(O)CCC1(C)C4(CCC2(C)C3(O)).O=C1CCC4(C)(C(C1)CCC3C2=CC(=NO)C(O)C2(C)CCC34).ON=C3C=C2C4CCC1CC(O)=CCC1(C)C4(CCC2(C)C3(O))",
+      "score": {
+        "jaccard": 0.25,
+        "sorensen": 0.4
+      },
+      "error": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.3",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\n  \"smiles\": [\n    \"FC1C(OC(C(O)C(O)CO)C(N=C(O)C)C1(O))=C(O)O\",\n    \"FC1C(OC(C(O)C(O)CO)C(N=C(O)C)C1(O))=C(O)O\",\n    \"FC1C(OC(C(O)C(O)C=O)C(N=C(O)C)C1(O))=C2\"\n  ]\n}",
+      "parsed": "FC1C(OC(C(O)C(O)CO)C(N=C(O)C)C1(O))=C(O)O\nFC1C(OC(C(O)C(O)CO)C(N=C(O)C)C1(O))=C(O)O\nFC1C(OC(C(O)C(O)C=O)C(N=C(O)C)C1(O))=C2",
+      "ground_truth": "FC1C(OC(C(O)C(O)CO)C(N=C(O)C)C1(O))=C(O)O.O=C(O)C1OC(C(O)C(O)CO)C(N=C(O)C)C(O)C1(F).FC1C(OC(C(O)C(O)CO)C(NC(O)=C)C1(O))=C(O)O.O=C(NC1C(O)C(F)C(OC1(C(O)C(O)CO))=C(O)O)C.O=C(O)C1OC(C(O)C(O)CO)C(NC(O)=C)C(O)C1(F).CC(=O)NC1C(O)C(F)C(OC1C(O)C(O)CO)C(O)=O.O=C(O)C1OC(C(O)C(O)CO)C(NC(=O)C)C(O)C1(F)",
+      "score": {
+        "jaccard": 0.125,
+        "sorensen": 0.2222
+      },
+      "error": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.4",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\n  \"smiles\": [\n    \"O=C(C=2C=C(C=1C=CC=C3C=1C=2CC3)Br)C\",\n    \"OC(=C(C=2C=C(C=1C=CC=C3C=1C=2CC3)Br)C)\"\n  ]\n}",
+      "parsed": "O=C(C=2C=C(C=1C=CC=C3C=1C=2CC3)Br)C\nOC(=C(C=2C=C(C=1C=CC=C3C=1C=2CC3)Br)C)",
+      "ground_truth": "CC(=O)C=1C=C(C=3C=CC=C2CCC=1C2=3)Br.OC(=C)C=2C=C(C=1C=CC=C3C=1C=2CC3)Br.O=C(C=2C=C(C=1C=CC=C3C=1C=2CC3)Br)C",
+      "score": {
+        "jaccard": 0.25,
+        "sorensen": 0.4
+      },
+      "error": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.5",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\n  \"smiles\": [\n    \"O=C1C=CC(C=C1)C=C(N=NC(N)S)CC\"\n  ]\n}",
+      "parsed": "O=C1C=CC(C=C1)C=C(N=NC(N)S)CC",
+      "ground_truth": "O=C1C=CC(C=C(N=NC(N)S)CC)=CC1.OC1=CC=C(C=C1)C=C(N=NC(N)S)CC.O=C1C=CC(C=C1)C=C(N=NC(N)S)CC",
+      "score": {
+        "jaccard": 0.3333,
+        "sorensen": 0.5
+      },
+      "error": false
+    }
+  ],
+  "summary": {
+    "tautomer_enumeration": {
+      "avg_jaccard": 0.2583,
+      "n": 5
+    }
+  }
+}

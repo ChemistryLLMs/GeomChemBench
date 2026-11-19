@@ -1,0 +1,10 @@
+{
+ "model": "llasmol_mistral_7b",
+ "conditions": [
+  "bare",
+  "rdkit"
+ ],
+ "reason": "tuned from a pretrained model on SMolInstruct only; its chat template has user and assistant turns, no tool format",
+ "source": "registry",
+ "time": "2026-10-29 18:21:25"
+}

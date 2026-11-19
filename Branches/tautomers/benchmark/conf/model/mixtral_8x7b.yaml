@@ -1,0 +1,5 @@
+name: mixtral_8x7b
+name_safe: mixtral_8x7b
+# The chat template raises on a system role: send the system prompt as the
+# opening paragraph of the user message (benchmark_client.TaskClient).
+merge_system_into_user: true

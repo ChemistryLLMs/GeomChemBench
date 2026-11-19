@@ -1,0 +1,5 @@
+name: yi_34b
+name_safe: yi_34b
+# Served with its native 4096-token context: each answer budget is cut to
+# what the prompt leaves, or the 4096-token enumeration budget is refused.
+max_context: 4096

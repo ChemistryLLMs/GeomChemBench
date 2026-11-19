@@ -1,0 +1,3821 @@
+{
+  "model": "openai/gpt-5.6-luna",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "chirality_rs.rewrite.1.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "cf0d9f209fb5662e9394eba166ea30e185ed8cff91a94dfc327c82c61fadfe1a",
+      "inference_fingerprint": "2a8ac2ce5a0017ef7b18fd7487243d9d876ad0a0cfba3bce5be1c586c026b954",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.1.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "7de4ecf8dbeedd18e19e3743fc712761c1d04e1c730ea576b8fa60178d34857b",
+      "inference_fingerprint": "e6454743fb53c6c3a76bf50410c6ac38742df9dc9a74c550a1d952f2a7a43ffa",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.1.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "740adce56218d359727d499cfc41b6dc625f20f26e585c707ca42b68b3e91af2",
+      "inference_fingerprint": "d6712b17ca2643e0765ea1026e6e323d13ccd0edd7390c7a15bba575ed1dec51",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.1.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "3152f16c2e0aac683d572418d5bc4fb78f8eff6bbac65abb6d28d818732cbdb0",
+      "inference_fingerprint": "55fbb11c61f1b79c147c0bb1705e628ac1f07445cae4bb638fa5494e1a90da1e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.1.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "b3c801024d00590a1d4ac7a525e92406a55d044a001c8db9e3242435aa889e2c",
+      "inference_fingerprint": "55f7047d271fb2b676b45dc1003e41da946251abe56ca72135ec3f9a14480e00",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.4.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "74bc7f550543523fbbf4c0659680a3f7bc3c57a4b5cb5986a1a117056b031611",
+      "inference_fingerprint": "a4cee60d2c48f6262016a2cedbb7c9367111ffa7b6c1e9dc0a3eaf9da8ffc759",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.4.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "9f97fd537c9bed36d88bca58d1a9f8b7dfa83daa21e1013e0bdeabbbe631b450",
+      "inference_fingerprint": "4779076b8dddbc7a4f17773fed2b3db25ce28b956060f3a68bc761a000c37a2e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.4.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ac00f09d6269f7d3b706c0c866646ced09cc2045bdb3240804afe6c16aa84b8c",
+      "inference_fingerprint": "31ee4ad5b2d59eaf77a40cd0320d6734beff0ba598b53d5af42baf03a9ef72b2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.4.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ce4d9690e19c9db195186beeffa7bcd89bec6ba9a0d7c3139d17aca0009dc849",
+      "inference_fingerprint": "67b4d8d3dcfea27b5270e1e03154eed726a5ae749848a08bbf6c14a7ac15a8a5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.4.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e18039949ac3003ed40dd6ee5108cae0899d7b584648b3b6f0626b118c523e84",
+      "inference_fingerprint": "c78b2d46793651c30073638763555ee01ed70e957b13b9061fc1a48c468c2283",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.5.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "10e1b86aa5126211be5a7f3087005e81197a18595441033c455f710f0e7c16a8",
+      "inference_fingerprint": "1389d7ae0013952c7074a0e23d53c432e5803c44a389ed7eff4590ab6e8a7f5f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.5.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4c9b5ce85d7d7a503a873b92719dbcf191ca10842c9bde3b0aee7a7d376468b3",
+      "inference_fingerprint": "38e6b57a0c69fb099e185a810d7070625fa139c84453abb3e62ce8ccd0034a55",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.5.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "7d6b5a484bdb84be4bcf72bb0b80ce8ea33f8a3b101f62d53207935ba4c6d53f",
+      "inference_fingerprint": "593e4b81449b67aeabb618b35df52ed5eef052739213f46c3342dba355f24c9d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.5.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d33573ce9358930a3df1f390d26bbe12c8d9d020a652438c54461792c53bf45a",
+      "inference_fingerprint": "4d1bae1a1bb9c4fbae32b66a07e1fa541843403e6b0459533c009bd9f8830f35",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.5.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d0247b491e73c8c427a3121d6600959cbdce85c472b19f5191a98fd2b798d74e",
+      "inference_fingerprint": "5e9bce6449986192282b75ec4a99aad67e9a0e82dedc744f0dc6ec58b0f5873f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.6.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "3197d3152d3730b16af8e0ba68fa9bbe26dd9dd73aff0d920883b980d1b91949",
+      "inference_fingerprint": "93300febf40acf7eb895b5003f2aab81e39344d81c31821805ffd0a7fedb2bb9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.6.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "b10625d93cc78fca19c75b966c7e8f12cac583b6777f6a2b057c3c1f5e4428d1",
+      "inference_fingerprint": "3daed91745b192308625e14d057ea7e58f920b382ba9ceade2cb07aecf92b993",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.6.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "81981952f3090fb93818b2c98ca2077b384770e4a7c0072c81284b369814ac9c",
+      "inference_fingerprint": "050267325ab1553a44221200d021dcee6ea70218d87eb7544ef32b181747f913",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.6.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "893a1e6e5152a09a8ab881aed2bdb316aac527d2b4a17c09da7ca911bf7b697f",
+      "inference_fingerprint": "1f7157fbebbc07864f7e0173d35ee0517ed3609e173d59aeb31ebdefc747d1a9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.6.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d751c7eed2a1e78143a6b229b721c477e5281ea677633e527c396bf7bbdd31fe",
+      "inference_fingerprint": "4b2501cf652a9618b50fe08ace9b74f4aec6549000ced8bd949b3f67b11e1a03",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.8.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "617c44d90405c6f68828a1477cce8c3a05e977af1c0bdceeca2e7908ac234d80",
+      "inference_fingerprint": "bd81a1d44697daead27c03dc77b8dac1dbe87be110726c5d1a26c48a58145747",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.8.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e047027d4db85cdc8085586d39ef911d61cf856b69ba40c707e0dedffae6b343",
+      "inference_fingerprint": "623852285ea79304ef1322224ae4846883c3bee0113303b8f21dda65df7eb21c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.8.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "9fbdd31f7181be576f09e12dedbd8bc21ddd87936781591125de4537e5add431",
+      "inference_fingerprint": "5d6bcd5cac0e5e5faa0557c54c8b9356ea4e345f220cde4f2bfddfe9f52253c6",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.8.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "cab86eed028dadfe1363af5fcc1a27285368922c60c95ea6155910a5818bb647",
+      "inference_fingerprint": "5223e0f4ff0264bdca80bae7247b5d36a6b66ca6efd951a3b4189116d53e4283",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.8.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "fa9fdb5d90508d9715aaa71d9811870c8b3f3a066c44242c4adc2db322ba28a0",
+      "inference_fingerprint": "616b8d5dd385b9068a506d10f7db9c3effa7f4b9e7f65d7db7a435bc96422663",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.9.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "2f18d9332de4672ecb47dd0da04b09667386d0b8a0861ff4bc888cfe96317889",
+      "inference_fingerprint": "a8853a9c973125cf5c6f3008b3c53f82c6d55aef39e2f1fff858093848880d28",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.9.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "dd43c5550133c4734c5b9ad0258fc1530ca4c4a24a3be99fb8821573d947d82e",
+      "inference_fingerprint": "501bd5d1f44c61f8bb7fe35ba0de50a34c985704404b1dc58fb53ce8700428e2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.9.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "46c2e7fa8817e36e4187b7920e1d1a8e168210222801e20a875cb34e1a7556c2",
+      "inference_fingerprint": "488b7b231709cf591523cd6c4be1be360607959147a0fc1df88b22c6049f05f1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.9.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "cf1e762eb75ea29c9af90516a0f9c37801d7a83da23894de8bcd5980a500a61a",
+      "inference_fingerprint": "427dc601fdf75ed5f256b616f3aad756095ed25c9b3294731da32853194a6871",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.9.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "aa5eb8abca17208c0586256c4c7cc021b0322264e1101f7afa3d51433d08dbc0",
+      "inference_fingerprint": "a4b8487c7317cd74eaa8a897e31aceb31291b1a240004d9711d812f0804d1ff9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.11.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "fa120377a407b2e1d8d73a892b6bb07970a2439a873ed9be994b0875925b3872",
+      "inference_fingerprint": "d924e5629973b53aae49ef2a4f09f4fbab0b59ed6cebd582621524fc031ccee5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.11.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4ece1da49b59a8be41a05f082e514790de447a275734d0eda83a7621a9cf5311",
+      "inference_fingerprint": "2394310b1269074ac6a948890b1eda1c8a91891399fa4ed402cd2fc537fd9c4c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.11.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "97975a27dd26f8b0117d3ff9e5f0eb8b02d99bcc47ea1fc63e1ccf5da5cc949d",
+      "inference_fingerprint": "f189c40a0f8c86bca89a051ecabadfa45b38fc544f70100af80d74c924bf893a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.11.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "3a193ed7ffef9f37898ee6bbe2052b131935747f74aba890a14c031fe5d8a519",
+      "inference_fingerprint": "55ca57885ade6fc969f23cca6d70e5e5c82fa397febd4b687321e9d7f56615ac",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.11.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "fd3981020e1e5157d0333528fa24bd2eefe7d82cf7e3048a1142f3b7ca3758e9",
+      "inference_fingerprint": "ebdff7f036a0b92ae34bfe07bf94793f255e458180b240071578d69ae8e9fdf2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.12.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "59cc86ac1fcf56eed384e6cde5b124d8a6d849f18cd9a03224bcf531fe7fad91",
+      "inference_fingerprint": "047f6f85dfd6d83b12a0c28b9999705899db6e167b40ea00d372eb9e77f682c5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.12.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "6c90c5adbcb3d898e702ae524b68299f46cf7393a9feaeb82c1df8e57aeb1f9f",
+      "inference_fingerprint": "88089c4fd70bdaffbf05b240208084247ab856063c6fbd5aa2cbf54efe422d15",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.12.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "95f09a8ad8feb2dd65ef3844aee7e8557086cb670a8379c122ae64e88fc5e7f5",
+      "inference_fingerprint": "056003718f7558167008f37d825cc13059942aaede98a3ed22b34748082c3bd6",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.12.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "73c5d8e207c410fbb65eff298d13a7f1c01cbf91fb0d3d03f4d130c764f252ea",
+      "inference_fingerprint": "778bfeab709b751ac0d7300f82e4c199307cca5e932ac6b9416d1a5a77175654",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.12.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "2eb452ed02d0c8432bd26de097f507a0eac369dda82ca13fe14afc16dd632100",
+      "inference_fingerprint": "4cfa2b18a0d97ec2a7ca31e538131b3dc15e965b610aefeb0dbd38a1c308603a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.13.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "930c20fa7e51b6fefdef35786297bf283ba814ceb8bf503d44e2a4264f8da1ef",
+      "inference_fingerprint": "a5bc69e2b1d9c92300e7d1e186274fbc97f2bc8a714d27fb2ffe9660cf3ee874",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.13.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d83c917fa26a49ed61b29410dce76c1e98f3c8b73a60e4e25fb521ede82afd19",
+      "inference_fingerprint": "3b77dd38ecf803b27c2d166de631e4e1434805b21023357ec2a151af2a74794c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.13.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d9f4f1a4b091118ccb6c3909d93b8ee6d1537da6b92aab553201070ce96aade2",
+      "inference_fingerprint": "d4f703fa17963aeef34e9ddc8ffa722c3a2b06278a754f6bf0ef93a1415b8d38",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.13.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "c7d0217441a3fe5ba6811c6289b078b817622853eb17de5ca107b420c2ed10ba",
+      "inference_fingerprint": "9867b416d6761abf239003bb978ad03ec48531090d7a63855f7af6f003f1bb88",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.13.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "f85a37c761abedfead5d32c978570bc8a60b9f19dc424e867a3887b2eed3346e",
+      "inference_fingerprint": "6014d69b4d130ad4352c73bed1cbad0ba274c454bf28ed71672cb006dbfbc36a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.14.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "56a1af9927e5943bfd036195584b7250f99bb3bf3fbefbe3c3a5085a9c769b25",
+      "inference_fingerprint": "c03206264bdef235a40398177d6c16e67b0dc35769e7ce0540589ba7cf6671b0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.14.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "3280b29bd1141bea979c97a3d414f879375d74d40d798a79dd6d7e7209eff0d6",
+      "inference_fingerprint": "787fcc419c14981124a9e5d5fcfb16464720ba97825737d0f62fb3191fa2fcb9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.14.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "fdf8457b3ab1ff4e1c91e42874327aae4f66969a932523d1db05eb2e9ad66503",
+      "inference_fingerprint": "f60677d84a0d0fabd150b180b9b1740e478ca27649e97a39982db6e6ad53e0e5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.14.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d80cfaaffc0ac110597912e18ddb55da3528a72f089d71d1627987ecf00231ae",
+      "inference_fingerprint": "cb600ddf701844258c2f858104c30de17f5d9dd0a1ac3d087e82d75b63cc97b2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.14.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ccee959099afd96f309e6594a73c4e28aa0938b9921e486926b33678e0d81282",
+      "inference_fingerprint": "cf20999599f5a9be2f6c90a47332e30f2f649d76a6a882b33efc7dd864bd0b3c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.16.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "9a60832407579726a58fc1c965624d1aa721127c9e3fb8f5a9ba65dc6e75cb00",
+      "inference_fingerprint": "a8cc7a876cd675aba5c02a1ef65816212ce9704dc4720febbc6c2dc69ee65c52",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.16.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d9466d798a2b4444e2899a9c6955669d6de8efdffd3e2ae8343ee7ab1aded550",
+      "inference_fingerprint": "ce7ed9fd0c67e0e974af186575613c3ce240cf8af3aa9c4d36ac70db9c99e10d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.16.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "58537ad8fbc529152f051a3ce3b5971b17689c28cd495f9ab676ecf0e22e689a",
+      "inference_fingerprint": "3c79ea9a5a0973c1963c87f52e4d3879e41ff21ab758e52c3967eccede072559",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.16.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "a0072cec1dc86123d85790b870f9a4e4f8c7766b277b929bb75161cb6a970002",
+      "inference_fingerprint": "262f018417bf766404d1a173521ad9c2377c6b3a8ba1a7e7b605bf4033da6c4c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.16.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "afd0ccc65c817c283877d5a42690f98552a4a1ddb811b2dc55a88a5389efaa58",
+      "inference_fingerprint": "d4fefc556d9f07e9210af77b1be61390d180fa8e5b589c08cbe5908d4b469f8a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.17.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "dd92a8a51206d8ffb28c2a60b157d8c283f9d44ea426a598d2c1c786f8f28737",
+      "inference_fingerprint": "f54a5cd76c7a929404a078466a68b261efd64cc65d9c597e1e3e32ea48c98fb2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.17.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ba25f56196918880ed22750a04ea763966e02cc43d089f8a5c2fbc641b40e037",
+      "inference_fingerprint": "cef2e66f4787139be478a2fdb7367add1ab11932b7f8f6092c54923ada29af1b",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.17.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "2bc26f63ce3ee10ad9c08fc1951bc2eb6d269da71536535fb50e144c23134150",
+      "inference_fingerprint": "e33522f1238936ee559cde2d7a9021d112be8e4970cc2a13cc5e6a6978df95cf",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.17.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "5e86df014859c101b17d1ff1acbfca79e9da080a82e2b7afa01d793fb9fdd44c",
+      "inference_fingerprint": "15962028ceed90ca932098139a8c264e0a50e830089bfb51aafae32c188c27e2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.17.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "7b0a1b31562cc7823efe73b1fec26506b0359ba12a60c5007656edd08922c77a",
+      "inference_fingerprint": "4053d382d19644f6589ebb194e1aa8503e1be8519cca6152d90bdf2eb7d87e2a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.18.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "a7eca0291a89bfd043e6742c32470340c68c1f97ac5c66cf7821d164243aeaf6",
+      "inference_fingerprint": "577e45bbff0d40b3db555f66122931f47ffafe4e48d59a110b5d118b27949b7f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.18.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "b177f62ec30104fd46c77ce9246124f2a2871fb9752435099b20a4d8767b51b3",
+      "inference_fingerprint": "2804ccca275207605041e1c3de09afd1c1e394445b0653219c78ed5f023a66e1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.18.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "a1745a9563a180a60e457bd943f6219d728e381f4a43d1ace6c80ad33db3b0ce",
+      "inference_fingerprint": "d90869155d3df16a8acaf937f939669e8888b66971702b6b372fda03444eed3c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.18.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "db78b0bb9885e48cd1d8480348c3a6e12f90a515031ca9e0ca3a37a837d47188",
+      "inference_fingerprint": "6fe1bfca1af9b71da522d70a6b909637f2edcbdbde1470c6b0c5ef3213c294ed",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.18.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "21ba6bffdda148416366a10e1cedc8e1e6f29e1e3ae2df3695d8d7e2fca807ad",
+      "inference_fingerprint": "82c4321cb3fe5933028d95bfff464ba4c38000a5bcbfd5299d1850607280d7ee",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.19.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "b464bdfbc6b19ce5e59e9017b61d2273a71e28b5ce4a1014fe7ae9d1706adfef",
+      "inference_fingerprint": "4c231eff4ef16cf15c0f05141f80ae47b3380ee8d20fbbbff4ad004cdfea2e83",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.19.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "c8f34cb697aca385d4c9043fc9ff47cf7f3aca9c45ab37ef32da18b348f1248c",
+      "inference_fingerprint": "373a630d23d5ac50d04c6b2611e68303d4c89d678bdbd5f9aef99900bc116ed6",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.19.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "92379c9490fb9fc4a475cb064f6bb26d289416ec31dd6a608476bb80ed406217",
+      "inference_fingerprint": "e8116665ff4fda16cee756d89f4f6e663814dd56dd2334df4bc0f8cbd8797778",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.19.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "69d02d76b67dde134983e3d6d8f5f7e60ae51c8eabe88155ad63a87ded7c2799",
+      "inference_fingerprint": "a71c710b8484ada41c23e0d8b83d573ec0a24d8975d267e8885253477e95c0ad",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.19.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "1e33a904cf66db54f9ab0f336351ea0e1fee8ad48a6f90f044136897b93d76ee",
+      "inference_fingerprint": "b96ea48ea5893431f700896fa859da5bc232d131d41e4f1d71663c19732e3240",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.21.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "385493159d5e43a1ecf1ef30bfd9b97e1d8c732da72fc4989d39fe7c1a3bab10",
+      "inference_fingerprint": "9696442840a12f67a839a008bdc5e50c9b688067aa5a9ff5ec258c4e0b9e99d1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.21.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4a4d331a9629466f16d106382437705fc36df32f96b4cdefcda8ca1d38fbb300",
+      "inference_fingerprint": "6224513340f7214661af20639ce0a40bc7d0656deec1c562b1deb98f299cd91c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.21.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "cadd82c9d9601afa60e05b82c5d7e72a706885a1ba18fe1407857036384f7981",
+      "inference_fingerprint": "fd2b2864fc658071667c1038f405e5a8e9bbac89b5bd9b85e3454c8accaba1dd",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.21.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "73c21ed4ee6ec4a501ba7d04ee9bbdce8f40ebc2d851b5b27162309bd9d20da0",
+      "inference_fingerprint": "595343da308ae39098a3878d8dd37e37218c2b564c68970df03ce7aef9dbdf48",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.21.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "983f10758587c3c2f2b3582f58fdb1ff22c3448740c254a0a071b1c8cdc8b5a2",
+      "inference_fingerprint": "255204d021aed02763ad6d5549137e91d5c79f7d75a5eff7f8031a9c3e9a6756",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.22.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "c45b29fe0cfad0908f24800c8d6f06b08462ddedf5e40ca0abd7289e94395488",
+      "inference_fingerprint": "1e67f8692ebcfd30bfddb9c3ca14925e3e520e9485d4c478facbf608eab46e3e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.22.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "17ca0a6dc8de2b5952e3010901ff7dfe570b931be5e2a4e6e52f5ea4d4308244",
+      "inference_fingerprint": "20378784dac7e320bf0a05fbf85ef1285523bd7c04d13072cfab49f44e5ddd8d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.22.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "43ac7e9dd9c3db079e86f2b7416fc9eccd9898f87ec79cba04bd1d8fa44d9481",
+      "inference_fingerprint": "4c1789484116dca80ac4aba3e5d26c65960f62dc8c7c784a3a17252c2eb2c441",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.22.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4ed9e9d2ba3dec6a78ed847575fcc2a9d847a366ac078add335c10c33d9c69ae",
+      "inference_fingerprint": "9514428dd79d829f71c5dbd2be0f65acace3bd174bab2a0e8222d7ab48a2ff57",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.22.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "8b58fe46b6147b2f8f9ae682b0817ddfdcaf2690f14cc5d82416a64ef9b8ef33",
+      "inference_fingerprint": "a0b71f6277ffb026600ebfb928e0202ace52a61a903c7cc223296e1bfb0f02a9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.24.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "c36ba69aaa811155978cbde0428938f6b25c11d100c5436df08d9b0556f1fa12",
+      "inference_fingerprint": "008d8df48f1e75c7a4814541024248c096c256a9969ab400b34a9d01c4e22452",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.24.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "156092e6229e77e8a374c03597246355f46cce2f094c8a84f45e47364f1a61c6",
+      "inference_fingerprint": "d1ea5f8d4ad34ce685e7aa02d040beaa7fcc0f03b9961066ddfda85466e8f414",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.24.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "f66aae0174df621198114c313af655b7b897b3c4cfa07c4efed8c6c955d16c64",
+      "inference_fingerprint": "70d58dd58ee4f79928fef65630aa2ebb1776c5baf49bd91403c6850fd4ede48f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.24.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ed3f91e18e846328f118194bc5f5c883b3278fecc8cc8d33a424f56815199c3a",
+      "inference_fingerprint": "575ee400a72be0581b4b7091d79d7dd209a86a1cab96d34485c0435e8627078e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.24.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "a46da7231ff59af1fca54b56de4f1c0a4c055df3be4bc763f04db17328b8b931",
+      "inference_fingerprint": "62d0bac2c928d5b4b7fc5f298ad52099e0ceadbe953a833f01b7154cf396f93d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.25.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "27e6ce061679f4dbdd9e6c4c1b4065e2eadb34edf26fae9d73d304234b65e9b9",
+      "inference_fingerprint": "7f1cd780317d002e39d721965cb9bceb7822a583a78418dffd219bae7015bab1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.25.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "1ba1ebcedd477aafcd0ff86323c69f858c3fde2bce8f3115e24987bcb67fb321",
+      "inference_fingerprint": "00f7c0b6b7d08b00f5b8a27d4d401e311fdd6b97535a016802222b70277b6871",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.25.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "62ea42c1bbc0f8cefaa7dd0cd65d2a717e16270d929e6b92766653deb13511a2",
+      "inference_fingerprint": "ec9fa1796f31968953e365cfb019ff893b434422c1ff3a51e249e7d969ebaca5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.25.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ce65c0dfdf189809e839f51b7cafab6eb06a5b1208f526a3a25542343e849f47",
+      "inference_fingerprint": "b1f9ca945c11e175120bf730f8b50e6f7f3f60391324b36a5b6bcfebeb9e6fce",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.25.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4cd47faf05aa2221484b4cc1452caf68ebdae39d24d7a03af78e6fbdc1c536a0",
+      "inference_fingerprint": "fd685c54f3c83d904c773076cf734696a08bb02c0ac9245d3f1f6477c84f3f6e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.26.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "0e2215500c01dc9ff213d0dcafd4e3aaa82cf9d52b66ca3c60be80082ad35fe8",
+      "inference_fingerprint": "75bc98057da09fa37e2ef485d3d756e9bdd23d91a6596e4c1aac9935ff24fb31",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.26.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "019a2b85d6e6b3b41fb06e7aafd5697419b73f782674cfdcbcb66d045ec83e7f",
+      "inference_fingerprint": "da0cb5ac8d3e83d9dd70743da0c2c14bc8ef66899beceaeeddd1f3e8c51d3c6e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.26.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ca9cf2136c32544bc17bb380dd5aa3dd177aacf7d79104f91ef92e217e9e89e0",
+      "inference_fingerprint": "691fdfe1f153ea99cf0a044611c367d2f8e53bb07f0d21c4d5f7d83d1e73466a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.26.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "0c4c64e32db510b79706edf0e4fe28bde08eef2be0aa3cfc8118da5efe293eb7",
+      "inference_fingerprint": "764a3cc6d0beb2527ff297e5840b10626958f731de60e5aed5b0bb980937cda7",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.26.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "350f388c67b92d6049f84c0861bfdc8e6e7e19438906828b39403a82105a3ba8",
+      "inference_fingerprint": "2c4581f781e9f67dc981b20b13f000c07729590d0f95ce67777575a12034c206",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.29.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "90f6448d5174144bd0c747f66b07b8f94c7aaa358c441dfa878b3515d26708b7",
+      "inference_fingerprint": "81d1aea4a08dc33835e4ca19ebc32a40eea59834f4b555b5d14a6c0bb671eeb2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.29.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e3923ce00a664a1316c6f5a9573484132cdaf642f6b8bbfd996074f49ce5be98",
+      "inference_fingerprint": "8e256755cffd0fd91c13e76d6995639f5fdccae030b49a1d023e55d341285e14",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.29.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "9581a220e148f4ea318397257dca29a5dab17dc99adf5865f8bdec6274efcc56",
+      "inference_fingerprint": "ae03291774c3c4d4c0fc84fb20a4c716f7aa1302ba849c784c183f70916b87ea",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.29.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "92ebd9649d2bf4a91040573a1ddc9c23a076a06e667811c0bfe50aa51b4122f0",
+      "inference_fingerprint": "9567e5957ece06286d202c31e171e7b7a44a1f35b66eee62e91d8dfeda6d1bb5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.29.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "88f669e1d3d6687375f07d285326c335e53bea43f2354c2dc29fc96ffcc10977",
+      "inference_fingerprint": "93259ec818d2cd04e7bb413b7f1dec78a1aba3bfbcea4230a366b1233a1d3a27",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.31.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "2e11b9474f5f2cbcc8654f4c1163ff6fcb0522e23899bf33efed3a8841589ca6",
+      "inference_fingerprint": "ab563d9c0625f9cca9af44466574d64764ccb422329a0d9df3d4e9faeefd5d8c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.31.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "f933fa5d6879318ae7f0850eb1752e28bfd59a16a823ab27bf5ce29422f8b27c",
+      "inference_fingerprint": "bd440907f082d73eca55743123bda08592851e2f0ceebfcc2707eded497d740f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.31.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "c87058add2677eb00ad747b3aa448fa84a037fabc99f32e9ac0bebe8a7570cc1",
+      "inference_fingerprint": "8a4962fbfb8e9173008387952d5087dbc02809fdc4b10a2a8f6495e2fee1111c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.31.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "8626ae0b33f2ea814ae667808772ff5b3bd26cbc30dc8cb49499690a97343730",
+      "inference_fingerprint": "52c8b5d21cdb114841bd0433905c3bfa8de0244196ede3f8276f78ab2f42e72b",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.31.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d296f504418aa373164595044000ed2a526a86957c9704432c27d10992f2e1c2",
+      "inference_fingerprint": "492c585eb31581d89725bc049649d0877b098d99148753a8e829432183a26eb5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.32.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "5d0647ac714f0dc8ae601aae7bf25283cce3bb3d1ce92a7fe46cc4bb33e7a461",
+      "inference_fingerprint": "f34227f76a694fa758c1f0401bc76dcd7c29317bf175a0c484631eac8e286224",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.32.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "2a5a0972f4a4ef083250e77cc4551db15fa09a2c5ddcd19175f7c468ecac6837",
+      "inference_fingerprint": "af45e8e0c465b2bf0d5719a0ffe6871bae073ad5c6540c69f2e7c3c1f818bb3f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.32.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "921ab16cd295a4a9c6fa9575ca001e4d23d811f70243b52a68742de95051e81f",
+      "inference_fingerprint": "7e897010aa886c2d38ca8949fae5539e2d886b3124ea550e723a9bbb628266d1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.32.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "13b769522aca3d7d31c921563f9f2c6e6bf771719c6def44dc414d68821cfb2c",
+      "inference_fingerprint": "f48a1d4de474b677ec0a77c798ef70824443fe2a0a3b8b28d09d6f2b5ba7f7db",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.32.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "1d6684f5924ce5bfb7cd3714a203ec3fb683103f3f1c7aef07a5e33e572b4beb",
+      "inference_fingerprint": "fefc5cba80513715a917692c3deac2f9897c42af022b53579db0be4b40e9aa48",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.34.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "da036d0694ff8f5f9899ca3cf56f09d7e1d9b07d4f46742cf394177c0f243d62",
+      "inference_fingerprint": "d0c37974be8832e61acde18a9135f7452516ab9913c3e63070dc6087b4d8554d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.34.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "05dc334dc342fd552c90d074ee58e71f514dd5a30b9e369c81a5bd8c01d673f8",
+      "inference_fingerprint": "17040eca4fb2c6e730f85a022d7769f885d0cd64fe80dcad0ef92fb01fbdd86f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.34.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "13c585fc7255f0454365fe9f5a642b822c5462a6d8cc76dbca27275df12f2ed5",
+      "inference_fingerprint": "28c3aa2eda80756aa85074c69fa383763ff0c4fbdecce39e8c41f072294b47a5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.34.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "b14b853a2b267abb906c4386230dc314e60a7794fe16e3604e14fc420dea0179",
+      "inference_fingerprint": "c70de60c55e296559a152fa7e2cea7b5716a10a98da6af92a2e4b9bb5fa97f2d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.34.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "3c790a3e6c795c8e7be4625c51a76448f0baba8a610ca36fd7ad3bf537d9bfef",
+      "inference_fingerprint": "948ac539be119ce9a9a0434a1b2ec70a6a5dbca05e56f256cb85eca74c87d2d3",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.35.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e9e97504aeeb65b32c671c1605877d76b8a18512c36db57d18049f070083479e",
+      "inference_fingerprint": "c9a9fc21b47266231a9493fee8b085e5fccd246c1157f5676b099de2d8284c41",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.35.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "9c5a5577a15768197f2289f82d5d16304f5e285c7ec366bcaf1fbffbf3b3ea44",
+      "inference_fingerprint": "50802cd59a4eaf364fea122fdab57bd087e623a54fbca546f8e7c7db68015179",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.35.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "bb89e1ccf2e31ec4aa7a584379bbe49edaf257773736df8a7a07e18b298f49c9",
+      "inference_fingerprint": "11572c7cfd484101560dea2fd429e9e035a0178dbe4bfd66cf1356b66ffc2e2b",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.35.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "8bcd41e85c3737311c3613ce45431c8e79163113d08c18361d78b7fec682e0f9",
+      "inference_fingerprint": "b3a48a7554c4e00279fa4a9a6b7b0e8580d4da0a020bdc83fb84df0544792b46",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.35.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ea5c89528357fa8640f2e296860324ad973d4d9772e0b8d21fb5e6b1ba073d66",
+      "inference_fingerprint": "3446745e6e2d9ab956df943dd80a5892f23938293e1fcb1128721b9f55afabec",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.36.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "503b26b3b38f6d78df19893888e779fb8d036ceeff2b835351e345ac353a2f37",
+      "inference_fingerprint": "d5c3d420a41d1a7a98ab5b966ee6d0febf7c77c571c27fe3440afa3531bff880",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.36.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "6d8c4da06f333f03db72b22a98620dcc1726b414b614b6d65bed06c45d139cdc",
+      "inference_fingerprint": "3cc3c0e8213cbed1135bd4558cf6c8314465735e460129b11d3d574dff06ef6b",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.36.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "53c524e14dd8032af56ba9f973009dbe4a4220b51ccd266af5a07f17b4112ab7",
+      "inference_fingerprint": "19f539a96bfa05a2d792d5eff820ff3c0fa6f1e9b40a06bd20e77fd8da33ab13",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.36.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "383b89a82962e5d0634bf0eb1c91ee668d73fc8afedf619d511ce70ee69c2de9",
+      "inference_fingerprint": "c7f91805480160883e021f917341ed1b65879c2c5eff65b8f0df392dbc68d829",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.36.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "a928ace4510799a7868623552eb7265369c81df04d8abc7fc8c61214e539739e",
+      "inference_fingerprint": "5b1efdde01fbbf7d810e98bf36ccf494643cd08379876a02507f6013ef2907f6",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.37.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "100a2952659514e2ac8417081f3f3c2f84d3de08ab5a61a388b4b59434876e5f",
+      "inference_fingerprint": "77137b2a3a620be9db6fcba334c72ad8e1b057dac4d99bd3c873534d489fac8c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.37.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "11c62c31b58f4ec6b12c3bd5589f0e9b740f9a51aa7b8a8b7fb67c2269eac80b",
+      "inference_fingerprint": "3e7e2ca9347932f8b5ee609b6cdcaac8d9d49800c5dda53e3f1ff93ed67230ce",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.37.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e36b0f4152c6affb1589b8041a9895420ed07bcc6b816b5adb915f6ff4421f89",
+      "inference_fingerprint": "399f57ab576cb941a21e09511ea3c345b042e15ecf28999f992c332241717268",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.37.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "22e7ad2cfaecf10c28a5625a06975f11d5a160f8deef814e43b01c4b26e0078b",
+      "inference_fingerprint": "007641c2f11d8654196399ef5a96382059407dc6f06adde66b08e07f2ea22c40",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.37.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "6b8ab7b7dd35fd291502d17d51817f6dfaa53d314bbdd9a80383760185a22105",
+      "inference_fingerprint": "4f3e747f1b8a2c03246dd35e1c6282bf4f6e0c0919847fc4561f674ac69e1ae9",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.38.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "736e33e149f7473da84c86cd24806f8b1cd9e6ea7428664374d35224b2d095f6",
+      "inference_fingerprint": "ef5f46c0dce693dc3fbf91d01bc3c4823ecc5f11e0cfc7e8b18978484e40ec46",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.38.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "2d9ecbe07c0c85cdda48f3a355b10d7af2d94fef244d60a71937edf9ce607aa5",
+      "inference_fingerprint": "a8264565e5b1f0a09cf6f8cf1113a72a2ce866038d6e2d2e0bdcfbab53e4e80b",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.38.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "32bfc63292df013ffc6d00b8bd09033df8a67fef15fcc2a362ef1909d017d932",
+      "inference_fingerprint": "643059e739273683851f3e0a694082584e41395ee0099fb7dbdc54c5e6161cca",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.38.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "04d901b210c6717399276bd88f9fac0fc6c2edf88219e1404c96d019b88324d7",
+      "inference_fingerprint": "3f99a67f85b720a06687194bf1904d6f9ad491942532fae44950dc6ba08f03b2",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.38.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4b062498cff1fcf097bc556a92f8d17b6fd2239cd7cd712942d5afd4d010a4e5",
+      "inference_fingerprint": "a25351411e6108316d09ae013252f14ff74374bfb5b781cbf90988cfa28e11ff",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.39.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "6ae125564a5f75ea1533e6c2245c1cf4a527d41eff02492eff7aa6f96be53206",
+      "inference_fingerprint": "94503391c9af4c76b25e9403b55b3dcef0bb80afc64f37ad04d608c3697d3024",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.39.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "58b59757f5c372ce23da07ab7506fb31639d1d45d200d875b66548f9ba4faa65",
+      "inference_fingerprint": "706eeadec133a9421560f7902245cfdd6c19827a73fa98925882bfec8f7460c5",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.39.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "7397f47f3eca4669811bd969556cca23c22eea8fbacacd67cf1fd11b76a959e1",
+      "inference_fingerprint": "6a07a7255c7167fe27608d5012a8cbbb84af89f382b1c4ddcf7f8b07a58ac7e6",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.39.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "bd26458ebac4056d44f5b6a3e55608fea2229ad6393b55a2eb79f3b83cdd83fe",
+      "inference_fingerprint": "f669694aab85623e5bef3f3bea80d5caed15cb7862a6a05ec65fef61042f6f70",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.39.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "f255574a965899c5f118023488881a568ba19aaadda73671117f6be1e02d3c75",
+      "inference_fingerprint": "1cf151b2f4c02d3689716f111ca6f4052dc3f349209c02df27fd91222ca9757c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.40.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "b64d5664c6ce66449ea41bcadf4a089b3612fdb5816e76940faf6cf902d4293a",
+      "inference_fingerprint": "e22a95f2a0b5a8a86998c8299de3c628b05d5c2b1043051a18fd4cf664d51d3f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.40.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e7a2e59046fb2b80800b7ddb9ea6bd8355158de2f06216ed19f8677f31578b08",
+      "inference_fingerprint": "59c064744d38ba3b95595c5e861d9b38b7d653a8890e841ee380814d2ddee978",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.40.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "1b8707da09516d5bf7d3705213a2272d96da260991431833f30324cf1b1bfbee",
+      "inference_fingerprint": "358c5466754d8e5d3e0ef18ac185cbde2e2f2cc4d9723345035b0efa7de385bb",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.40.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4ab7dba52a3af7e9b9720f7177b9e2ed46f69ffe252aaeb9321a09d541e33c15",
+      "inference_fingerprint": "f377ba6085bf26237d2da76d000f8efc5e8f344cbee5a2a5878d40c04011f071",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.40.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "1661fe3cc0846d3cb2ae013d16eda8e11d62e935a0ff955a78ffc6e1c5723841",
+      "inference_fingerprint": "62dcb46fcb0a2906f429e7987fea65e1e044fc7539d097b9674a48d5c6eb8c75",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.41.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "53fd9119d5441547d75436ab7ffa89aedd7d8a8fd071ea156de000873eae83c3",
+      "inference_fingerprint": "dc95631723e3f53013eec38dabda5e4d65e15ac69fb913798f68aba484570a04",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.41.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d46eec2ae2fe77a92ca8355e9022e1cd0c89d7264bbfe7eb640c22365d032373",
+      "inference_fingerprint": "a51db2d3b30c83e27a4f692b0d564a522e2d2d90eb7f50e4351eba998ab76429",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.41.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "0e7d986fa4f2b027737afd0788c740dc801a9a9b0b1ca61d1d5b082510a42cc6",
+      "inference_fingerprint": "8e003bd0222745a77935b226c0396cc4717e1c3cc194f7795c8d2c1de4fa4e50",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.41.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "16ceb316542025ca3685b4c2d9a385e3664d45d3a31dabdaf0e0b2d1ab4971c9",
+      "inference_fingerprint": "9b0f225ddc0ee067343192fecbf23e3f407494ea4ca0ade0a9f2d8b267f4e32d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.41.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4bd68c14235b01703cce8ab0d39ca9e856515f97d431d176ebfd517ed04455ca",
+      "inference_fingerprint": "a89735eb125e556018d9133150374493c010337bc14e0f6e165264c048dd947d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.42.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "7975375e2c945186d4ebfd76c6e8bcb1d9a823490369f6095b9dcc2d56175ca4",
+      "inference_fingerprint": "2a074060fa4a1f0fb527aee8af6c0fccc018683586787eb900293e9f28cf0c15",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.42.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "8837d485fb19d43e00aa31975086ffe77074c1ac42c7994e43a0cfe1f78fd384",
+      "inference_fingerprint": "aa116cc6059522d3063679c902250b3334771e5df85bdc1f5bbbdc1e06ffc8d3",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.42.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "3e58a95868be5a45cec80f3f7ba678c8609e0397908827a6e9c29c1b90db40ae",
+      "inference_fingerprint": "ee7b363545b2c6602baf21c5fc35cab91370f0a1801b2859806ccbb22b0c1690",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.42.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "c3a3f01c2fa1ebd18226dddc82296e1af7b244bf13d122be0ef8ece119cd5436",
+      "inference_fingerprint": "244d45fd810d9c329be221d94112ed84d690b20fda9bec788dd9a88e28e56bd1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.42.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "bb7b71c9db0e905ec9574359c211897c04417ca87ca96e3a7a20f22ba1d0639c",
+      "inference_fingerprint": "833149f73bc0185ac6deb8fad75d29bd9f011df1b92b9cf7f46f105ab0e6d5c3",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.43.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "9f344fa21c0dbdc027c41927fd3d9936b9167c1eb6c722482a4ab73b4ee6b1ee",
+      "inference_fingerprint": "de416bba16e9f733395af862ec41c446ef1b59ebfe9517f77846984136e5e6e3",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.43.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "c7558c295fbfd55bb08e10c0289801f3721863a7f028e170c3235c8ecba4a8ba",
+      "inference_fingerprint": "031aa711941539524c6b7310b5f1723a4eea2b841e008e55510e9d69c9bdad01",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.43.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "8e14eee901ef6ea784545bd48948598b35434f080b9a631a005bb8f721054fa6",
+      "inference_fingerprint": "eea794b1e447598377d7b8ad526d8b87221867137b262d96a2cb81daf46536c4",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.43.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "df3dd35a90cba945486fd0aff6c9cb96921bb528e4cfd36bb7c388cca099c193",
+      "inference_fingerprint": "6fda2c221fe012dcba3b49d7ff428aefbc19f2197bdabf213fca964b97f606d6",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.43.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d263741561a116c0ecf674ef0a0613f8cecdacc5e07609fe6e0fcb527cc70172",
+      "inference_fingerprint": "70d321a84663905106fe81218ff5f9af786cdc96e92e6d4cdb48eab216a29ec3",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.44.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "92eb69e825099ab7e4611354ae6aa73292d020b9ba82a75431565e685dd7585b",
+      "inference_fingerprint": "355ea9c656595a052cf2c3543f2259f516489b3ea41294db02fb8222ffb2f66c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.44.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "1a65aae11a183ed6c039d281bcfd5533f84d6610c22c1bacdee92c2a3d171a45",
+      "inference_fingerprint": "55af85412481955bcd755a65ea3b955b2cc04da34aa97af9b3c5805692f69bce",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.44.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "d0f65d586eaccdb4b72f173f03581f8cf1547f7476ccb746d6881f3810fe83ae",
+      "inference_fingerprint": "61bf16fbabd4fec60aeb3e2f41d5fda2ba1552ebd5efb38a2bf3eac2e8c6da0d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.44.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "f8d3c48fd03a61be4a1af414c12ab197f4250c619bc3d523cd8d1c908b402e22",
+      "inference_fingerprint": "f1ee03a1539e4ee1c21729912f8a98ff50c8c05afd5a7a36127349c87eb0fe9d",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.44.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "30c445cf5108f21586297f8f9ae351dea8f423a1a2cd5c843b3f35b9eabfaffb",
+      "inference_fingerprint": "a9b500caff895487746283b728fa4ae3f119c4bf8151fdb04f8c5181caf536a3",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.45.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4e9c1e3cb834975a6eafda2e1de7c5afa00fd669e65f3157b74dc902970409df",
+      "inference_fingerprint": "196d4133a1a738ee59002febc26de12c3eff09e7dcc41ab5ff1d3d9d791629d1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.45.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "9dd0336b0b786f0abe145ee1ee3461e7044ed6eb78551631f7af8652733c0fd6",
+      "inference_fingerprint": "3c8ae8947f59eb56c570e8e943357562b9443dfe667d14bdddb1afcc794e9d78",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.45.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "0b2dbe037b99a1dda7036c4b9a194489b1950b1a67d38dafbf9baff4d46466f5",
+      "inference_fingerprint": "b16f29a5238cbc4442dd1ffc348f076438ad8a867c0f184f4c34b9d0c3a9b88e",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.45.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "179a45b3e2903393b2fcd393c03b4aed6b2a41b243e07bc0fafed94696fd321a",
+      "inference_fingerprint": "dbdb0b595a49adccc49a1532179ae834130a507383313efbba8fb0ddd4855d5c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.45.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "942079ce04a64bb86d76ae299152dc6c8c0f4066571d46ce6c27e64e8433ed92",
+      "inference_fingerprint": "9dc42744bced4732ca1ccf0d42dd9aded69e6320b41483b1a5c88120606041c8",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.46.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "180b8a6ded8bd60582613c383c635889b7b0c9ce7c90618dbd33a7655be5e458",
+      "inference_fingerprint": "d5d2a0d253f2dc45c6424040501958471dc1c4a4481e6ba8b53371af534b06bb",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.46.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "70bd77ae5e6947724377541ea68e5e3938b3284c8192e5e36bccb7f007da8639",
+      "inference_fingerprint": "2622c64711f305e434b45ba760d9666fa4db8fb83de1c33a0b91f364c1bfc040",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.46.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "a859aa49f63d980b53eb421f8324dfb95e64a48d715d525e343f6690186f4bd4",
+      "inference_fingerprint": "5de37d63edbecc51bea977b8b6723e32a33c87cd183943fe68f25a41906f2247",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.46.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "1fdc9405ea0bf7382994964f4ad3c7e2c6f5e82d03ff8cb6ad147d190c269bce",
+      "inference_fingerprint": "b7ce1c5ced7bf8f2a3cc8c19557c89958d5fbf3eb7c49022c035c68dad50bb96",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.46.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "0648a03811d8f8cd12abb228bb82f58b8175c11145eb3d942a2743b2935c7534",
+      "inference_fingerprint": "884c9dcb289637920b39583d361184b73e639941ed673967dd1677df9095dc2f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.47.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "bf9b771358b6f662633c9e75d015c700c09ba68f4e06791086b02f82cfd12cb1",
+      "inference_fingerprint": "28ac3aa0ac732ffaea4db28dfcf4da0eb167abf709c8a202d29a0346f51f2383",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.47.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "2e1a8437d06568e0210d3c5f5cdfb8ac8a9cdf18feb6302c06f77e6f8d4168be",
+      "inference_fingerprint": "e9a2427a7f59bba6cc0373c9a5623a99ca57a095b7324e162c38dc14fb1db123",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.47.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "bf2bfac0f0a531cc35efb38e69afaff615b9076ad049db2d76fa25f07348bd43",
+      "inference_fingerprint": "5cafe343b40ec68303aa256ff730c97be0db67fc8ec7c50c06390b0c0db50b48",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.47.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "b7139881769ae14638b5e0da0e4b7c9d3fa8c1e9a45fd136711af3061b7c1072",
+      "inference_fingerprint": "1295d60d914106a91b6906a92e19da5feb2561e7d91247289129e6512013f9ae",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.47.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "14e0715e1cd62f8affacb34bd914d3e569d19d42922529a32353e263fe12b90b",
+      "inference_fingerprint": "564f54cd04e453347a7b29cbce987049900c82aeffc87d114864f08e7ce43b4f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.48.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e6a6a51308a79b58be8607b8aa0c1d9eccf7c7033406bdc03bdceb9e25ef7b42",
+      "inference_fingerprint": "fd115daaa60f9cc7920b7052b1748c292740ce71a00f69c7f048eaf451e6ba04",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.48.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "f4d236bb1f4176bca98f0cc9b6426a1bb0b2e3e7bbdaea8d9187ad60ba6bdf97",
+      "inference_fingerprint": "1ccdf12427a8ab7876ddb37d57f7207ea3af28dedde08b77aa00126731f5326a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.48.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "cfff0622ff98ba2246b987a3eccb412ccc6695bba9f65d8df77a0c892e44edaa",
+      "inference_fingerprint": "d61b8919857959b677ded4ffbd30101fb0dd5abd527fa0bb26c43bb4e3e1ecdd",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.48.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "24dda6186e4f57389b5c13d98238b69029c70f4d722f353ec18e3eeda2ccd201",
+      "inference_fingerprint": "971880682298791ed4cbf9ca4018fbf002e329e2503340fb65f7d8e783257e44",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.48.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "3a878c659520b5ac20679fd4e35f5d11e7c2e4ef1b118449dcbfc3b9939a99e7",
+      "inference_fingerprint": "a1c4e24b36c3e3252d2a6cbcc83e06abf3d31e70ed21d08b2c3c308f7337f4e1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.52.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4e6ddab86418791f45ea9fd4e9e4f43fd4aa3f26320e6a74ced34cb70180d5d2",
+      "inference_fingerprint": "333e94a9d85d9a1577fab1a6a1ae66b20636d5080c169c29d58405c54991e913",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.52.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "fabf58304e2b77508b7b252cf6be1aee460e1e4b0e9b0b1a620968a7a74a5c74",
+      "inference_fingerprint": "dc004ad8fc53470fa4bf1197cc2c81fca2a8dec26b0bcb3685c7254548f8d658",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.52.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "4d8820aee9b7d18ce50e75190b0daf193a6aa0c388173530db26ff3b04419dcf",
+      "inference_fingerprint": "3eb32ac0c6e66001116227cff78ff42ae1ef9d28fd291a3094d8e50d36fee7a0",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.52.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ccbeb021501fb478fd99f515a8b340b1ffc0d40e8f675c81d3e374e002b85499",
+      "inference_fingerprint": "3fb96fc9cf4c88f99fc50612a21104c8b8e8605eb6090746dbac10cb1daa30fd",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.52.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "772bc6e2dd6b70c431e94fc1f367ba4ad2f6e6f5d16044868d1122938ae7a0a3",
+      "inference_fingerprint": "04b680ef734b676a7694de891baa90c0fb08ff769071aa25ca0344f22a2c673c",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.53.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ebeab3417af50c683ad52d1ef683184623574781e73fe143513e6a73e037ac17",
+      "inference_fingerprint": "2c658d90a1705b48b41c5c727d65bea266fde906654f915a2285000119b32b4f",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.53.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e08ee4c63a8ff6e965408c9b82947301e805ad9ef5e2c9c01fc81c2bdbaf11a7",
+      "inference_fingerprint": "dd0230303673f1de534577b63a0a8ddceb62356832003c57e2442070952a59a7",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.53.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "ca74d6be28d17c80f54e39ce451174d29ecdb9894deeaeee6702d1157e247d46",
+      "inference_fingerprint": "6bcc09bf976120d77262de65bdc41433fe797a1fc7022c31827fd19e9e355eff",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.53.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "bf7b7030e843e2d046ac18020624bbb277cd666ee6aa8af58dbd42925adb8d33",
+      "inference_fingerprint": "846f67754f72a97428fbc7e6079025603a5a7a68446cbf246a8a86c9360aaa84",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.53.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "3273e8a1a4297510ef8c000a0fa2df9a5aa976b5d06b1c66e61fd6fd1f7c89b4",
+      "inference_fingerprint": "7aee58b4fac65a6a1bf71ea83ecd37e3a3d9233f4237537112c1627329b1276b",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.55.orig",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "80bf8ae1aa512a11dc78fcf8998c29bb1279ef67cfa0bce860881fa81e4642b0",
+      "inference_fingerprint": "999b28bd97c051d50f3ebba3164a27e163abfabfaffcad762da6c2cbd514260a",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.55.at1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "52ae738954c52056c3a5fbaac956040d8557c442fb50de845670d762a0ac806a",
+      "inference_fingerprint": "2f9916bb223a1cb22455691258a1b022d5dd5c2f65592e7f30e586b69e99e7d1",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.55.at2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "6af9379e64a3f4f4b290d9cf365aa9377754207a616c7fd1083381384e06a031",
+      "inference_fingerprint": "77823697b8cb8dda7ba3c990e6d5568e1b1e3b1506de303bc2a9ecd154666d30",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.55.atat1",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "e7b354162838413c12aed1b0798d087b77f092393d600fe6c71bec6f261b4051",
+      "inference_fingerprint": "340c5bb5456235bb4819a182f1a7e7b0cb09a95bbaa5067c97c0035669787b5b",
+      "evaluator_version": "chirality-evaluator-v4"
+    },
+    {
+      "sample_id": "chirality_rs.rewrite.55.atat2",
+      "task": "chirality_rs",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-5.6-luna",
+      "sample_fingerprint": "dd37d468ce7b6e2548ad6107dd7d3982ee6b249a4479f02f5c54a8beb4bed5ce",
+      "inference_fingerprint": "8b41d542b685b21c295d8b24090cbb77a82e9484e5510841057e8b022a19bab7",
+      "evaluator_version": "chirality-evaluator-v4"
+    }
+  ],
+  "summary": {
+    "chirality_rs": {
+      "correct": 59,
+      "total": 200,
+      "accuracy": 0.295
+    },
+    "coverage": {
+      "requested": 200,
+      "scored": 200,
+      "api_errors": 0,
+      "parse_failures_counted_incorrect": 0,
+      "low_confidence_parses": 0
+    },
+    "reasoning_enabled": null
+  }
+}

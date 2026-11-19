@@ -1,0 +1,5 @@
+name: deepseek_67b
+name_safe: deepseek_67b
+# Served with its native 4096-token context: each answer budget is cut to
+# what the prompt leaves, or the 4096-token enumeration budget is refused.
+max_context: 4096

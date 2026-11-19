@@ -1,0 +1,1677 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "charge_sign.test.1",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "7d0d319c41ff5c3c6b3a86ffff4cfb6c2622b5a9abb79282a398d3bbb5a7a7f4",
+      "inference_fingerprint": "e4d7a1939f9436d71cf1d98bc079a1946c705f3e58437e1a5879669c17f58a00",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.2",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "56bc5903c2a620bad2435cbcfb8a5241ddb995dbbb1dc9c36bc5b76191a31ad6",
+      "inference_fingerprint": "8d6fc148db0a445df314cefc6d03562421c888275f8e7a6bbc557f05332e2292",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.3",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "e038f775dc7999f2df704bbc7bdaffbdb2debd44119448f8937ced7aaf40edad",
+      "inference_fingerprint": "eb1efce3ad3e568814e3f2dd47abb62d62e2bd3b5fd85ddcd0e89c88411f612e",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.4",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "23af4a157f056e5d95d8d2f39971ee7fb50210517220981a3f6e8172dfdac571",
+      "inference_fingerprint": "139b9de2d38e2a9e44666024f6042dbae27762d956ab8701ba08b3455a1321a1",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.5",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "a9f3d26c419eeb047e1c7abedbcc2fd94849d2700c427e162290cddce6355d5b",
+      "inference_fingerprint": "f57566ca931ffd417b798dedb74f07d672daf3e0d7b056010e6fba7caa0999a6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.6",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "c3dbbb83a06886b9c18b70104bfa5c18f3d5771868fa48a137bd8d723ea51ff6",
+      "inference_fingerprint": "a77bc94c12f72a02d0065ddfe12ac9b31432d2b07689e9d962497082aa266454",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.7",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "cc71dcb2af2cc90e163340df2d2be42eae1cf2c5d466917e5b1479bb4b56fd28",
+      "inference_fingerprint": "cf89e06f30685948c50a29c0682fec59a015348fcdf91524ce6f802b04bb666d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.8",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "d72814988a4c5444b591a833225b0184e0bf164089dca963da3610abc3e81ba1",
+      "inference_fingerprint": "1e740d89e90c156b1d87c810bb2adb22e780c1f1d8d2afb8aa5c10eb5efd034d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.9",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "e88572a924f281780e0ef645d0822d01a46e0dd2c2727015bed81834c2136af2",
+      "inference_fingerprint": "6fc0b1c238cc540024b091df4bb847dc2f2f88a5992ec13b6d9fb90c5141aa32",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.10",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "9f2f0cf3e7ff07ae86149b85824d8ac090a1709fe4f74634c5f17e1cbab4dad6",
+      "inference_fingerprint": "25c267bf1b1a3dc68f8808198fcf8d98af722f16745dd60c117001cb5cc27284",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.11",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "36d1b4b652158ae852d505826ac509e1f2d4a76445a7e2ef2da72b014cc3a614",
+      "inference_fingerprint": "80a2cc9dce8a4ae8ca1d1646a191f572e62d30a6397af2884e2a28d4bc40c74e",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.12",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "feb6df0f743d208d2896f9b86a0960f69e8e2927e61e719dfad439351faa9af7",
+      "inference_fingerprint": "401eeac7fc50dbbf82645a6a48ef15be92d1167456365552fb3799fc8310974c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.13",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "2885faed30c16caaa568788ea3337fc4aad6937b9fbaa0ad002d2d150f1e75f7",
+      "inference_fingerprint": "29f5497c9cc1f320f1af7cfa53ef8604b3f926c402b2f4a0e09a296a87af60e6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.14",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "061b6fa48d7a70174f066d2fbb047c0402b3e4aaaa8567815f1f43feac6a337c",
+      "inference_fingerprint": "fc84a1a384a4e734ddba162c4ea692a558a258e32aa023e6f08ddf942546bd70",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.15",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "619513607563f5449a9875cd834b8ae256b2e1238631e7217a5f9c1c083d0e76",
+      "inference_fingerprint": "8e329d2c972d0aa65661ec55049a5f185d453f47750c004a0955975cf9b8da9c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.16",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "eb5dbb3f82cc7327932fc311173d86766bc60e11cf46b1bbd83cfc8f8ef71e04",
+      "inference_fingerprint": "d046982a95696dcd445d34a1a73d3bb4db988e6294e3c16eb257eb6f4b573dd5",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.17",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "e612d53726a7eb4c538c1d03f87e145dfb683a1189769b60f145c5c583360cbd",
+      "inference_fingerprint": "c0a7aea69a46a6f9e1e6c86819daa4b7e24321dd7157956446c6c9411d00aab8",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.18",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "748449d675d566b54923c9b3437270b9376bd1f8e2a46c87f3583b760f69efc7",
+      "inference_fingerprint": "47177df4b334018c723dbb96294019ea2e929308655ec9315b47a6541acbecb9",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.19",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "35d5d7626381c938df30e6de8c614302edd87783b63fd648697d82aab52144a2",
+      "inference_fingerprint": "cffea0a4a59418a6e962c76b7b6ab7f3ec46ac0147b6d355bc0f3030d86a4197",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.20",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "bfa7d6b83f14155e77a10b1e78a26baa6b0963c7610b7d729e4961d6495d7547",
+      "inference_fingerprint": "7955b53a64aca7e57da68eb513a1a5f31a8d21c11b1dbba60d16b13245251579",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.1",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "330a52e52764bee49e3ed5b1033db404a86d1fc13450bc8f438963bca48c76b7",
+      "inference_fingerprint": "f6c4e10925e6e502fb1e46385770372941a567124ae232395662e9f1e4910386",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.2",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "1226aac762016744275fa997a83bbbb77f60970eff0257d2936e273a5dcccfc6",
+      "inference_fingerprint": "ed0c69417cd1d8df67b4ad034d6d83fb201200db3b2173cd5accacce4a390999",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.3",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "6d7dc7c0b925935bbbd2e49db96e43c33bd6bffc90bbc0b6e345bf22ab836788",
+      "inference_fingerprint": "a6ee4caf4fc8799ab0006cb32f84de4542ac84128949bb2b7f4b141197fcd7db",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.4",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "c2b0b38ab863f7e17f4e6f5527e5252fdae35279f5e81740c77b3ae479ca73c6",
+      "inference_fingerprint": "c86c1adea587f294f80f07c3d91790fb17cc9a191f78b5b5be3150bd4f20a8d6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.5",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "1e95edb4973ad493c5d59213a1096d30c8f60da4873fc353db074e0bcbd93a3d",
+      "inference_fingerprint": "71c4cb44ab4ca1b6a6e93ac887b53d51f1f4e93f68d7b47ee744a96ad8dd0f20",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.6",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "a3ac19e9c883ad8bd789ce8d23a1ec749cbe5366aa542fdd4e055c88fdfb0bdf",
+      "inference_fingerprint": "52a3e965766ccea2a3b93a436bd4775bbb6341934869a3c339660c64b3c2624c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.7",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "08160255db9b805e11568261fd2b580e143b085d6bbb543e85c345d841b800ca",
+      "inference_fingerprint": "ec51873a72f1a73112464fb0fdf57ce602e03b643a125294594caf8b06bf5cad",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.8",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "7f9e38c7927fa15ab3bcfda3254ea1cd91499546f1204d60f0ccee0790d21dcf",
+      "inference_fingerprint": "c7c14c0607f23eb28dca778eb26396af238fc35e93bb20fa602177d16032f47c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.9",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "a49d7e8be277a1fd7a129fcfb355f76a5ec79c70af0f39b382a52548ebb9c5ec",
+      "inference_fingerprint": "7a7eae65730a8a87380b4e369bec1c94f77f232645e0902c0a5405f1cee3626b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.10",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\":\"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "6fe92bee0ad6ada67fbbed74fd1bbd38d1257a1a608b484e3f96f977b3944235",
+      "inference_fingerprint": "d155486eb689f84eb150e97a3ace390a7dea35258c628a85dfd62c0fc4a5aabf",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.11",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "359b174c9fa2ae4ed9c91a0e6bf9084e1d824426101f33c44ab95171848b9824",
+      "inference_fingerprint": "5e998950bcc033468f5556a4858b61dc5f097f5bd053acbc72bfac2afd113ff0",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.12",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "e1e35c722ffbbba24e3070af631e1a4cb876d8c39fbfee8348e3e1ba3b3e6d62",
+      "inference_fingerprint": "abdca9a9e66bf585979b3ee4a123c9e69274536d09b3e1c0f4284182cc54fb77",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.13",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\":\"D\"}",
+      "parsed": "D",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "4f212fc710579eb78e5d101193765a17842ada27452e8280694cc357baed17b6",
+      "inference_fingerprint": "d9a6c021342fd0f8763df9eaf2d9db664dbd4f674bdd15018b07966c97330c10",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.14",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "17aaf0dd4ef92b23abd144257244590c5cb30937d67082bb28ed387d714f93a0",
+      "inference_fingerprint": "94648416ca9fac8e1e73567859cb3a6c575173f522064805fb533b4f5519fd0d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.15",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "ba73d4721edaf1d23e6a7b1f17d366097724d69eba69e0b19b0bfcbc4486e8fa",
+      "inference_fingerprint": "fe7ec802021357556fc353495d85972a8b9f12fdac972831a2a8a7753f78059b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.16",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "a5de2b5243a9e5dc9f5b95da7ab72f5e61fbd0cde579c0aee20924479028b4db",
+      "inference_fingerprint": "5b985ea04746287da2c3e15d993ab5c4264d3c2a879e2dd362f47d4e2eb25482",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.17",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "617a154ce0a1a1a33f7ea0b05b4575a55abf1e0e3c356c8a031cba18869edbea",
+      "inference_fingerprint": "15dce9d2d3e095a4e9bfe4a4c70a0177853de0d0e95177b886f40cbcdacec16c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.18",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "3876e6d0303afa976f9648c5395613fc8ddcdcc64c6b48ead8d870e4035b0791",
+      "inference_fingerprint": "017c37c33b4e81f101ca613b32463e86a20655a5a17fdcf519d32f5bcf6921c3",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.19",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "bcaa7cfb5d38907650b4f554c8d44a631f58a4d9157446db503cfa66646ee5ad",
+      "inference_fingerprint": "1d13556b99450ad3cdc0a29baf963faf52006e269f28a3450ce7c32536657a16",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.20",
+      "task": "charge_comparison",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "91f41a5733b2c5b338bd238bc2a9dbefecdfa3e7397bc565c7530f323d940611",
+      "inference_fingerprint": "d11627a47cc13e84860246706bf263e193654814defdd2aacc4afc6fd545c624",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.1",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"4\",\"3\",\"2\"]}",
+      "parsed": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "45eb8fbd551be5938ff195ee1a7e352baa567192181b855043c1ecd87ec03f5d",
+      "inference_fingerprint": "fab03ce0322628a6beba8fb4d393cb36eafce98a4cb9b521d4a6cf0094151349",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.2",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"2\",\"1\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "376ca4f8d2b96db1a7b6a9265708f918b1ce783f1ba3c536718072868438da9a",
+      "inference_fingerprint": "6082df7106d90e3b855dc35c8b63b739ef4ca0e04eb0d1f64c9bd1e5c9ecfda8",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.3",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\",\"2\",\"1\",\"4\"]}",
+      "parsed": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "3f88784cf188ebb22505cffcaaff627fe635e8adf6914c00e4f4561cdd4d0731",
+      "inference_fingerprint": "39cc8899fb90ca1d8bb44fcc5439a67539890dd8e6fa29fd5718ee4ff40ca40a",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.4",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"3\",\"4\",\"2\"]}",
+      "parsed": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {
+        "correct": true,
+        "kendall_tau": 1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "0773f6cf5e50f3cd9b43a55733d67f61f89f4f819ce003b32d8d0dacae4d3cdb",
+      "inference_fingerprint": "de0c42b232f965f5cec1bef6ef63edad732eb5445d4e9bd76ec5b618b1d13191",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.5",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"1\",\"4\",\"3\"]}",
+      "parsed": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"4\", \"3\"]",
+      "score": {
+        "correct": true,
+        "kendall_tau": 1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "e03cd64c5b0c92cd91538ca8e3850226b2e38859694fbbdccaec66b2832739e6",
+      "inference_fingerprint": "3f5c6ce5764a38509881adc92c7392169a385320c822e8a87dc71e7fe57ace73",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.6",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"3\",\"1\",\"4\"]}",
+      "parsed": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {
+        "correct": true,
+        "kendall_tau": 1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "264d0accaca7994d2e9aeb74f20debbd39182564070f1023fd47c44e92eaea4c",
+      "inference_fingerprint": "ec7eec5ce275550b72b1a96e93e5558383b03d0b77733f4d34a7beced974851b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.7",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"4\",\"3\",\"2\"]}",
+      "parsed": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "62496698581f45f13b768787e4be65010034531358c1924089be71755112320d",
+      "inference_fingerprint": "3b73ce515a83661c8eabc56877de4c2c648873b2c749046d59a30c77c186dcf2",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.8",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"3\",\"1\",\"4\"]}",
+      "parsed": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "adfd63a8dadeccf6f57cefc7dd924946dff64a23ab38a15002b431de4a43b28c",
+      "inference_fingerprint": "95bef867e6840ad64c3e688f7f81bf7a652c90a2e4502e4a3643d61f8406b912",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.9",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\",\"4\",\"1\",\"2\"]}",
+      "parsed": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"1\", \"2\"]",
+      "score": {
+        "correct": true,
+        "kendall_tau": 1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "1118cf1cac84e41af9a110ebbe57cdfb0082ad8907f636cc185fca816dd28b7f",
+      "inference_fingerprint": "6a9bb2adc3af1fc5eb3995bb44ed3c7a4635f43c7789e961dadcdf2d66f9d882",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.10",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\",\"4\",\"2\",\"1\"]}",
+      "parsed": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "45f0a5fc65b9c79e2642da94c630903de1ac5c2535412afd93c5de5138d571c4",
+      "inference_fingerprint": "950aadad5f3d887e725abea987b8330f90c1995912e8cc4510c91c39326cce54",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.11",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"1\",\"3\",\"4\"]}",
+      "parsed": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "0c755077fa985bf5099b25754f86dc2288c17199df27df1137c1081cceef59e4",
+      "inference_fingerprint": "6895f7ff85c0ab77c707a33aa067aa020e9f924495fc19bb1fc238b2949ca163",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.12",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\",\"2\",\"1\",\"4\"]}",
+      "parsed": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"2\", \"1\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "07de3a641efe0206518f7724ea275cc9930a59edca53bf5ac16158eec7c55e55",
+      "inference_fingerprint": "663efe4c4150de6e38dfb8239affb3705c1af91d553b079d7e23d332f1d7ed98",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.13",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"3\",\"1\",\"2\"]}",
+      "parsed": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "8a1304d7a3b9df8b501383c24510f5d8bb6c192a746b994a368f02afe0e4a823",
+      "inference_fingerprint": "4ed76b498b2b57404b43f4786eb93c6a91ae723f9a2044941ac43f9a664fdbab",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.14",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"4\",\"3\",\"2\"]}",
+      "parsed": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "b3767788c0e465b6d45f9706e69b6709668e6fc11be52487793a56bcb7867fd2",
+      "inference_fingerprint": "97ab7e81812e0e127703cc1c82569d13724beb221d5b76f48359b0fd0a25477f",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.15",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\",\"1\",\"4\",\"3\"]}",
+      "parsed": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"1\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "b6d4e36f3351e11fdc1f8f71057dfa64c149fffe6677e108f58a9b33bf39c826",
+      "inference_fingerprint": "0bed884a9ddebe89bf0b96fe51033dde052a97645f49c70334e8845730916f21",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.16",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"3\",\"4\",\"2\"]}",
+      "parsed": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "ground_truth": "[\"4\", \"2\", \"1\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "9a39ffab905d17fac54cbc2fe20f6b971855ccbb90b593d6133a49efaedd2a9c",
+      "inference_fingerprint": "a69b6a696fdcf2e2b97550aaac638523d4e6d58ba93b9b89907d611a280c4df6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.17",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"3\",\"4\",\"2\"]}",
+      "parsed": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "ground_truth": "[\"1\", \"2\", \"4\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "51ffe3efa101112d5f4c08792a27aabf5d5db3d8077e9393a07c710a21b8d0eb",
+      "inference_fingerprint": "0bd8b09cae1f16c45d9f1a9e74d6af08b259c4d134dd85a74b078712dd8ced5e",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.18",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"2\",\"3\",\"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "8a5d0bb80e84b43751c52ed3d43644eebc9bdaedf2f1001b68f3905520da8544",
+      "inference_fingerprint": "399e2e2975c508c55a30f64b194fee96f4ff2332c292a9051bc690f3e12ed12f",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.19",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\",\"1\",\"4\",\"2\"]}",
+      "parsed": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"3\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "4c3329c214b1f3088f8f066da7eafb1382b0d8676405ada7334108a9f096a67e",
+      "inference_fingerprint": "cefabc68feb3f2b2340302972eef5c618463d10b55c8157fb7d7774394b0f9c3",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.20",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\",\"2\",\"3\",\"1\"]}",
+      "parsed": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "17fa7f44cde3243bf45351980ebcab94b046388787812026e925700dc491ed86",
+      "inference_fingerprint": "a3dadd5aea7728fddaa10ff38f6f35515dcdbe31be7596141979baa8af3d3639",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.1",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "05af279fc8576a832847d73cf4db964199a0702c98bb9278d31119c6c465d592",
+      "inference_fingerprint": "190fe63c45c06d5564c1e024a56617b7d23077dd94ac6fe93cc4fc56a62e63f7",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.2",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "47ae12dddfd9c87a189d6e36259614a7b4ae72c5d37950fe18434342f9cf7a17",
+      "inference_fingerprint": "c7879a52badf925346c26f0a6fd05f0277b59b12b2f8ec01c5488257be715a77",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.3",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "0158ea2b233a0c870dbfa9f87f4ce39f6f4639f565b99b3ed5468733d1d4db58",
+      "inference_fingerprint": "afea83e119c152aee98299bb880e18f92b3c1b4a527650baf70a41f131e09ae2",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.4",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "423ad20ab7c1f977455f551144925f1616626c91368ef49b99e9a3a317666c3b",
+      "inference_fingerprint": "f0878bae32b42860e5d93ad46aaadad6830eacc6cb733b6939ac90f445182cf3",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.5",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\":\"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "d398b33fc3752e5265f955d5cc6deff2f28252ac8b6c8acf3bf95272bbdbcdaf",
+      "inference_fingerprint": "853c8fe0f68087eb7bfd01972cd1692b824d69b8f1097f2bde498c9ab8ae92df",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.6",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "67027f67494ae04075954cadcf26871a25da5dfb4fb4ddd89f8744908941edf6",
+      "inference_fingerprint": "617c3d9f418f62328425fc96c6eb2176b06a280d48b04c63e07b917ea968ed88",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.7",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "df34d362920b5536974031aabd8fdeedca9c31e1fe3c107fc8a2052a877e4e8e",
+      "inference_fingerprint": "b2b86798d9c338e0cda8d6077b0bea5249bb3886eef003eb6e2443047dc8b24f",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.8",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "c8fcd98c3abe4b818aefe71809c574e6c904a48a78343f918e141a1ecfb485e6",
+      "inference_fingerprint": "3fc8f02564ea02e8bfc74cb9b58201cc884c0099fa8483a304e938a91dde3822",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.9",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "c9bf44ed943fced4760927ae03f1623957c81cc199191c0724ae148df7151798",
+      "inference_fingerprint": "0e419036c5214681508ec117f3e83d56b9cb3fc4541bfb3f55fd92d157fcdb77",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.10",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "c497dcbeda287f5bcb806a1d6c582c98fcf5b90c97f80f52c26dbf9665389058",
+      "inference_fingerprint": "dde1a41129d65de0d47f7316ed5d2b8e9ddb8ce86b3169c88d20f2f027291771",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.11",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "3853139fcd9704acdc72f0dcefa49f9aa24890679e07b858b1f8863d493af4eb",
+      "inference_fingerprint": "9b454b9068f9016b8d572bd422c85b378cb7f3bf3f3279259f5f63de1a03c0f6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.12",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "d704f141dad0022b7562a70bda721b2be6df0315e490270a99dc0dfab7cb095a",
+      "inference_fingerprint": "c3170d97e1fca027285919c4435d29db817e62af989ebc5c2a635bd066516b88",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.13",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "4556267aa955d1183656d6b882e8d5d8c6eb32428f4f171577f76a3ceff7560a",
+      "inference_fingerprint": "cbab53c0a8bf1ac6cac3f04add8c745800906cc4341d9599d5f22574e0e5fb56",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.14",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "70fec3e38918ab429e00dca1bf4e500b3dbc5f1cae670cb0c663c6919f9a6ecf",
+      "inference_fingerprint": "191e71d23f055cdffea82f97d0d7ddad6d25901299d218966ec66b70148133ef",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.15",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "218bf37a1f86fc596b94a90d448ed32d8dbdd4fddd52d755ad69f2b6e620853a",
+      "inference_fingerprint": "0ece0e6ab823eb4fee1af43ab9483f9164eccf338d7d95d09eeeb14c499f1095",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.16",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\":\"B\"}",
+      "parsed": "B",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "789da2ac4a7fd7fdef321aad0bdd2b5eb2d0cde54e6423cda099bd5f806658b9",
+      "inference_fingerprint": "43c31004bf8e2d9a2217513264a66b34ce30258877d05b48e20ba06585c39ef1",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.17",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "0c7c8692fea13ea3374a9bdf28e8a4fb1642ecf0fd318cb01c32c96ece2f4980",
+      "inference_fingerprint": "928f49bdc789248cf3550c453a6e47253917e5d3b08fa9fa2b9b26ad6173c9c2",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.18",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "bb2b1105f84ef425425c363a624515ea3b8db9d3ff24a9b8229a7e7ca823dde6",
+      "inference_fingerprint": "8c4cbedd4e5fc43ac24e1dc82d576bc0027a59b0b9d8f88356db974eaab843d9",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.19",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "9c8cc7aac88d596840e84bc92f3cf2ed66e0ecac898fd0a078ecf570e470c82c",
+      "inference_fingerprint": "1e6c0085952f8e02b49721b677eef9fd7e4829e68fd41a1ec7d009db6e7a4f55",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.20",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "openai/gpt-oss-120b",
+      "sample_fingerprint": "752eb10bbb30c9e9f987c7541f9384f52e56a3dcac9974c0a91a26ead01e767c",
+      "inference_fingerprint": "c3cddc85adb4aa26a1e0365eb3aaa8131bb56a5beb679c721ab5c944c26c7652",
+      "evaluator_version": "charge-evaluator-v4"
+    }
+  ],
+  "summary": {
+    "charge_sign": {
+      "correct": 15,
+      "total": 20,
+      "accuracy": 0.75
+    },
+    "charge_comparison": {
+      "correct": 5,
+      "total": 20,
+      "accuracy": 0.25
+    },
+    "charge_ranking": {
+      "correct": 4,
+      "total": 20,
+      "accuracy": 0.2,
+      "mean_kendall_tau": 0.1
+    },
+    "charge_acidic": {
+      "correct": 15,
+      "total": 20,
+      "accuracy": 0.75
+    },
+    "coverage": {
+      "requested": 80,
+      "scored": 80,
+      "api_errors": 0,
+      "parse_failures_counted_incorrect": 0,
+      "low_confidence_parses": 0
+    },
+    "reasoning_enabled": null
+  }
+}

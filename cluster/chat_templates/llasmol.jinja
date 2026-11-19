@@ -1,0 +1,13 @@
+{#- LlaSMol-Mistral-7B (cluster/trend_models.yaml): the prompt of its reference
+    code (OSU-NLP-Group/LLM4Chem, utils/general_prompter.py) -- each user turn
+    "<s>[INST] {text} [/INST]", each answer " {text}</s>" -- with no system role:
+    the system prompt goes into the user message (merge_system_into_user). -#}
+{%- for message in messages %}
+    {%- if message['role'] == 'user' %}
+        {{- bos_token + '[INST] ' + message['content'] + ' [/INST]' }}
+    {%- elif message['role'] == 'assistant' %}
+        {{- ' ' + message['content'] + eos_token }}
+    {%- else %}
+        {{- raise_exception('LlaSMol takes user and assistant turns only; the system prompt goes into the user message') }}
+    {%- endif %}
+{%- endfor %}

@@ -1,0 +1,144 @@
+[
+  {
+    "task_id": "A",
+    "task_name": "charge_sign (binary: +/−)",
+    "n_samples": 5000,
+    "n_classes": 2,
+    "label_names": [
+      "negative",
+      "positive"
+    ],
+    "baseline_random": 0.4948,
+    "baseline_majority": 0.4998,
+    "baseline_minority": 0.5,
+    "LightGBM_acc": 0.9678,
+    "LightGBM_f1": 0.9678,
+    "XGBoost_acc": 0.97,
+    "XGBoost_f1": 0.97
+  },
+  {
+    "task_id": "B",
+    "task_name": "charge_comparison (4-class: most negative atom)",
+    "n_samples": 5000,
+    "n_classes": 4,
+    "label_names": [
+      "atom-1",
+      "atom-2",
+      "atom-3",
+      "atom-4"
+    ],
+    "baseline_random": 0.2496,
+    "baseline_majority": 0.25,
+    "baseline_minority": 0.25,
+    "LightGBM_acc": 0.9168,
+    "LightGBM_f1": 0.9168,
+    "XGBoost_acc": 0.9254,
+    "XGBoost_f1": 0.9254
+  },
+  {
+    "task_id": "C",
+    "task_name": "charge_ranking (4-class: top-rank atom)",
+    "n_samples": 5000,
+    "n_classes": 4,
+    "label_names": [
+      "atom-1",
+      "atom-2",
+      "atom-3",
+      "atom-4"
+    ],
+    "baseline_random": 0.2536,
+    "baseline_majority": 0.2538,
+    "baseline_minority": 0.2474,
+    "LightGBM_acc": 0.915,
+    "LightGBM_f1": 0.915,
+    "XGBoost_acc": 0.9192,
+    "XGBoost_f1": 0.9192
+  },
+  {
+    "task_id": "D",
+    "task_name": "has_stereocenter (binary)",
+    "n_samples": 10000,
+    "n_classes": 2,
+    "label_names": [
+      "no stereocenters",
+      "has stereocenters"
+    ],
+    "baseline_random": 0.5095,
+    "baseline_majority": 0.5,
+    "baseline_minority": 0.5,
+    "LightGBM_acc": 0.9771,
+    "LightGBM_f1": 0.9771,
+    "XGBoost_acc": 0.9756,
+    "XGBoost_f1": 0.9756
+  },
+  {
+    "task_id": "E",
+    "task_name": "chirality_rs (3-class: R/S/no center)",
+    "n_samples": 5000,
+    "n_classes": 3,
+    "label_names": [
+      "R",
+      "S",
+      "no center"
+    ],
+    "baseline_random": 0.3382,
+    "baseline_majority": 0.3336,
+    "baseline_minority": 0.3332,
+    "LightGBM_acc": 0.6644,
+    "LightGBM_f1": 0.6634,
+    "XGBoost_acc": 0.6774,
+    "XGBoost_f1": 0.6765
+  },
+  {
+    "task_id": "F",
+    "task_name": "chirality_enantiomer (3-class)",
+    "n_samples": 5000,
+    "n_classes": 3,
+    "label_names": [
+      "enantiomers",
+      "diastereomers",
+      "different"
+    ],
+    "baseline_random": 0.344,
+    "baseline_majority": 0.3336,
+    "baseline_minority": 0.3332,
+    "LightGBM_acc": 0.6436,
+    "LightGBM_f1": 0.6475,
+    "XGBoost_acc": 0.6502,
+    "XGBoost_f1": 0.6539
+  },
+  {
+    "task_id": "G",
+    "task_name": "tautomer_detection (binary: yes/no)",
+    "n_samples": 5000,
+    "n_classes": 2,
+    "label_names": [
+      "not tautomers",
+      "tautomers"
+    ],
+    "baseline_random": 0.4894,
+    "baseline_majority": 0.4996,
+    "baseline_minority": 0.5,
+    "LightGBM_acc": 0.7334,
+    "LightGBM_f1": 0.7329,
+    "XGBoost_acc": 0.743,
+    "XGBoost_f1": 0.7429
+  },
+  {
+    "task_id": "H",
+    "task_name": "tautomer_count (binary: ≤3 vs >3 tautomers)",
+    "n_samples": 5000,
+    "n_classes": 2,
+    "label_names": [
+      "few (≤3)",
+      "many (>3)"
+    ],
+    "baseline_random": 0.493,
+    "baseline_majority": 0.5004,
+    "baseline_minority": 0.4996,
+    "LightGBM_acc": 0.7224,
+    "LightGBM_f1": 0.7222,
+    "XGBoost_acc": 0.7326,
+    "XGBoost_f1": 0.7325
+  }
+]

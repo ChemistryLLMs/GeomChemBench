@@ -1,0 +1,4 @@
+name: llasmol_mistral_7b
+name_safe: llasmol_mistral_7b
+merge_system_into_user: true
+serving_fingerprint: c6876831723a9275

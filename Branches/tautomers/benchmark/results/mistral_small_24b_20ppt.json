@@ -1,0 +1,1483 @@
+{
+  "model": "mistral_small_24b",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "tautomer_detection.test.1",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "1dc95735ee33b72392f1202485bd30d41542465110216d4d08aadce925704915",
+      "inference_fingerprint": "10b1a6f534722dabeaa2ec5ec409d1c5fd555eec33361f6d3d1592fc688f50c2",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.2",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "No",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "2ae7f746ee14cf40378e143c15a100dd26862fe0a15f1be81fd75890d269f6c9",
+      "inference_fingerprint": "ba58eaeb89f37804999aec38467d46deffd475690cbcef75fc17c13102deafe0",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.3",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "96bdeb585cb58370a5654427cd17d14d1e146f9dc82f703cf18b70aacce92369",
+      "inference_fingerprint": "113d6ce7fc0f004ac57fb7d97c919c1b068956e997780f70a1ed9c3fba20319f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.4",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "No",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "bb89328ea23edd248ce3f3c5e0db9ea3d60165dc4d0098be8859b6ccebdee3af",
+      "inference_fingerprint": "d0e9bdb61eaf6480f8e51fba0d26f4538425a1eed416413ab8f787027f669372",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.5",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "9d38bf34c963256b746d31c142ce82693f705d5d9f8b3f5612422cc600225994",
+      "inference_fingerprint": "4b9f495cf8101fa6d55466a79605841037a0e51771851942910232df710e37a9",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.6",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "9cece2059d7a2da9ac70244c29b09344b82201a9347bd869c76bed1700478f98",
+      "inference_fingerprint": "d95317891a34d1fda3e62a0b5fb1ae6223379eae878a037ad9c51cd51394cb6f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.7",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "No",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "c05bcbed2cd8f69e08b5919cf279b8db5146e692c670c06a7b0b1ac320f71d13",
+      "inference_fingerprint": "c427956ad8fa354779fdb10c96fe8c65e0213f77b16309e4e4bf9cef81b60cd8",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.8",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "18d3560137a6ca6df375c8b45baa9b8dba8d18e05525dce4ae3f08b2a5a0c261",
+      "inference_fingerprint": "925f77dc4d5b67a68d1cac95808a0ac1311a21b4bbec082efa90e395654ab93d",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.9",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "d3f696f438e50a3675681fe912836f53c633c9db639d30fdaab229f2ec8339a7",
+      "inference_fingerprint": "e8535d4bd64bc8f893027bd22c215255f949003b8edb77dc13eda0a1dd938aff",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.10",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "384d600e8c1e1d9311b7ada22f78bdebcfd275f2eff0694dbae6abf01d71f33e",
+      "inference_fingerprint": "587433408fad2c5ecbaa838b2216629cc8c98b0bc6d40c12d5eae28645442624",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.11",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "f305522ef38891cd3133bfac73a7258346d3593fea29ced8e65c3e78b27d083c",
+      "inference_fingerprint": "9abef0ddcc54c3cbcca84bd386bb8bb6982923631e9c316667df30e48f56fdb5",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.12",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "No",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "d4bf7c6b4baef868ca1d71a01b045013326ad0433211d454ce0d9ad5c992914d",
+      "inference_fingerprint": "ad6656cdaa98bcb23ee7c87adb6bce3f959f10d9bb5b22e5606d2e543390dacd",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.13",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "738a1bb773fe811f1f7330038c48d9603cd7b133b4d5a96e6b068bb317383566",
+      "inference_fingerprint": "6c7fe509f1ce2e6d96a5ec42d6baddd999862fed40d6e8d94ebb795535ddc397",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.14",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "a483ac0fb3ae9644af910de24cbbd8d7a363ad3be927ea5556458e675a7b360d",
+      "inference_fingerprint": "526484b10436d46b7808be0c46500870e890e5ffdfe683d9893cd17fdd2629fa",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.15",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "No",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "9c8e6f5d02ccc853f714470c60dc7acf093968deb8ff55cf9f949129e5fe9a6a",
+      "inference_fingerprint": "ee9f220f74d443f34d05d2a2c763cec34c67ec310e4d20173ea43ee02201399f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.16",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "f447076a037112549ef07ffe1fb083e3fc152bd9d0ea3d971abb07cda63b915f",
+      "inference_fingerprint": "a93e6b8346b85ef642bf53b59e66313d883fd7c85d7bd627366f50022bf9e3d9",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.17",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "c91599ab6ce4e34bad9dd89d6faa9b7a8ceb3da6e09a926eff9e373e5ef6e365",
+      "inference_fingerprint": "7fd9e7919ff2170754be3198773d5976a6044d5911a3804dc684d62391d252ca",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.18",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "99927470054b9e78246317b9e94a73cb6e5b0f5be147ce3ab7c801b85ee2594c",
+      "inference_fingerprint": "21dde3bae5dfff15120f8b94751aa7ba474b5c855a309cfc5e8978774eebdd22",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.19",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "e36d51ff8a9ba06ddc535c744f6690c545876f299047cc646b03f301006d86af",
+      "inference_fingerprint": "0f28d794f9addcf1a1f8a1d13b75f272b5908b24d052f4b128682bc61f92685f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.20",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "8337fb41d5806f8c72ba7f991641a424de27b0b127c092ebd268cefe13380076",
+      "inference_fingerprint": "e53e5fc480ff8defe3bd16f355dc3515259b56ca2b0a63cc6e03f77a6f217c1f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.1",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "055eec138b7d8e3fd7cdf354051f3804f8155e911536971c7a692dc463e5d0c0",
+      "inference_fingerprint": "2976c02e26d1fa8e7b27b0cdf7dd43c6cb1e80bf712a1e515e889c510246feb4",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.2",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "d42892e20516aa25b7455a5535f3d24dc2fd57562dab215e58e0a3f72656f3c4",
+      "inference_fingerprint": "e9131fe24138ddffdcf23ad56a342b1799ffa1668baadb9d3b8d52d5fdef1b57",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.3",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "47e3e5a32b432eda0b621f3820b06667177a0a7440c4f9c3fe29f90a7cc7b6bd",
+      "inference_fingerprint": "ca300a61dc5b5b328f566ba75a6336c35e5b84a6d667ebb76ab2aca64c204e9c",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.4",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "cee40e8fd4df56684f3c0800dd7af286c9cab5cb7f3e621f0c35e034b1c4a255",
+      "inference_fingerprint": "441759090a552f75f2b54d16b6d60ca44834943f8e4f5f17d5ee6b30c943a63d",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.5",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "ec17da33364c38c2951a957faffbdc4e9aa9fc513178821c9552b2b7556bedb5",
+      "inference_fingerprint": "9029148074e17018458564f15d641057c73c1d1288d783320a2af3542fc762a7",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.6",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "bfa96c6c667454898a56036062320b3bf7402a3a710651e9544f913743b6db9b",
+      "inference_fingerprint": "79269444b6b8cd13a8b2c0939b09673a1cb71cf7a627918e42fb3c38ab6d76fe",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.7",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "4ce1d8f95a3c56df90efa2c0d9e8659e5c7b3767e9e76ea70a50d52b6e940017",
+      "inference_fingerprint": "334e77f2c04d17676092d8e0b5e66841420231d70fe5375397a3a9b504647507",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.8",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "de29335c352220c5afa684c483ff41da7ba5d4959aa6cac7acfc5a2573eba546",
+      "inference_fingerprint": "738c311f48a5c5c9d36ccf571a856033746a43ccacd488a7ebb7adc2fb0b2439",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.9",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "bb106618dff1a4b539fe81ef13c6ead45e5b9f0a8e74a066cd730191003565e1",
+      "inference_fingerprint": "56957310af7c27ca88ece481cd1491f06e1aea193df29462a62b0717fbab5bcf",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.10",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "bf7f33c72dcf8a18650118bc00642500c64bc5f7e25eb7e26d7e269d0d655d6c",
+      "inference_fingerprint": "fbd925c14cab0af294007b0e87b758786fdc769db58322f451404c31e1174584",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.11",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "4e2c07a9372dac615f2f8d05bc8f0375ee9c1fad8fb15f1ec2baf63ed30df390",
+      "inference_fingerprint": "c7736985118ef19a855db30810791aa12cf4f38ae0fb091a35c918a9d25690dc",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.12",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "f1fcb527bc4414ce21fc0433c058d35166ab6326299b02a0c48a00b9e2eac262",
+      "inference_fingerprint": "3973c9e59f711b1b3862c74f342489b63648b451f562465bae04e38ebbc1214d",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.13",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "0545a3c758f504fa02870ef9c426c9367ac6a55084e1c233ace83d710dabb357",
+      "inference_fingerprint": "edf549a66638c643697babd1836caad27b6a8446a18febf0757317ad86352fb3",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.14",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "69e0ed1477f2b6b3653202f4e64d2da2dae484ced55b56efa4dc6dfb3633dffe",
+      "inference_fingerprint": "6e054dd89c884029ba2760f3849678e5163c6f90e62fe85f14666f9f6141aad3",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.15",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "445750fe939597808d5e5ff7e328cb35305e51cf0fd7789815158cccb8c53d89",
+      "inference_fingerprint": "8d3731752b3824c5d713b4c9b6e089af5c7dc544fb79b3b3be16e031718029bd",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.16",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "d11a1cbebba153426b26713bc7a50d8220038e557d127ecaa9cd98c323ab399e",
+      "inference_fingerprint": "5e088925e13b96f021a51f5dc9b391792538b157552fb5b9e90efe4d98ae6e60",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.17",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "0f0538902945d1e4251da3ea524c56c6d563fb2643d956e3891fc553c63456e4",
+      "inference_fingerprint": "353f4e0fa349c296ee127fa5f2b9dfa5bc2a598d8e45c52c971b8431be7423bc",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.18",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "5488226b470f2434288f039945c62ca1ce8d7489b7c523e41f4d4b899bb24b0b",
+      "inference_fingerprint": "edc396a7513673baa7010847c4dab5ac17478370eec09e7a489746fc565e2a3c",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.19",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "1bd486f73bd274b51fc035999e1dd2b8c9c77d446668e7b546c060f747546c38",
+      "inference_fingerprint": "a81a14e1e50ab4bf7e33c22416c0478159fd3fc298264b5cb15db7531474e4b7",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.20",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "85336485dc38741156d63453b56fd1ae496a8cfd0c00cabd11e4ce732730bd4d",
+      "inference_fingerprint": "58079e33880d189f49249ced264f16ecda0df457df0604e769812f666c8927c7",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.1",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"COC1=CC=NC2N=CC(c3ccnc(=N)[nH]3)=C12\", \"COC1=CC=NC2N=CC(c3ccnc(=N)N3)=C12\", \"COC1=CC=NC2N=CC(c3ccnc(=N)[nH]3)=C12\", \"COC1=CC=NC2N=CC(c3ccnc(=N)N3)=C12\"]}",
+      "parsed": "COC1=CC=NC2N=CC(c3ccnc(=N)[nH]3)=C12\nCOC1=CC=NC2N=CC(c3ccnc(=N)N3)=C12\nCOC1=CC=NC2N=CC(c3ccnc(=N)[nH]3)=C12\nCOC1=CC=NC2N=CC(c3ccnc(=N)N3)=C12",
+      "ground_truth": "COC1=CC=NC2N=CC(c3cc[nH]c(=N)n3)=C12.COC1=CC=NC2N=CC(c3ccnc(=N)[nH]3)=C12.COC1=CC=NC2N=CC(c3ccnc(N)n3)=C12",
+      "score": {
+        "correct": false,
+        "jaccard": 0.3333,
+        "precision": 0.25,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "sorensen": 0.2857,
+        "n_pred": 4,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 3,
+        "n_gt": 3,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.1667,
+          "f1_with_penalty": 0.2857
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "185e1fb5fb8907e24d59b31393166d57782847a516d19705f216192a40864a79",
+      "inference_fingerprint": "4e349c68d1191d674ee0bbb19087a13bc3461dcd791918e2267af2d8f81341f7",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.2",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\",",
+      "parsed": null,
+      "ground_truth": "O=C1C(=CCc2ccccc2)C(=O)C(Cc2ccccc2)=C1O.O=C1C(=CCc2ccccc2)C(=O)C(O)C1=Cc1ccccc1.O=C1C(=CCc2ccccc2)C(O)=C(O)C1=Cc1ccccc1.O=C1C(=Cc2ccccc2)C(=O)C(C=Cc2ccccc2)C1O.O=C1C(=Cc2ccccc2)C(=O)C(CCc2ccccc2)=C1O.O=C1C(=Cc2ccccc2)C(=O)C(O)C1=CCc1ccccc1.O=C1C(=Cc2ccccc2)C(O)=C(C=Cc2ccccc2)C1O.O=C1C(=Cc2ccccc2)C(O)=C(O)C1C=Cc1ccccc1.O=C1C(=Cc2ccccc2)C(O)C(=O)C1C=Cc1ccccc1.O=C1C(=Cc2ccccc2)C(O)C(O)=C1C=Cc1ccccc1.O=C1C(=O)C(C=Cc2ccccc2)C(O)=C1Cc1ccccc1.O=C1C(=O)C(CCc2ccccc2)=C(O)C1=Cc1ccccc1.O=C1C(=O)C(CCc2ccccc2)C(=O)C1=Cc1ccccc1.O=C1C(=O)C(Cc2ccccc2)=C(O)C1=CCc1ccccc1.O=C1C(=O)C(Cc2ccccc2)C(=O)C1=CCc1ccccc1.O=C1C(=O)C(Cc2ccccc2)C(=O)C1C=Cc1ccccc1.O=C1C(=O)C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1.O=C1C(C=Cc2ccccc2)=C(O)C(=Cc2ccccc2)C1O.O=C1C(C=Cc2ccccc2)=C(O)C(O)=C1Cc1ccccc1.O=C1C(O)=C(C=Cc2ccccc2)C(=O)C1Cc1ccccc1.O=C1C(O)=C(C=Cc2ccccc2)C(O)=C1Cc1ccccc1.O=C1C(O)=C(Cc2ccccc2)C(=O)C1C=Cc1ccccc1.O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1.OC1=C(O)C(C=Cc2ccccc2)=C(O)C1=Cc1ccccc1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 24,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "52f85d340bec8d8da2d1737e12cdf28c6f01835278e776a7a20d303e45eb1d24",
+      "inference_fingerprint": "e4eefd82df3b4592ebe2b5f02bbdc7a88653bdb21a964bd3760ea7d1daf60c65",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.3",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc",
+      "parsed": null,
+      "ground_truth": "N=C1C(S(=O)(=O)O)=CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C2=C(O)c3ccccc3C(=O)C12.N=C1C(S(=O)(=O)O)=CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C2C(=O)c3ccccc3C(=O)C12.N=C1C(S(=O)(=O)O)=CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C2C(=O)c3ccccc3C(O)=C12.N=C1C(S(=O)(=O)O)=CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)c2c1c(O)c1ccccc1c2O.N=C1C(S(=O)(=O)O)=CC(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)=C2C(=O)c3ccccc3C(=O)C12.N=C1C(S(=O)(=O)O)=CC(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)=C2C(=O)c3ccccc3C(O)=C12.N=C1C2=C(C(=O)c3ccccc3C2=O)C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)CC1S(=O)(=O)O.N=C1C2=C(C(=O)c3ccccc3C2=O)C(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)=CC1S(=O)(=O)O.NC1=C(S(=O)(=O)O)CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C2=C1C(=O)c1ccccc1C2=O.NC1=C2C(=O)c3ccccc3C(=O)C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O.NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O.Nc1c(S(=O)(=O)O)cc(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)c2c1C(=O)c1ccccc1C2=O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 12,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "b6ab2caf78dcef26d9d6195a8cfcc1959869adbfd07ddd8560a48b95a481070c",
+      "inference_fingerprint": "7e828be6af4078063f5f2082323777b6264222b8bd2d8e8cf004c7a5d36df177",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.4",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\", \"CCOC1C=C(C=NN",
+      "parsed": null,
+      "ground_truth": "CCOC1=C(O)C=CC(=CN=NC(=O)N=NCC2=CC(OCC)C(=O)C=C2)C1.CCOC1=C(O)C=CC(=CN=NC(=O)N=NCc2ccc(O)c(OCC)c2)C1.CCOC1=CC(=CN=NC(=O)NNCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1=CC(=CN=NC(=O)NNCc2ccc(O)c(OCC)c2)C=CC1=O.CCOC1=CC(=CN=NC(O)=NNCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1=CC(=CN=NC(O)=NNCc2ccc(O)c(OCC)c2)C=CC1=O.CCOC1=CC(=CNN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1=CC(=CNN=C(O)N=NCc2ccc(O)c(OCC)c2)C=CC1=O.CCOC1=CC(=CNNC(=O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1=CC(=CNNC(=O)N=NCc2ccc(O)c(OCC)c2)C=CC1=O.CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1C=C(C=NNC(=O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1C=C(CN=NC(=O)N=NC=C2C=CC(=O)C(OCC)C2)C=CC1=O.CCOc1cc(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)ccc1O.CCOc1cc(C=NN=C(O)N=NCc2ccc(O)c(OCC)c2)ccc1O.CCOc1cc(C=NNC(=O)N=NCC2=CC(OCC)C(=O)C=C2)ccc1O.CCOc1cc(C=NNC(=O)N=NCc2ccc(O)c(OCC)c2)ccc1O.CCOc1cc(CN=NC(=O)N=NC=C2C=CC(=O)C(OCC)C2)ccc1O.CCOc1cc(CN=NC(=O)NN=CC2=CC(OCC)C(=O)C=C2)ccc1O.CCOc1cc(CN=NC(O)=NN=CC2=CC(OCC)C(=O)C=C2)ccc1O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 20,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "7d577adc4f106ca8231f668e634d6c871b8644e2e1e01b46ff1560f67aa36ca4",
+      "inference_fingerprint": "9c3496983229940ed3eb1afb431bc285cdaeb7fd18b8d9727a5a5de44fa1c912",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.5",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"O=NN(CCCl)C(=O)NCCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(=O)CCCl\", \"O=NN(CCCl)C(N)C(",
+      "parsed": null,
+      "ground_truth": "O=NN(CCCl)C(=O)NCCCl.O=NN(CCCl)C(O)=NCCCl",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "a67bab74c8224b2e9f97cca62101296686226f5211bac16bb0435ae9e3aca4fd",
+      "inference_fingerprint": "9dfcdee0b56043f7f73c3d9d141f37e74ad116ccd4fd923039d9d12e406ab2c4",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.6",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"NC(=CC1C=NC2=C1CCC=N2)C(=O)O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C",
+      "parsed": null,
+      "ground_truth": "N=C(CC1C=NC2=C1CCC=N2)C(=O)O.NC(=CC1C=NC2=C1CCC=N2)C(=O)O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "947a1996c4e6aeefbfc1b1b8d93b1b011c98b3429218fa6a1abe2f79a7e14e8c",
+      "inference_fingerprint": "208846ace71ce5cd9801dcaa07b296d7e61e568872681afdb4c659963db1326e",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.7",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N=C2CC=CC=C2c2ccccc21\", \"OCCCN=C1N",
+      "parsed": null,
+      "ground_truth": "OCCCN=C1N=C2CC=CC=C2c2ccccc21.OCCCN=c1[nH]c2ccccc2c2ccccc12.OCCCNc1nc2ccccc2c2ccccc12",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 3,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "cb0d18b8cece0914dc30f5ab6fe1980d2b8d05ec6d2051b30f9ece3ce74c2c39",
+      "inference_fingerprint": "92bb8e774e2ae51b64a421de0c714151e9c41d638654370bd5c1e32cc94f6708",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.8",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"NC1=C2NNC(c3oc(CO)c(O)c3O)C2NC=[N+]1[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2NC(=N1)O\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=NO\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-\"]}",
+      "parsed": "NC1=C2NNC(c3oc(CO)c(O)c3O)C2NC=[N+]1[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2NC(=N1)O\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=NO\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N(C1)=N[O-",
+      "ground_truth": "N=C1C2NNC(C3=C(O)C(=O)C(CO)O3)C2NC=[N+]1[O-].N=C1C2NNC(C3OC(CO)=C(O)C3=O)C2NC=[N+]1[O-].N=C1C2NNC(C3OC(CO)C(=O)C3=O)C2NC=[N+]1[O-].N=C1C2NNC(c3oc(CO)c(O)c3O)C2NC=[N+]1[O-].NC1=C2NNC(C3=C(O)C(=O)C(CO)O3)C2NC=[N+]1[O-].NC1=C2NNC(C3OC(CO)=C(O)C3=O)C2NC=[N+]1[O-].NC1=C2NNC(C3OC(CO)C(=O)C3=O)C2NC=[N+]1[O-].NC1=C2NNC(c3oc(CO)c(O)c3O)C2NC=[N+]1[O-]",
+      "score": {
+        "correct": false,
+        "jaccard": 0.1111,
+        "precision": 0.1,
+        "recall": 0.125,
+        "f1": 0.2,
+        "sorensen": 0.1111,
+        "n_pred": 10,
+        "n_valid": 2,
+        "n_invalid": 8,
+        "n_duplicate": 0,
+        "n_gt": 8,
+        "pct_valid_smiles": 0.2,
+        "support": {
+          "jaccard_with_penalty": 0.0588,
+          "f1_with_penalty": 0.1111
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "de88298991fbc45f0dd169a384e86b081783863d2ed9e3992e3f4d8c363022db",
+      "inference_fingerprint": "a8c54f08a81ea204ccef38abef74f19910858a365058d9d6b49cd0c4de2471b8",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.9",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CCOC(=O)c1ccc(N(CC(=O)O)S(=O)(=O)c2ccc(C)cc2)s1\", \"CCOC(=O)c1ccc(N(CCO)S(=O)(=O)c2ccc(C)cc2)s1\", \"CCOC(=O)c1ccc(N(CC(=O)O)S(=O)(=O)c2ccc(C)cc2)s1\", \"CCOC(=O)c1ccc(N(CCO)S(=O)(=O)c2ccc(C)cc2)s1\"]}",
+      "parsed": "CCOC(=O)c1ccc(N(CC(=O)O)S(=O)(=O)c2ccc(C)cc2)s1\nCCOC(=O)c1ccc(N(CCO)S(=O)(=O)c2ccc(C)cc2)s1\nCCOC(=O)c1ccc(N(CC(=O)O)S(=O)(=O)c2ccc(C)cc2)s1\nCCOC(=O)c1ccc(N(CCO)S(=O)(=O)c2ccc(C)cc2)s1",
+      "ground_truth": "CCOC(=O)c1ccc(N(C=C(O)O)S(=O)(=O)c2ccc(C)cc2)s1.CCOC(=O)c1ccc(N(CC(=O)O)S(=O)(=O)c2ccc(C)cc2)s1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.3333,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.5,
+        "sorensen": 0.3333,
+        "n_pred": 4,
+        "n_valid": 2,
+        "n_invalid": 0,
+        "n_duplicate": 2,
+        "n_gt": 2,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.2,
+          "f1_with_penalty": 0.3333
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "ebe306ab1c8b7f3e7bb32adba0b1bc77c00351658189e4b10fc3d5ed7f47a14f",
+      "inference_fingerprint": "ba9560bdaacb3b608df0825a0dfd373332d674d54a0a8f92eb593342a5813211",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.10",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=2",
+      "parsed": null,
+      "ground_truth": "Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21.Cc1c(CN=NC(N)=S)ccc2c1=NC1=CC=CCC=21",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "66381e3e65642f6efca2ab7041304698a4edf0e68d8777bfcaab132be7fb0587",
+      "inference_fingerprint": "4cfdf773872fa350904020b8fb840fa15bfe33c3e76a70053b2ca690c80bdf2c",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.11",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1N",
+      "parsed": null,
+      "ground_truth": "N=C(N)NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1.N=C(N)NCCCC(=NC(=O)C1CCCC1)C(O)=C1Nc2ccccc2S1.N=C(N)NCCCC(=NC(=O)C1CCCC1)C(O)c1nc2ccccc2s1.N=C(N)NCCCC(=NC(O)=C1CCCC1)C(=O)C1Nc2ccccc2S1.N=C(N)NCCCC(=NC(O)=C1CCCC1)C(O)=C1Nc2ccccc2S1.N=C(N)NCCCC(=NC(O)=C1CCCC1)C(O)c1nc2ccccc2s1.N=C(N)NCCCC(N=C(O)C1=CCCC1)=C(O)C1Nc2ccccc2S1.N=C(N)NCCCC(N=C(O)C1=CCCC1)C(=O)C1Nc2ccccc2S1.N=C(N)NCCCC(N=C(O)C1=CCCC1)C(O)=C1Nc2ccccc2S1.N=C(N)NCCCC(N=C(O)C1=CCCC1)C(O)c1nc2ccccc2s1.N=C(N)NCCCC(N=C(O)C1CCCC1)=C(O)c1nc2ccccc2s1.N=C(N)NCCCC(N=C(O)C1CCCC1)C(=O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(=O)C1=CCCC1)=C(O)C1Nc2ccccc2S1.N=C(N)NCCCC(NC(=O)C1=CCCC1)C(=O)C1Nc2ccccc2S1.N=C(N)NCCCC(NC(=O)C1=CCCC1)C(O)=C1Nc2ccccc2S1.N=C(N)NCCCC(NC(=O)C1=CCCC1)C(O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(=O)C1CCCC1)=C(O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(=O)C1CCCC1)C(=O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(O)=C1CCCC1)=C(O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(O)=C1CCCC1)C(=O)c1nc2ccccc2s1.NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1.NC(N)=NCCCC(=NC(=O)C1CCCC1)C(O)=C1Nc2ccccc2S1.NC(N)=NCCCC(=NC(=O)C1CCCC1)C(O)c1nc2ccccc2s1.NC(N)=NCCCC(=NC(O)=C1CCCC1)C(=O)C1Nc2ccccc2S1.NC(N)=NCCCC(=NC(O)=C1CCCC1)C(O)=C1Nc2ccccc2S1.NC(N)=NCCCC(=NC(O)=C1CCCC1)C(O)c1nc2ccccc2s1.NC(N)=NCCCC(N=C(O)C1=CCCC1)=C(O)C1Nc2ccccc2S1.NC(N)=NCCCC(N=C(O)C1=CCCC1)C(=O)C1Nc2ccccc2S1.NC(N)=NCCCC(N=C(O)C1=CCCC1)C(O)=C1Nc2ccccc2S1.NC(N)=NCCCC(N=C(O)C1=CCCC1)C(O)c1nc2ccccc2s1.NC(N)=NCCCC(N=C(O)C1CCCC1)=C(O)c1nc2ccccc2s1.NC(N)=NCCCC(N=C(O)C1CCCC1)C(=O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(=O)C1=CCCC1)=C(O)C1Nc2ccccc2S1.NC(N)=NCCCC(NC(=O)C1=CCCC1)C(=O)C1Nc2ccccc2S1.NC(N)=NCCCC(NC(=O)C1=CCCC1)C(O)=C1Nc2ccccc2S1.NC(N)=NCCCC(NC(=O)C1=CCCC1)C(O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(=O)C1CCCC1)=C(O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(=O)C1CCCC1)C(=O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(O)=C1CCCC1)=C(O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(O)=C1CCCC1)C(=O)c1nc2ccccc2s1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 40,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "6d43e7beb56d7a1220cb358853a280f152e196a08f19a64fff8bb4a8a27389cd",
+      "inference_fingerprint": "07789fa6471509401579cc051bd031d3d456123c6f978fdc2930f1a4ed4661c0",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.12",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CCSC1=NN=C(O)NC1N=N\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\", \"CCSC1=NN=C(N)NC1=NO\",",
+      "parsed": null,
+      "ground_truth": "CCSC1=NN=C(O)NC1N=N.CCSC1=NNC(=O)NC1N=N.CCSC1=NNC(O)=NC1N=N",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 3,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "79ec62eb55bfcb07d9fe641a078a6ba2d09bdeae62583e21435acc2af1c10941",
+      "inference_fingerprint": "35f56a87d88013105cd8146b897f70acd823d885661fdcb40502a766b1594d99",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.13",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC",
+      "parsed": null,
+      "ground_truth": "Clc1ccc(CN=C2CC=CC=N2)cc1.Clc1ccc(CN=c2cccc[nH]2)cc1.Clc1ccc(CNc2ccccn2)cc1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 3,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "f35300a39a79aee45b014312a4d9081ea7dd66b3bdee4b57b3a16f2e1380baa0",
+      "inference_fingerprint": "00e463633b65fa8e1e713b5163b6e058bc81117e7b3deb8d425c21a49ebf951f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.14",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"C=C(O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\", \"CC(=O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\", \"C=C(O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\", \"CC(=O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\"]}",
+      "parsed": "C=C(O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\nCC(=O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\nC=C(O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\nCC(=O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1",
+      "ground_truth": "C=C(O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1.CC(=O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1",
+      "score": {
+        "correct": false,
+        "jaccard": 1.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 1.0,
+        "sorensen": 0.6667,
+        "n_pred": 4,
+        "n_valid": 2,
+        "n_invalid": 0,
+        "n_duplicate": 2,
+        "n_gt": 2,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.5,
+          "f1_with_penalty": 0.6667
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "bc0a321da19a6eadb9ac1b692f358bf95791a45da9ca6693311e07b0ebf8821b",
+      "inference_fingerprint": "6fe269c0316319dfaaccdccdfac2ed07e2d93bd71513efb63c0a768ac6c921a1",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.15",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"COC(O)=CCc1ccc(NCCO)cc1\", \"COC(O)=CCc1ccc(N=CCO)cc1\", \"COC(O)=CCc1ccc(NCC=O)cc1\", \"COC(O)=CCc1ccc(N=CC=O)cc1\"]}",
+      "parsed": "COC(O)=CCc1ccc(NCCO)cc1\nCOC(O)=CCc1ccc(N=CCO)cc1\nCOC(O)=CCc1ccc(NCC=O)cc1\nCOC(O)=CCc1ccc(N=CC=O)cc1",
+      "ground_truth": "COC(=O)CCc1ccc(NCCO)cc1.COC(O)=CCc1ccc(NCCO)cc1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.2,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333,
+        "sorensen": 0.3333,
+        "n_pred": 4,
+        "n_valid": 4,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.2,
+          "f1_with_penalty": 0.3333
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "44961f31ec6f7d19ef317313d5a7b7bc2a55a39faedf968a2b0d1cc92d276932",
+      "inference_fingerprint": "3357be083064581a0fcfdd49f402e26aa9b34ce95a9e90915fc9be6fa5c92be2",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.16",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"COC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\", \"COC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\"]}",
+      "parsed": "COC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O\nCOC(=O)C(=O)C1=CC2=CCC=CC2=CC1O",
+      "ground_truth": "COC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1.COC(=O)C(=O)C1=C(O)c2ccccc2CC1.COC(=O)C(=O)C1CC=C2C=CCC=C2C1=O.COC(=O)C(=O)C1CC=c2ccccc2=C1O.COC(=O)C(=O)C1CCc2ccccc2C1=O.COC(=O)C(O)=C1CC=C2C=CCC=C2C1=O.COC(=O)C(O)=C1CC=c2ccccc2=C1O.COC(=O)C(O)=C1CCc2ccccc2C1=O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.1111,
+        "precision": 0.1,
+        "recall": 0.125,
+        "f1": 0.2,
+        "sorensen": 0.1111,
+        "n_pred": 10,
+        "n_valid": 2,
+        "n_invalid": 0,
+        "n_duplicate": 8,
+        "n_gt": 8,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.0588,
+          "f1_with_penalty": 0.1111
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "6424e06181b524c531d60946193687b27b4647f062d1bc204fb5aa6d4889348c",
+      "inference_fingerprint": "c52bfbcad731e5e118d8d4fd07d6d78b5e9a1a7594fa14ad98c6f728d9a23ff1",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.17",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"O=C(O)CSC=c1nc2c([nH]1)=CCC=C2\", \"O=C(O)CSC=c1nc2c(n1)=CCC=C2\", \"O=C(O)CSC=c1nc2c([nH]1)=CCC=C2\", \"O=C(O)CSC=c1nc2c(n1)=CCC=C2\", \"O=C(O)CSC=c1nc2c([nH]1)=CCC=C2\", \"O=C(O)CSC=c1nc2c(n1)=CCC=C2\", \"O=C(O)CSC=c1nc2c([nH]1)=CCC=C2\", \"O=C(O)CSC=c1nc2c(n1)=CCC=C2\"]}",
+      "parsed": "O=C(O)CSC=c1nc2c([nH]1)=CCC=C2\nO=C(O)CSC=c1nc2c(n1)=CCC=C2\nO=C(O)CSC=c1nc2c([nH]1)=CCC=C2\nO=C(O)CSC=c1nc2c(n1)=CCC=C2\nO=C(O)CSC=c1nc2c([nH]1)=CCC=C2\nO=C(O)CSC=c1nc2c(n1)=CCC=C2\nO=C(O)CSC=c1nc2c([nH]1)=CCC=C2\nO=C(O)CSC=c1nc2c(n1)=CCC=C2",
+      "ground_truth": "O=C(O)CSC=c1nc2c([nH]1)=CCC=C2.OC(O)=CSC=c1nc2c([nH]1)=CCC=C2",
+      "score": {
+        "correct": false,
+        "jaccard": 0.5,
+        "precision": 0.125,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "sorensen": 0.2,
+        "n_pred": 8,
+        "n_valid": 1,
+        "n_invalid": 4,
+        "n_duplicate": 3,
+        "n_gt": 2,
+        "pct_valid_smiles": 0.5,
+        "support": {
+          "jaccard_with_penalty": 0.1111,
+          "f1_with_penalty": 0.2
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "68b6a7d3557bb4f400d60e1dd695afc8ba2e156c98607f4b9f826759e0dca0d5",
+      "inference_fingerprint": "d123bd952c9f0756ba05766a53f6f275b584b9b190958bf1c54a723123257486",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.18",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\", \"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+",
+      "parsed": null,
+      "ground_truth": "C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C1OC(=C)O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C1OC(C)=O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C1OC(=C)O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C1OC(C)=O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C1OC(=C)O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C1OC(C)=O.C=C(O)OC1C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)OC(COC(C)=O)C1OC(C)=O.C=C(O)OC1C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)OC(COC(C)=O)C1OC(C)=O.C=C(O)OC1C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)OC(COC(C)=O)C1OC(C)=O.C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(=C)O)C1N=C1C=CC([N+](=O)[O-])=CC1=[N+]([O-])O.C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(=C)O)C1N=C1C=CC([N+](=O)[O-])=CC1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(=C)O)C1Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(C)=O)C1N=C1C=CC([N+](=O)[O-])=CC1=[N+]([O-])O.C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(C)=O)C1N=C1C=CC([N+](=O)[O-])=CC1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(C)=O)C1Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(=C)O)C1N=C1C=CC([N+](=O)[O-])=CC1=[N+]([O-])O.C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(=C)O)C1N=C1C=CC([N+](=O)[O-])=CC1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(=C)O)C1Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1N=C1C=CC([N+](=O)[O-])=CC1=[N+]([O-])O.C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1N=C1C=CC([N+](=O)[O-])=CC1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(C)=O.CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.CC(=O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 48,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "b1be4e5c167bd9eccf64e895af3db48eed130cceba5b5699703d283a9ba8b1c1",
+      "inference_fingerprint": "b7d2ec4c4be107565873a882810a9e1cdfe16fe5a909f434a056fab4b7cff2c2",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.19",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1\", \"CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1\", \"CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1\", \"CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1\"]}",
+      "parsed": "CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1\nCC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1\nCC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1\nCC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1",
+      "ground_truth": "CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1.CC1=C(CCC(C)NC(=O)CCl)C(C)(C)CCC1.CC1=C(CCC(C)NC(O)=CCl)C(C)(C)CCC1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.3333,
+        "precision": 0.25,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "sorensen": 0.2857,
+        "n_pred": 4,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 3,
+        "n_gt": 3,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.1667,
+          "f1_with_penalty": 0.2857
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "1cb395e29239153070bba9c203968a28ee9e6b5bfe050fc7dcc41344f9e28a8a",
+      "inference_fingerprint": "05d121ff723cdc56d45c4753db7afe7bac4c0b27f0fd092c051d9abf586791dc",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.20",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1",
+      "parsed": null,
+      "ground_truth": "COC1=C(N)CC2=C3C=CC(=N)C=C3C(N=NC(=N)S)C2=C1.COC1=C(N)CC2=C3C=CC(=N)C=C3C(N=NC(N)=S)C2=C1.COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(=N)S.COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S.COC1=CC2=C(CC1=N)C1C=CC(=N)C=C1C2N=NC(=N)S.COC1=CC2=C(CC1=N)C1C=CC(=N)C=C1C2N=NC(N)=S.COC1=CC2=C(CC1=N)c1ccc(N)cc1C2N=NC(=N)S.COC1=CC2=C(CC1=N)c1ccc(N)cc1C2N=NC(N)=S.COC1=CC2C(=C3C=CC(=N)C=C3C2N=NC(=N)S)C=C1N.COC1=CC2C(=C3C=CC(=N)C=C3C2N=NC(=N)S)CC1=N.COC1=CC2C(=C3C=CC(=N)C=C3C2N=NC(N)=S)C=C1N.COC1=CC2C(=C3C=CC(=N)C=C3C2N=NC(N)=S)CC1=N.COC1=CC2C(=CC1=N)C1=C(CC(=N)C=C1)C2N=NC(=N)S.COC1=CC2C(=CC1=N)C1=C(CC(=N)C=C1)C2N=NC(N)=S.COC1=CC2C(=CC1=N)C1=CCC(=N)C=C1C2N=NC(=N)S.COC1=CC2C(=CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S.COC1=CC2C(=CC1=N)c1ccc(N)cc1C2N=NC(=N)S.COC1=CC2C(=CC1=N)c1ccc(N)cc1C2N=NC(N)=S.COC1C=C2C(=C3C=CC(=N)C=C3C2N=NC(=N)S)C=C1N.COC1C=C2C(=C3C=CC(=N)C=C3C2N=NC(=N)S)CC1=N.COC1C=C2C(=C3C=CC(=N)C=C3C2N=NC(N)=S)C=C1N.COC1C=C2C(=C3C=CC(=N)C=C3C2N=NC(N)=S)CC1=N.COC1C=C2C(=CC1=N)C1=C(CC(=N)C=C1)C2N=NC(=N)S.COC1C=C2C(=CC1=N)C1=C(CC(=N)C=C1)C2N=NC(N)=S.COC1C=C2C(=CC1=N)C1=CCC(=N)C=C1C2N=NC(=N)S.COC1C=C2C(=CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S.COC1C=C2C(=CC1=N)c1ccc(N)cc1C2N=NC(=N)S.COC1C=C2C(=CC1=N)c1ccc(N)cc1C2N=NC(N)=S.COc1cc2c(cc1N)-c1ccc(N)cc1C2N=NC(=N)S.COc1cc2c(cc1N)-c1ccc(N)cc1C2N=NC(N)=S.COc1cc2c(cc1N)C1=C(CC(=N)C=C1)C2N=NC(=N)S.COc1cc2c(cc1N)C1=C(CC(=N)C=C1)C2N=NC(N)=S.COc1cc2c(cc1N)C1=CCC(=N)C=C1C2N=NC(=N)S.COc1cc2c(cc1N)C1=CCC(=N)C=C1C2N=NC(N)=S.COc1cc2c(cc1N)C1C=CC(=N)C=C1C2N=NC(=N)S.COc1cc2c(cc1N)C1C=CC(=N)C=C1C2N=NC(N)=S",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 36,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "mistral_small_24b",
+      "sample_fingerprint": "b7045c174bf1b2e0af4ed2238e597e1340dbdbc7d804a5cd5d776085edcd0e5a",
+      "inference_fingerprint": "b8c95773eb86c58fd4cbbc299441f582c61ad664f15dd0f3ad34b2b3cf2a7ad3",
+      "evaluator_version": "tautomer-evaluator-v5"
+    }
+  ],
+  "summary": {
+    "tautomer_detection": {
+      "correct": 10,
+      "total": 20,
+      "accuracy": 0.5
+    },
+    "tautomer_multi_detection": {
+      "correct": 9,
+      "total": 20,
+      "accuracy": 0.45
+    },
+    "tautomer_enumeration": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0,
+      "avg_jaccard": 0.1461,
+      "avg_precision": 0.0913,
+      "avg_recall": 0.1708,
+      "avg_f1": 0.195,
+      "avg_sorensen": 0.1163,
+      "avg_pct_valid_smiles": 0.335,
+      "n": 20,
+      "support": {
+        "avg_jaccard_with_penalty": 0.0731,
+        "avg_f1_with_penalty": 0.1163
+      }
+    },
+    "corrections_used": 13,
+    "coverage": {
+      "requested": 60,
+      "scored": 60,
+      "api_errors": 0,
+      "parse_failures_counted_incorrect": 12,
+      "low_confidence_parses": 0
+    },
+    "reasoning_enabled": null
+  }
+}

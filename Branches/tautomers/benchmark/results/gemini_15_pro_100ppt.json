@@ -1,0 +1,3007 @@
+{
+  "model": "google/gemini-pro-1.5",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "tautomer_detection.test.1",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.2",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.3",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.4",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.5",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.6",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.7",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.8",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.9",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.10",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.11",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.12",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.13",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.14",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.15",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.16",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.17",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.18",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.19",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.20",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.21",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.22",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.23",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.24",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.25",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.26",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.27",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.28",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.29",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.30",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.31",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.32",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.33",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.34",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.35",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.36",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.37",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.38",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.39",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.40",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.41",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.42",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.43",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.44",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.45",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.46",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.47",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.48",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.49",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.50",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.51",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.52",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.53",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.54",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.55",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.56",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.57",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.58",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.59",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.60",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.61",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.62",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.63",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.64",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.65",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.66",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.67",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.68",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.69",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.70",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.71",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.72",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.73",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.74",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.75",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.76",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.77",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.78",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.79",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.80",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.81",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.82",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.83",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.84",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.85",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.86",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.87",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.88",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.89",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.90",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.91",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.92",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.93",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.94",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.95",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.96",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.97",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.98",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "No",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.99",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_detection.test.100",
+      "task": "tautomer_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "Yes",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.1",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.2",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.3",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.4",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.5",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.6",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.7",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.8",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.9",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.10",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.11",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.12",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.13",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.14",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.15",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.16",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.17",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.18",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.19",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.20",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.21",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.22",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.23",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.24",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.25",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.26",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.27",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.28",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.29",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.30",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.31",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.32",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.33",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.34",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.35",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.36",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.37",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.38",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.39",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.40",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.41",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.42",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.43",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.44",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.45",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.46",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.47",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.48",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.49",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.50",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.51",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.52",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.53",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.54",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.55",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.56",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.57",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.58",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.59",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.60",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.61",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.62",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.63",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.64",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.65",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.66",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.67",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.68",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.69",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.70",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.71",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.72",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.73",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.74",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.75",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.76",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.77",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.78",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.79",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.80",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.81",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.82",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.83",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.84",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.85",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.86",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.87",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.88",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.89",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.90",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.91",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.92",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.93",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.94",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.95",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.96",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.97",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.98",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.99",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.100",
+      "task": "tautomer_multi_detection",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.1",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=S(=O)(CCCC=S(O)(O)C=CCCC=C1NCCN1CCO)CCCCCC2=NCCN2CCO.O=S(=O)(CCCC=S(O)(O)C=CCCC=C1NCCN1CCO)CCCCC=C2NCCN2CCO.O=S(=O)(CCCC=S(O)(O)C=CCCCC1=NCCN1CCO)CCCCCC2=NCCN2CCO.O=S(=O)(CCCC=S(O)(O)C=CCCCC1=NCCN1CCO)CCCCC=C2NCCN2CCO",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.2",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(O)C(N=NC1NC(=O)C=C(N1)C)=C.O=C(O)C(N=NC1NC(=O)CC(=C)N1)=C.O=C(O)C(N=NC1N=C(O)CC(=C)N1)=C.O=C(O)C(N=NC1N=C(O)C=C(N1)C)=C.O=C(O)C(N=NC1N=C(C)CC(=O)N1)=C.O=C(O)C(N=NC1NC(O)=CC(=C)N1)=C.O=C(O)C(N=NC1N=C(O)CC(=N1)C)=C.O=C(O)C(N=NC1N=C(C=C(O)N1)C)=C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.3",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(=C1C=CCCN1)C3=C4C=CC=CC4(NC(N=C2C=CC(=CC2)Cl)C3).OC(=C1C=CCCN1)C3=C4C=CC=CC4(NC(NC2=CC=C(C=C2)Cl)C3).O=C(C1=CCCCN1)C3=C4C=CC=CC4(NC(N=C2C=CC(=CC2)Cl)C3).O=C(C1=CCCCN1)C3=C4C=CC=CC4(NC(NC2=CC=C(C=C2)Cl)C3)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.4",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC3C=CC(=NC1=CC(OC)=CC2=CC=CN=C12)CC3(=CN(CC)CC).OC3C=CC(=NC=1C=C(OC)C=C2C=CC=NC=12)CC3(=CN(CC)CC).OC1C=CC(=CC1(=CN(CC)CC))NC3=CC(OC)=CC2=CC=CN=C23.OC1C=CC(=CC1(=CN(CC)CC))NC3=CC(OC)=CC=2C=CC=NC=23.OC1C=CC(=CC1(=CN(CC)CC))NC=3C=C(OC)C=C2C=CC=NC2=3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.5",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(N=NC1C=CC(C=C1Cl)Cl)CC3=C(O)N=C2C=CC=CC2S3.O=C(N=NC1C=CC(C=C1Cl)Cl)CC3C(=O)N=C2C=CC=CC2S3.O=C3N=C1C=CC=CC1SC3(=CC(=O)NNC2C=CC(C=C2Cl)Cl).OC(N=NC1C=CC(C=C1Cl)Cl)=CC3=C(O)N=C2C=CC=CC2S3.O=C3N=C1C=CC=CC1SC3(C=C(O)N=NC2C=CC(C=C2Cl)Cl).O=C3N=C1C=CC=CC1SC3(=CC(O)=NNC2C=CC(C=C2Cl)Cl)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.6",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C1NC(=O)N(C=C1COS(=O)(O)=CCOS(=O)(O)=CCOS(=O)(O)=CCOS(=O)(=O)CCOS(=O)(O)C=COS(=O)(O)C=COS(=O)(O)C=C)C2OC(CO)C(F)C2.O=C1N=C(O)N(C=C1COS(=O)(O)=CCOS(=O)(O)=CCOS(=O)(O)=CCOS(=O)(=O)CCOS(=O)(O)C=COS(=O)(O)C=COS(=O)(O)C=C)C2OC(CO)C(F)C2.O=C1N=C(O)C(=CN1C2OC(CO)C(F)C2)COS(=O)(O)=CCOS(=O)(O)=CCOS(=O)(O)=CCOS(=O)(=O)CCOS(=O)(O)C=COS(=O)(O)C=COS(=O)(O)C=C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.7",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(OCC)C=1C(=C)NC(=C(O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C).O=C(OCC)C=1N=C(C)C(C(=O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1N=C(C)C(C(=O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C(C(=O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1C(=NC(=C(O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C)C(C(=O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1NC(=C)C(=C(O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1N=C(C)C(C(=O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1C(=C)NC(C(=O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1N=C(C(=C(O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1C(=C)NC(=C(O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1NC(=C(C(=O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C)C(=C(O)OCC)C=1C2NC(=C(C(=O)OCC)C2(=C))C.O=C(OCC)C1=NC(=C(C(=O)OCC)C1C2N=C(C(=C(O)OCC)C2(=C))C)C.O=C(OCC)C=1C(=C)NC(=C(O)OCC)C=1C2NC(=C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C(C(=O)OCC)C=1C2NC(=C(C(=O)OCC)C2(=C))C)C.O=C(OCC)C=1NC(=C)C(=C(O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1C(=C)NC(=C(O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C.O=C(OCC)C1=NC(=C(C(=O)OCC)C1C2NC(=C)C(=C(O)OCC)C2(=C))C.O=C(OCC)C=1C(=NC(=C(O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C)C(C(=O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C).O=C(OCC)C=1C(=C)NC(C(=O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C).O=C(OCC)C=1NC(=C)C(=C(O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C).O=C(OCC)C1=C(NC(C1(=C))C2=C(C(=O)OCC)C(=C)NC2(C(=O)OCC))C.O=C(OCC)C=1C(=NC(C(=O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C)C(C(=O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1C(=NC(=C(O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C)C(=C(O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C.O=C(OCC)C=1C(=NC(C(=O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C))C.O=C(OCC)C1=NC(=C(C(=O)OCC)C1C2NC(=C(C(=O)OCC)C2(=C))C)C.O=C(OCC)C=1NC(=C)C(C(=O)OCC)C=1C2NC(=C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1N=C(C(=C(O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C))C.O=C(OCC)C=1C(=C)NC(C(=O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C.O=C(OCC)C=1C(=C)NC(C(=O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1N=C(C)C(C(=O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C).O=C(OCC)C=1N=C(C)C(C(=O)OCC)C=1C2NC(=C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1C(=NC(C(=O)OCC)C=1C2NC(=C(C(=O)OCC)C2(=C))C)C.O=C(OCC)C=1N=C(C(=C(O)OCC)C=1C2NC(=C(C(=O)OCC)C2(=C))C)C.O=C(OCC)C1=NC(=C(C(=O)OCC)C1C2NC(=C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1C(=NC(C(=O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C)C.O=C(OCC)C=1C(=NC(=C(O)OCC)C=1C2NC(=C(C(=O)OCC)C2(=C))C)C.O=C(OCC)C=1N=C(C(=C(O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1C(=NC(=C(O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C)C.O=C(OCC)C=1N=C(C(=C(O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C)C.O=C(OCC)C=1C(=NC(C(=O)OCC)C=1C2N=C(C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C(C(=O)OCC)C=1C2NC(=C)C(=C(O)OCC)C2(=C))C.O=C(OCC)C=1NC(=C)C(C(=O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C.O=C(OCC)C1=NC(=C(C(=O)OCC)C1C2N=C(C)C(C(=O)OCC)C2(=C))C.O=C(OCC)C=1C(=C)NC(=C(O)OCC)C=1C2NC(=C)C(C(=O)OCC)C2(=C).O=C(OCC)C=1NC(=C(C(=O)OCC)C=1C2N=C(C(=C(O)OCC)C2(=C))C)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.8",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=NC4CC3=CCC2C(CCC1(CC)(C2(CCC1(C#C)(OC(=O)C))))C3CC4.O=C(OC3(C#C)(CCC2C4CC=C1CC(=NO)CCC1C4(CCC23(CC))))C.C#CC3(OC(O)=C)(CCC2C4CC=C1CC(=NO)CCC1C4(CCC23(CC))).O=NC4CC3=CCC2C(CCC1(CC)(C2(CCC1(C#C)(OC(O)=C))))C3CC4",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.9",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2N=C(CSCC1=CC=CC=C1)C(O)N2.OC=2N=C(CSCC1=CC=CC=C1)C(O)N=2",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.10",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(C1=CC=CC=C1)=C3C(O)=C2C(=CCCC2)C(O)C3(N).O=C(C1=CC=CC=C1)C3C(O)=C2C(=CCCC2)C(O)C3(N).O=C2C1=C(CCCC1)C(O)C(N)C2=C(O)C3=CC=CC=C3.O=C(C1=CC=CC=C1)C3C(=O)C2=C(CCCC2)C(O)C3(N)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.11",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC=2N=CN=C1C=2(N=CN1CCN(CCO)CCO).O=C1N=CN=C2N(C=NC12)CCN(CCO)CCO.O=C2NC=NC1=C2(N=CN1CCN(CCO)CCO).O=C2N=CNC1=C2(N=CN1CCN(CCO)CCO).OC2=NC=NC1=C2(N=CN1CCN(CCO)CCO).OCCN(CCO)CCN2C=NC=1C(O)=NC=NC=12",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.12",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(N=C(CSSCC(=NC(O)=C(OC=1C=C(C(=CC=1Cl)Cl)Cl)C)C(O)O)C(O)O)=C(OC=2C=C(C(=CC=2Cl)Cl)Cl)C.O=C(N=C(CSSCC(=NC(=O)C(OC=1C=C(C(=CC=1Cl)Cl)Cl)C)C(O)O)C(O)O)C(OC=2C=C(C(=CC=2Cl)Cl)Cl)C.O=C(N=C(CSSCC(=NC(O)=C(OC=1C=C(C(=CC=1Cl)Cl)Cl)C)C(O)O)C(O)O)C(OC=2C=C(C(=CC=2Cl)Cl)Cl)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.13",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "COC=1C=CC=2C(CCOC=2(C=1))=NNC(N)=S.N(N=C1C=2C=CC(OC)=CC=2(OCC1))=C(N)S.N(NC(N)=S)=C1C=2C=CC(OC)=CC=2(OCC1).N=C(NN=C1C=2C=CC(OC)=CC=2(OCC1))S",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.14",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N=C(N=NC1CCCCCC1)S.N(=NC1CCCCCC1)C(N)=S",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.15",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(O)=CC2C(N=C1C=CC(C=C12)C3=CC=CC=C3)=C.O=C(O)CC2C(N=C1C=CC(C=C12)C3=CC=CC=C3)=C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.16",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2C=1C=CC=CC=1C(C)(C)CC(=O)C2C3=CC=C(C=C3)[N+](=O)[O-].O=C2C=1C=CC=CC=1C(C)(C)CC(=O)C2=C3C=CC(=CC3)[N+](=O)[O-].O=C2C=1C=CC=CC=1C(C=C(O)C2=C3C=CC(=CC3)[N+](=O)[O-])(C)C.O=C2C=1C=CC=CC=1C(C=C(O)C2C3=CC=C(C=C3)[N+](=O)[O-])(C)C.O=C3C(C1=CC=C(C=C1)[N+](=O)[O-])=C(O)C=2C=CC=CC=2C(C)(C)C3.O=C2C=1C=CC=CC=1C(C)(C)CC(O)=C2C3=CC=C(C=C3)[N+](=O)[O-].CC2(C)(CC(=O)C(=C(O)C=1C=CC=CC=12)C3=CC=C(C=C3)[N+](=O)[O-]).O=[N+]([O-])C1=CC=C(C=C1)C=2C(O)=CC(C=3C=CC=CC=3(C=2(O)))(C)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.17",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(OCC1=CC=CC=C1)NCC(O)=NNC=2C=CC=CC=2Cl.O=C(NNC1=CC=CC=C1Cl)CN=C(O)OCC2=CC=CC=C2.O=C(OCC1=CC=CC=C1)NC=C(O)NNC=2C=CC=CC=2Cl.O=C(OCC1=CC=CC=C1)NC=C(O)NNC2=CC=CC=C2Cl.O=C(NNC=1C=CC=CC=1Cl)CN=C(O)OCC2=CC=CC=C2.OC(=NCC(O)=NN=C1C(=CC=CC1)Cl)OCC2=CC=CC=C2.O=C(OCC1=CC=CC=C1)NCC(=O)NNC=2C=CC=CC=2Cl.O=C(OCC1=CC=CC=C1)NC=C(O)NN=C2C(=CC=CC2)Cl.OC(=NCC(O)=NNC1=CC=CC=C1Cl)OCC2=CC=CC=C2.OC(=NC=C(O)NNC1=CC=CC=C1Cl)OCC2=CC=CC=C2.O=C(CNC(=O)OCC1=CC=CC=C1)NNC=2C=CC=CC=2Cl.O=C(OCC1=CC=CC=C1)NCC(O)=NN=C2C(=CC=CC2)Cl.O=C(OCC1=CC=CC=C1)NCC(=O)NN=C2C(=CC=CC2)Cl.O=C(OCC1=CC=CC=C1)NCC(=O)NNC2=CC=CC=C2Cl.OC(=NC=C(O)NN=C1C(=CC=CC1)Cl)OCC2=CC=CC=C2.O=C(OCC1=CC=CC=C1)NCC(O)=NNC2=CC=CC=C2Cl.OC(=NC=C(O)NNC=1C=CC=CC=1Cl)OCC2=CC=CC=C2.OC(=NCC(O)=NNC=1C=CC=CC=1Cl)OCC2=CC=CC=C2.O=C(NN=C1C(=CC=CC1)Cl)CN=C(O)OCC2=CC=CC=C2",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.18",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "COC(=O)C1CCN2CCC(O)C12.O=C(OC)C2CCN1CCC(O)C12.OC(OC)=C1CCN2CCC(O)C12",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.19",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(C=NCCC1=CC=CC=C1)=C2C=C(NC3C(=C(C=CC23)Cl)C)C4=CC=C(C=C4)Cl.O=C(C1=CC(=NC2C(=C(C=CC12)Cl)C)C3=CC=C(C=C3)Cl)CNCCC4=CC=CC=C4.O=C(C=NCCC1=CC=CC=C1)C2C=C(NC3C(=C(C=CC23)Cl)C)C4=CC=C(C=C4)Cl.OC(=CNCCC1=CC=CC=C1)C2=CC(=NC3C(=C(C=CC23)Cl)C)C4=CC=C(C=C4)Cl",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.20",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(=NN(C)C)OCCCl.CN(C)NC(=O)OCCCl.O=C(OCCCl)NN(C)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.21",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=NN(C(=O)N=C2C=CC(C(=NC(=O)C1=CC=CC=C1)C2)C)CCCl.O=NN(C(O)=NC2=CC=C(C(=NC(=O)C1=CC=CC=C1)C2)C)CCCl.O=NN(C(=O)NC2=CC=C(C(N=C(O)C1=CC=CC=C1)=C2)C)CCCl.O=NN(C(O)=NC1=CC=C(C(=C1)NC(=O)C2=CC=CC=C2)C)CCCl.O=NN(C(O)=NC2=CC=C(C(N=C(O)C1=CC=CC=C1)=C2)C)CCCl.O=NN(C(O)=NC2=CC(=NC(=O)C1=CC=CC=C1)C(=CC2)C)CCCl.O=NN(C(=O)N=C2C=CC(C(N=C(O)C1=CC=CC=C1)=C2)C)CCCl.O=NN(C(=O)N=C2CC=C(C(=NC(=O)C1=CC=CC=C1)C2)C)CCCl.O=NN(C(=O)NC1=CC=C(C(=C1)NC(=O)C2=CC=CC=C2)C)CCCl.O=NN(C(O)=NC=1C=CC(=C(C=1)NC(=O)C2=CC=CC=C2)C)CCCl.O=NN(C(O)=NC=2C=CC(C(=NC(=O)C1=CC=CC=C1)C=2)C)CCCl.O=NN(C(=O)NC=2C=CC(=C(N=C(O)C1=CC=CC=C1)C=2)C)CCCl.O=NN(C(=O)NC=2C=CC(C(=NC(=O)C1=CC=CC=C1)C=2)C)CCCl.O=NN(C(=O)N=C2C=C(N=C(O)C1=CC=CC=C1)C(=CC2)C)CCCl.O=NN(C(=O)NC2=CC(=NC(=O)C1=CC=CC=C1)C(=CC2)C)CCCl.O=NN(C(=O)N=C1C=CC(C(=C1)NC(=O)C2=CC=CC=C2)C)CCCl.CC2=CC=C(C=C2(NC(=O)C1=CC=CC=C1))NC(=O)N(CCCl)N=O.O=NN(C(O)=NC=2C=CC(=C(N=C(O)C1=CC=CC=C1)C=2)C)CCCl.O=NN(C(=O)N=C2C=CC(=C(NC(=O)C1=CC=CC=C1)C2)C)CCCl.O=NN(C(=O)N=C2C=C(NC(=O)C1=CC=CC=C1)C(=CC2)C)CCCl.O=NN(C(=O)NC2=CC=C(C(=NC(=O)C1=CC=CC=C1)C2)C)CCCl.O=NN(C(=O)N=C2C=CC(=C(N=C(O)C1=CC=CC=C1)C2)C)CCCl.O=NN(C(=O)NC=1C=CC(=C(C=1)NC(=O)C2=CC=CC=C2)C)CCCl",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.22",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(=CN(CCCCCC)CCCCCC)C=2C=C(N=C1C=C(C(OC)CC1=2)Cl)C3=CC=CC=C3.O=C(C=2C=C(N=C1C=C(C(OC)CC1=2)Cl)C3=CC=CC=C3)CN(CCCCCC)CCCCCC",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.23",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2C1=CC=C(C=C1SC3=C(C=CC(=NCCN(CC)CC)C23)C)C.CCN(CC)CCNC=3C=CC(C)=C2C=3(C(=O)C1=CC=C(C)C=C1S2).O=C2C1=CC=C(C=C1SC=3C(=CC=C(NCCN(CC)CC)C2=3)C)C.O=C2C1=CC=C(C=C1SC3=C(C=CC(NCCN(CC)CC)=C23)C)C.OC=2C1=CC=C(C=C1SC=3C=2C(=NCCN(CC)CC)C=CC=3C)C.O=C2C1=CC=C(C=C1SC3=C2C(=NCCN(CC)CC)CC=C3C)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.24",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(OCC)C(C=CCC)C(=O)OCC.O=C(OCC)C(C=CCC)=C(O)OCC",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.25",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(OCC)=CC1=CC2=CC(OC)=C(OC)CC2(=NC1(O)).OC(OCC)=CC1=CC2=CC(OC)=C(OC)C=C2(NC1(O)).OC(OCC)=CC1=CC=2C=C(OC)C(OC)=CC=2(NC1(O)).OC(OCC)=CC1=CC2C=C(OC)C(OC)=CC2(=NC1(O))",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.26",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(OCC)C(=NO)C1=CC=CC=[N+]1CC2=CC=CC=C2.O=C(OCC)C(=NO)C=1C=CC=C[N+]=1CC2=CC=CC=C2.O=NC(C(=O)OCC)C1=CC=CC=[N+]1CC2=CC=CC=C2.CCOC(=O)C(=NO)C=2C=CC=C[N+]=2(CC1=CC=CC=C1).O=NC(C(=O)OCC)=C1C=CCC=[N+]1CC2=CC=CC=C2.O=NC(=C(O)OCC)C1=CC=CC=[N+]1CC2=CC=CC=C2.O=NC(=C(O)OCC)C=1C=CC=C[N+]=1CC2=CC=CC=C2.O=NC(C(=O)OCC)C=1C=CC=C[N+]=1CC2=CC=CC=C2",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.27",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2C=CC=CC2(=CN=NC(N=NCC=1C=CC=CC=1(O))N).O=C2C=CC=CC2(=CN=NC(N=NCC1=CCC=CC1(=O))N).O=C2C=CC=CC2(=CN=NC(N=NCC1=CC=CCC1(=O))N).O=C2C=CC=CC2(=CN=NC(N=NCC1C=CC=CC1(=O))N).O=C2C=CC=CC2(=CN=NC(N=NCC1=CC=CC=C1(O))N)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.28",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(NN=CC=1C=CC(=CC=1C)N(CCCl)CCCl)C(=C2C=CC=CC2)CC=3C=CC=4OCCOC=4(C=3).OC(=NN=CC=1C=CC(=CC=1C)N(CCCl)CCCl)C(=C2C=CC=CC2)CC=3C=CC=4OCCOC=4(C=3)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.29",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(OCC)=CCCCC(=NN=C1C=CCC=C1)C.O=C(OCC)CCCCC(=NN=C1C=CCC=C1)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.30",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC=2C1=CC=CC=C1SC=3C=2C(=NCCO)C=CC=3C.O=C2C1=CC=CC=C1SC3=C(C=CC(=NCCO)C23)C.CC=2C=CC(NCCO)=C3C(=O)C1=CC=CC=C1SC=23.O=C2C1=CC=CC=C1SC=3C(=CCC(=NCCO)C2=3)C.O=C2C1=CC=CC=C1SC=3C(=CC=C(NCCO)C2=3)C.O=C2C1=CC=CC=C1SC3=C(C=CC(NCCO)=C23)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.31",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N(N=C1C(=NN(C1(=C))C(N)=S)C)=C2C=CC(C=C2C)C.N=C(N2N=C(C(=NN=C1C=CC(C=C1C)C)C2(=C))C)S",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.32",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=[N+]([O-])C1=CC=C(C=C1)S(=O)(O)=C2C=CC(=NC(O)=C)C=C2.O=C(N=C1C=CC(C=C1)=S(=O)(O)C2=CC=C(C=C2)[N+](=O)[O-])C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.33",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(N=C1C=C(OC)C(=NC(O)=C)CC1)=C.O=C(N=C1C(OC)=CC(=NC(O)=C)CC1)C.O=C(N=C1C=C(OC)C(=NC(=O)C)CC1)C.O=C(N=C1C=C(OC)C(=NC(O)=C)CC1)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.34",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=CC(O)C(O)=C(O)C(O)C(NC1=CC=C(C=C1)S(=O)(=O)C2=CC=C(C=C2)NC(C(O)C(O)=C(O)C(O)CO)=S(O)(O)O)S(O)(O)O.O=CC(O)=C(O)C(O)C(O)C(NC1=CC=C(C=C1)S(=O)(=O)C2=CC=C(C=C2)NC(C(O)C(=O)C(O)C(O)CO)=S(O)(O)O)S(O)(O)O.O=CC(=O)C(O)C(O)C(O)C(NC1=CC=C(C=C1)S(=O)(=O)C2=CC=C(C=C2)NC(C(O)C(=O)C(O)C(O)CO)=S(O)(O)O)S(O)(O)O.O=CC(O)C(O)=C(O)C(O)C(NC1=CC=C(C=C1)S(=O)(=O)C2=CC=C(C=C2)NC(C(O)C(=O)C(O)C(O)CO)=S(O)(O)O)S(O)(O)O.O=CC(O)=C(O)C(O)C(O)C(NC1=CC=C(C=C1)S(=O)(=O)C2=CC=C(C=C2)NC(C(O)C(O)=C(O)C(O)CO)=S(O)(O)O)S(O)(O)O.O=CC(=O)C(O)C(O)C(O)C(NC1=CC=C(C=C1)S(=O)(=O)C2=CC=C(C=C2)NC(C(O)C(O)=C(O)C(O)CO)=S(O)(O)O)S(O)(O)O",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.35",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C3C2=NC(O)=C(C=C=CC(C)C(O)C(C)C(O)C(C)C(OC(O)=C)C(C)C(OC)C=COC1(OC4=C(C1(=O))C(C(=O)C2CNN=C(O)N)=C3C(O)=C4C)C)C.O=C1N=C3C(=O)C=4C(O)=C(C=2OC(OC=CC(OC)C(C)C(OC(O)=C)C(C)C(O)C(C)C(O)C(C=C=CC1C)C)(C(=O)C=2C=4(C(=O)C3CNN=C(O)N))C)C.O=C1N=C3C(=O)C=4C(O)=C(C=2OC(OC=CC(OC)C(C)C(OC(O)=C)C(C)C(O)C(C)C(O)C(C=C=CC1C)C)(C(=O)C=2C=4(C(O)=C3CNN=C(O)N))C)C.O=C1N=C3C(=O)C=4C(O)=C(C=2OC(OC=CC(OC)C(C)C(OC(O)=C)C(C)C(O)C(C)C(O)C(C=C=CC1C)C)(C(=O)C=2C=4(C(=O)C3CNNC(=N)O))C)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.36",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(NC=C1NC=CC(=C)C1(F))CN3C(=O)C(=NCC(F)(F)C2=CC=CC=[N+]2)[N+]C=C3C.O=C2C(=NCC(F)(F)C1=CC=CC=[N+]1)[N+]C=C(N2CC(O)=NC=C3NC=CC(=C)C3(F))C.O=C3C(=NCC(F)(F)C1=CC=CC=[N+]1)[N+]C=C(N3(C=C(O)NC=C2NC=CC(=C)C2(F)))C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.37",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=S(=O)(C1=CC=C(C=C1)C2=NC(ON2)C(=C)C(N)=C(O)N3CCCC3)C.O=S(=O)(C1=CC=C(C=C1)C2=NOC(N2)C(=C)C(=N)C(O)N3CCCC3)C.O=S(=O)(C1=CC=C(C=C1)C2=NOC(N2)C(=C)C(N)=C(O)N3CCCC3)C.O=S(=O)(C1=CC=C(C=C1)C2=NC(ON2)C(=C)C(=N)C(O)N3CCCC3)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.38",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2C(N=CC(COP(=O)(O)O)C2(C=NC1=C(O)NOC1))C.O=C2NOCC2(NC=C1C(=O)C(N=CC1COP(=O)(O)O)C).O=C2NOCC2(N=CC1C(O)=C(N=CC1(COP(=O)(O)O))C).O=P(O)(O)OCC2C=NC(=C(O)C2(=CNC1=C(O)NOC1))C.O=C2NOCC2(NC=C1C(O)=C(N=CC1COP(=O)(O)O)C).O=C2NOCC2(N=CC1C(=O)C(N=CC1(COP(=O)(O)O))C).O=P(O)(O)OCC2C=NC(=C(O)C2(C=NC1=C(O)NOC1))C.O=C2C(=CNC1=C(O)NOC1)C(C=NC2C)COP(=O)(O)O.O=P(O)(O)OCC2C=NC(C(O)=C2(C=NC1C(O)=NOC1))C.O=P(O)(O)OCC2C=NC(=C(O)C2(C=NC1C(O)=NOC1))C.O=P(O)(O)OCC2C=NC(=C(O)C2(=CNC1C(O)=NOC1))C.O=C2C(=CNC1C(O)=NOC1)C(C=NC2C)COP(=O)(O)O.O=C2NOCC2(N=CC1=C(O)C(N=CC1COP(=O)(O)O)C).O=P(O)(O)OCC2C=NC(C(O)=C2(C=NC1=C(O)NOC1))C.O=C2C(N=CC(COP(=O)(O)O)C2(C=NC1C(O)=NOC1))C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.39",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2C(=NN=C1C=CC(=CC1S(=O)(=O)N(C)C)C)C(O)=NC=3C=CC=CC2=3.O=C2C(=NN=C1C=CC(=CC1S(=O)(=O)N(C)C)C)C(O)=NC3=CC=CC=C23.O=C2NC3=CC=CC=C3(C(=O)C2(=NN=C1C=CC(=CC1S(=O)(=O)N(C)C)C)).O=C3N=C1C(=CC=CC1)C(=O)C3(=NN=C2C=CC(=CC2S(=O)(=O)N(C)C)C).O=C2N=C3C=CC=CC3(C(=O)C2(=NN=C1C=CC(=CC1S(=O)(=O)N(C)C)C)).O=C2N=C3C=CCC=C3(C(=O)C2(=NN=C1C=CC(=CC1S(=O)(=O)N(C)C)C)).O=C2NC=3C=CC=CC=3(C(=O)C2(=NN=C1C=CC(=CC1S(=O)(=O)N(C)C)C)).O=C2N=C3C=CC=CC3(=C(O)C2(=NN=C1C=CC(=CC1S(=O)(=O)N(C)C)C))",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.40",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C4C=CCCC4(=CC3=NC(=CC2C3(=NC=1C=CCCC=12))C(O)O).O=C4C(=CC3=NC(=CC2C3(=NC=1C=CCCC=12))C(O)O)CC=CC4.OC4=CC=CCC4(=CC3=NC(=CC2C3(=NC=1C=CCCC=12))C(O)O)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.41",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=[N+]([O-])C3=CC=C(O)C(C=NN=C(NC=1C=CC2=CN=NC2(C=1))S)=C3.O=[N+]([O-])C3=CC=C(O)C(C=NNC(NC=1C=CC2=CN=NC2(C=1))=S)=C3.O=C3C(C=NN=C(NC=1C=CC2=CN=NC2(C=1))S)=CC(=CC3)[N+](=O)[O-].O=C3C(C=NNC(NC=1C=CC2=CN=NC2(C=1))=S)=CC(=CC3)[N+](=O)[O-].O=[N+]([O-])C3=CC=C(O)C(C=NNC(=NC=1C=CC2=CN=NC2(C=1))S)=C3.O=C3C(C=NNC(=NC=1C=CC2=CN=NC2(C=1))S)=CC(=CC3)[N+](=O)[O-]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.42",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C3C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC4=CC(=CC(NC=C(O)O)=C34)S(=O)(=O)O)S(=O)(=O)O.O=C(O)CN=C3C=C(C=C4C=C(C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=O)C34)S(=O)(=O)O)S(=O)(=O)O.O=S(=O)(O)C3=CC(=NC=C(O)O)C4=C(O)C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC4(=C3))S(=O)(=O)O.O=C3C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC=4C=C(CC(=NC=C(O)O)C3=4)S(=O)(=O)O)S(=O)(=O)O.O=C(O)CN=C3C=4C(=O)C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC=4(C=C(C3)S(=O)(=O)O))S(=O)(=O)O.O=C3C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC=4C=C(C=C(NC=C(O)O)C3=4)S(=O)(=O)O)S(=O)(=O)O.O=C3C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC4=C3C(=NC=C(O)O)C=C(C4)S(=O)(=O)O)S(=O)(=O)O.O=C(O)CNC4=CC(=CC=3C=C(C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=O)C=34)S(=O)(=O)O)S(=O)(=O)O.O=C(O)CN=C3C=C(CC=4C=C(C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=O)C3=4)S(=O)(=O)O)S(=O)(=O)O.O=C(O)CNC=4C=C(C=C3C=C(C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=O)C3=4)S(=O)(=O)O)S(=O)(=O)O.O=C(O)CN=C3C=C(C=C4C=C(C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(O)=C34)S(=O)(=O)O)S(=O)(=O)O.O=C3C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC4=CC(=CC(=NC=C(O)O)C34)S(=O)(=O)O)S(=O)(=O)O.O=C3C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC4=CC(=CC(N=CC(O)O)=C34)S(=O)(=O)O)S(=O)(=O)O.O=C3C(=NN=C2C=1C=CC=CC=1C(=CC2)S(=O)(=O)O)C(=CC=4C=C(C=C(N=CC(O)O)C3=4)S(=O)(=O)O)S(=O)(=O)O",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.43",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=NC3C(=O)C4(C)(CCC2C=1C=CC(O)=CC=1CCC2C4(C3)).O=NC2C(=O)C3(C)(CCC1C4C=CC(=O)CC4(=CCC1C3(C2))).O=C2C(=NO)CC3C4CCC=1C=C(O)C=CC=1C4(CCC23(C)).O=NC3=C(O)C4(C)(CCC2C=1C=CC(O)=CC=1CCC2C4(C3)).O=C1C=CC4C(=C1)CCC2C4(CCC3(C(=O)C(=NO)CC23)(C)).O=NC2=C(O)C3(C)(CCC1C4C=CC(O)=CC4(=CCC1C3(C2))).O=NC2=C(O)C3(C)(CCC1C4C=CC(=O)C=C4(CCC1C3(C2))).O=C2C(=NO)CC3C4CC=C1C(=CCC(=O)C1)C4(CCC23(C)).O=NC3C(=O)C4(C)(CCC2C1=CC=C(O)C=C1CCC2C4(C3)).O=C2C(=NO)CC3C4CC=C1C=C(O)C=CC1C4(CCC23(C)).O=NC3=C(O)C4(C)(CCC2C=1C=CC(=O)CC=1CCC2C4(C3)).O=NC2C(=O)C3(C)(CCC1C4C=CC(O)=CC4(=CCC1C3(C2))).O=C1C=CC2=C(C1)CCC3C2CCC4(C(=O)C(=NO)CC34)(C).O=NC2C(=O)C3(C)(CCC1C4C=CC(=O)C=C4(CCC1C3(C2))).CC23(CCC1C=4C=CC(O)=CC=4(CCC1C3(CC(=NO)C2(=O)))).O=C2C(=NO)CC3C4CCC1=CC(O)=CC=C1C4(CCC23(C)).O=C4C=CC3C(=CCC1C3(CCC2(C(=O)C(=NO)CC12)(C)))C4.O=NC2=C(O)C3(C)(CCC1C4C=CC(=O)CC4(=CCC1C3(C2))).O=NC2C(=O)C3(C)(CCC1C4=CCC(=O)CC4(=CCC1C3(C2))).O=C1C=C2C(=CC1)C3CCC4(C(=O)C(=NO)CC4(C3(CC2)))(C).O=NC3C(=O)C4(C)(CCC2C=1C=CC(=O)CC=1CCC2C4(C3)).O=NC3=C(O)C4(C)(CCC2C1=CC=C(O)C=C1CCC2C4(C3)).O=NC2=C(O)C3(C)(CCC1C4=CCC(=O)CC4(=CCC1C3(C2))).O=NC3=C(O)C4(C)(CCC2C1=CCC(=O)C=C1CCC2C4(C3)).O=C2C(=NO)CC3C4CC=C1C(=CC=C(O)C1)C4(CCC23(C)).O=NC2=C(O)C3(C)(CCC1C4=CC=C(O)CC4(=CCC1C3(C2))).O=NC2C(=O)C3(C)(CCC1C4=CC=C(O)CC4(=CCC1C3(C2))).O=NC3C(=O)C4(C)(CCC2C1=CCC(=O)C=C1CCC2C4(C3))",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.44",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(N=C(CC=C(O)OCC)C(O)OCC)C1=CC=C(C=C1)N(C)CCC(=NO)C.O=NC(C)CCN(C1=CC=C(C=C1)C(=O)NC(=CC=C(O)OCC)C(O)OCC)C.O=C(N=C(CCC(=O)OCC)C(O)OCC)C1=CC=C(C=C1)N(C)CCC(=NO)C.O=C(OCC)CC=C(NC(=O)C1=CC=C(C=C1)N(C)CCC(=NO)C)C(O)OCC.O=C(NC(=CC=C(O)OCC)C(O)OCC)C1=CC=C(C=C1)N(C)CCC(=NO)C.O=NC(C)CCN(C1=CC=C(C=C1)C(=O)N=C(CC=C(O)OCC)C(O)OCC)C.O=NC(C)CCN(C1=CC=C(C=C1)C(=O)NC(=CCC(=O)OCC)C(O)OCC)C.O=NC(C)CCN(C1=CC=C(C=C1)C(=O)N=C(CCC(=O)OCC)C(O)OCC)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.45",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C3NCCC=4N=C(C=1C=CN=C(C=1)C=2C=CC=CC=2(F))CC3=4.O=C3NCCC=4N=C(C1=CC=NC(=C1)C=2C=CC=CC=2(F))CC3=4.FC=1C=CC=CC=1C2=NC=CC(=C2)C4=NC3=C(C(O)=NCC3)C4.FC=1C=CC=CC=1C=2N=CC=C(C=2)C4=NC3=C(C(O)=NCC3)C4",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.46",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC1=CC=CC(Cl)=C1.OC=1C=CC=C(C=1)Cl.O=C1C=CCC(=C1)Cl.O=C1C=CC=C(C1)Cl.OC1=CC=CC(=C1)Cl.O=C1C=C(C=CC1)Cl",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.47",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N(=NC3=CC=C(N=NC(=NN=C2C=CC(N=NC1=CC=CC=C1)C=C2)S)C=C3)C4=CC=CC=C4.N(=NC3=CC=C(N=NC(NN=C2C=CC(N=NC1=CC=CC=C1)C=C2)=S)C=C3)C4=CC=CC=C4",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.48",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(NC2=CC=CC=C2(C(O)=NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC=C(O)OCC)C(N=C(O)C2=CC=CC=C2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(=O)C(N=C(O)C2=CC=CC=C2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(O)=C(NC(=O)C2=CC=CC=C2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(=O)NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CN=C(O)C(NC(=O)C2=CC=CC=C2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(=O)NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(O)=NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(=O)NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1)C3=CC=CC=C3(N=C(O)C2=CC=CC=C2).O=C(N=C2C=CCC=C2(C(=O)NC(C(O)=NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC2=CC=CC=C2(C(O)=NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(=C(O)NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC=2C=CC=CC=2(C(=O)NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC=2C=CC=CC=2(C(O)=NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(=C(O)NC(=C(O)NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(=O)NC(=C(O)NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CN=C(O)C(N=C(O)C2=CC=CC=C2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(O)=C(N=C(O)C=2C=CC=CC=2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CN=C(O)C(N=C(O)C2=CC=CC=C2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(=O)NC(C(O)=NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC2=CC=CC=C2(C(=O)NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(=O)NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC2=CC=CC=C2(C(=O)NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CN=C(O)C(NC(=O)C2=CC=CC=C2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1)C3=CC=CC=C3(N=C(O)C2=CC=CC=C2).O=C(NC2=CC=CC=C2(C(=O)NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C1C=CCC=C1C(=O)NC(C(=O)NCC(=O)OCC)CC2=CC=CC=C2)C3=CC=CC=C3.O=C(OCC)CNC(=O)C(N=C(O)C=2C=CC=CC=2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(NC=2C=CC=CC=2(C(O)=NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC2=CC=CC=C2(C(O)=NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(O)=NC(C(O)=NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1)C=3C=CC=CC=3(N=C(O)C2=CC=CC=C2).O=C(OCC)CNC(O)=C(N=C(O)C2=CC=CC=C2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(=O)C(NC(=O)C=2C=CC=CC=2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(O)=NC(=C(O)NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.OC(=NC2=CC=CC=C2(C(O)=NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CNC(=O)C(N=C(O)C2=CC=CC=C2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(O)=C(N=C(O)C=2C=CC=CC=2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(NC=2C=CC=CC=2(C(O)=NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(O)=NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(O)=NC(=C(O)NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(O)=NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1)C=3C=CC=CC=3(N=C(O)C2=CC=CC=C2).O=C(N=C2C=CCC=C2(C(O)=NC(C(=O)NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CN=C(O)C(N=C(O)C=2C=CC=CC=2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.CCOC(=O)CNC(=O)C(CC1=CC=CC=C1)NC(=O)C=3C=CC=CC=3(NC(=O)C2=CC=CC=C2).O=C(N=C2C=CC=CC2(=C(O)NC(C(=O)NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CNC(O)=C(NC(=O)C=2C=CC=CC=2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CC=CC2(=C(O)NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1)C=3C=CC=CC=3(N=C(O)C2=CC=CC=C2).O=C(OCC)CNC(O)=C(NC(=O)C=2C=CC=CC=2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(=O)C(N=C(O)C=2C=CC=CC=2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1)C3=CC=CC=C3(N=C(O)C2=CC=CC=C2).O=C(OCC)CNC(O)=C(NC(=O)C2=CC=CC=C2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(=O)C(NC(=O)C2=CC=CC=C2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(=O)C(NC(=O)C2=CC=CC=C2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.OC(=NC=2C=CC=CC=2(C(O)=NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(O)=NC(C(=O)NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(=C(O)NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC=C(O)OCC)C(N=C(O)C=2C=CC=CC=2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(=O)NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CN=C(O)C(NC(=O)C=2C=CC=CC=2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(O)=NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(=O)NC(=C(O)NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(O)=NC(C(O)=NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(N=C2C=CCC=C2(C(O)=NC(C(O)=NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.OC(OCC)=CNC(O)=C(N=C(O)C=2C=CC=CC=2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C1C=CC=CC1C(=O)NC(C(=O)NCC(=O)OCC)CC2=CC=CC=C2)C3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(=O)NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(NC=2C=CC=CC=2(C(=O)NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.OC(OCC)=CNC(O)=C(N=C(O)C2=CC=CC=C2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(NC=2C=CC=CC=2(C(=O)NC(C(=O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CNC(=O)C(NC(=O)C=2C=CC=CC=2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(OCC)CNC(O)=C(N=C(O)C2=CC=CC=C2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CC=CC2(C(O)=NC(=C(O)NC=C(O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CN=C(O)C(N=C(O)C=2C=CC=CC=2(NC(=O)C1=CC=CC=C1))CC3=CC=CC=C3.O=C(N=C2C=CC=CC2(=C(O)NC(C(O)=NCC(=O)OCC)CC1=CC=CC=C1))C3=CC=CC=C3.O=C(OCC)CN=C(O)C(NC(=O)C=2C=CC=CC=2(N=C(O)C1=CC=CC=C1))CC3=CC=CC=C3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.49",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=[N+]([O-])C2=CC=CC(N=C(O)COC1=CC=CC(=C1)CN(CCO)CCO)=C2.O=C(N=C1C=CC=C([N+](=O)[O-])C1)COC2=CC=CC(=C2)CN(CCO)CCO.O=C(NC=1C=CC=C(C=1)[N+](=O)[O-])COC2=CC=CC(=C2)CN(CCO)CCO.O=[N+]([O-])C1=CC=CC(=C1)NC(O)=COC2=CC=CC(=C2)CN(CCO)CCO.O=C(NC1=CC=CC(=C1)[N+](=O)[O-])COC2=CC=CC(=C2)CN(CCO)CCO.O=[N+]([O-])C=1C=CC=C(C=1)NC(O)=COC2=CC=CC(=C2)CN(CCO)CCO.OCCN(CCO)CC=1C=CC=C(C=1)OCC(=O)NC=2C=CC=C(C=2)[N+](=O)[O-].O=C(N=C1C=C(C=CC1)[N+](=O)[O-])COC2=CC=CC(=C2)CN(CCO)CCO.O=C(N=C1C=CCC(=C1)[N+](=O)[O-])COC2=CC=CC(=C2)CN(CCO)CCO.O=[N+]([O-])C2=CC(=NC(O)=COC1=CC=CC(=C1)CN(CCO)CCO)C=CC2.O=[N+]([O-])C=2C=CC=C(N=C(O)COC1=CC=CC(=C1)CN(CCO)CCO)C=2.O=[N+]([O-])C=2C=CCC(=NC(O)=COC1=CC=CC(=C1)CN(CCO)CCO)C=2.O=[N+]([O-])C2=CC=CC(=NC(O)=COC1=CC=CC(=C1)CN(CCO)CCO)C2",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.50",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N=NC(O)C2=CC=NCC2(C=C(C(=NC(O)=C(OC=1C=C(C(=CC=1Cl)Cl)Cl)C)C(O)O)C).O=C(N=C(C(O)O)C(C=C1C(=CC=NC1)C(O)N=N)C)C(OC=2C=C(C(=CC=2Cl)Cl)Cl)C.O=C(N=C(C(=CC1C(=CC=NC1)C(O)N=N)C)C(O)O)C(OC=2C=C(C(=CC=2Cl)Cl)Cl)C.O=C(NC(=C(C=C1C(=CC=NC1)C(O)N=N)C)C(O)O)C(OC=2C=C(C(=CC=2Cl)Cl)Cl)C.N=NC(O)C2=CC=NCC2(=CC(C(=NC(O)=C(OC=1C=C(C(=CC=1Cl)Cl)Cl)C)C(O)O)C).N=NC(O)C2=CC=NCC2(=CC(=C(NC(O)=C(OC=1C=C(C(=CC=1Cl)Cl)Cl)C)C(O)O)C)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.51",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2N=C(O)SC2(=CC=1OC=CC=1).O=C2N=C(O)C(=CC=1OC=CC=1)S2.O=C2NC(=O)SC2(=CC1=CC=CO1).O=C2NC(=O)SC2(=CC=1OC=CC=1)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.52",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "CC1=CC=C(C=C1)S(=O)(=O)ON=C3CCCC=2C=CC=CC=23.O=S(=O)(ON=C2C=1C=CC=CC=1CCC2)C3=CC=C(C=C3)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.53",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(C3OC1=CC=CC=C1C3(C2=CC=CC=C2))C4C(=C)C=C(C)CC4(=C).OC(=C2OC1=CC=CC=C1C2C3=CC=CC=C3)C4=C(C=C(C=C4C)C)C.OC(=C2OC1=CC=CC=C1C2C3=CC=CC=C3)C=4C(=C)C=C(C)CC=4C.O=C(C=1C(=C)C=C(C)CC=1C)C4OC2=CC=CC=C2C4(C3=CC=CC=C3).O=C(C1=C(C=C(C=C1C)C)C)C4OC2=CC=CC=C2C4(C3=CC=CC=C3).OC(=C2OC1=CC=CC=C1C2C3=CC=CC=C3)C4C(=C)C=C(C)CC4(=C).OC(=C1C(=C)C=C(C)CC1(=C))C4OC2=CC=CC=C2C4(C3=CC=CC=C3).CC1=CC(C)=C(C(C)=C1)C(=O)C4OC2=CC=CC=C2C4(C3=CC=CC=C3)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.54",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N=C3C=C2N=C1C=CC=CC1=C2CC3.N2=C1C=CC=CC1=C3C2=CC(N)=CC3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.55",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC=1NC(C=NC=1CC(C)C)C(=CC)C.OC1=NC(C=NC1CC(C)C)C(=CC)C.O=C1NC(C=NC1CC(C)C)C(=CC)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.56",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N=C1NC(=CS1)C=2C=CC=CC=2Cl.N=1C(=CSC=1N)C=2C=CC=CC=2Cl",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.57",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "CC1=C(Cl)C(=O)OC1O.O=C1OC(O)C(=C1Cl)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.58",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[O-][N+](O)=CC(C1=CC=C(OC)C=C1)CC(N=NC(O)N)=C.O=[N+]([O-])CC(C1=CC=C(OC)C=C1)CC(N=NC(O)N)=C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.59",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(=C[N+]1=CC=C2C=CC=CC2(=C1))C=3C=CC=C(C=3(OC))C.OC(=C[N+]=1C=CC=2C=CC=CC=2(C=1))C=3C=CC=C(C=3(OC))C.O=C(C=1C=CC=C(C=1(OC))C)C[N+]=2C=CC=3C=CC=CC=3(C=2).COC=3C(C)=CC=CC=3(C(=O)C[N+]=1C=CC=2C=CC=CC=2(C=1)).O=C(C=1C=CC=C(C=1(OC))C)C[N+]2=CC=C3C=CC=CC3(=C2)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.60",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=[N+]([O-])C=2C(=C)C=C(C1=NSNC1=2)C.[O-][N+](O)=C2C1=NSN=C1C(=CC2(=C))C.O=[N+]([O-])C2C1=NSN=C1C(=CC2(=C))C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.61",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=[N+]([O-])C=3C=CC(NN=C(C=C1C=CC=CC1)C2=CC=C(C=C2)C)=C(C=3)[N+](=O)[O-].O=[N+]([O-])C=3C=CC(=NN=C(C=C1C=CC=CC1)C2=CC=C(C=C2)C)C(C=3)=[N+]([O-])O.O=[N+]([O-])C3=CC=C(NN=C(C=C1C=CC=CC1)C2=CC=C(C=C2)C)C(=C3)[N+](=O)[O-].O=[N+]([O-])C=3C=C(C(=NN=C(C=C1C=CC=CC1)C2=CC=C(C=C2)C)CC=3)[N+](=O)[O-].O=[N+]([O-])C=3C=CC(=NN=C(C=C1C=CC=CC1)C2=CC=C(C=C2)C)C(C=3)[N+](=O)[O-]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.62",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=S(O)(C=C)C(CCCCCCCCCCCCCCC)=S(O)(O)=CC.O=S(O)(C=C)=C(CCCCCCCCCCCCCCC)S(O)(O)=CC",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.63",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N=1C(=C)C(=NC2N=C(N)C=CC=12)C.N=1C(=C)C(=C)NC2N=C(N)C=CC=12.N=C1C=CC2=NC(=C)C(=NC2(N1))C.N=C1C=CC2=NC(=C)C(=C)NC2(N1)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.64",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(NC)N(C(O)=C)C.OC(=NC)N(C(O)=C)C.O=C(N(C(O)=NC)C)C.CNC(=O)N(C)C(C)=O.O=C(NC)N(C(=O)C)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.65",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC1=NC=C2C=NC(C(N)=C12)C.OC=1NC=C2C=NC(=C(N)C=12)C.N=C1C(N=CC2=CN=C(O)C12)C.O=C1N=CC2=CNC(=C(N)C12)C.OC1=NC=C2C=NC(=C(N)C12)C.N=C1C2=C(O)N=CC2(=CNC1C).N=C1C2=C(O)NC=C2(C=NC1C).O=C1NC=C2C=NC(C(N)=C12)C.O=C1N=CC2=CNC(C(N)=C12)C.OC=1N=CC2=CNC(=C(N)C=12)C.O=C1NC=C2C=NC(=C(N)C12)C.O=C1NC=C2C=NC(C(=N)C12)C.O=C1N=CC2=CNC(C(=N)C12)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.66",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N(N=C1C=CC=CC1Cl)=CC2=NC=CC=C2.N(N=C1C=CC=CC1Cl)=CC=2N=CC=CC=2",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.67",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=[N+]([O-])C=1C=CC(N=NC(=C)C(C)(C)C)C(C=1)=[N+]([O-])O.O=[N+]([O-])C=1C=CC(N=NC(=C)C(C)(C)C)C(C=1)[N+](=O)[O-]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.68",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(C)C2CCC3C4CCC1CC(O)=CCC1(C)C4(CC(O)C23(C)).O=C1CCC3(C)(C(C1)CCC2C4CCC(=C(O)C)C4(C)(C(O)CC23)).OC2=CC3CCC1C4CCC(=C(O)C)C4(C)(C(O)CC1C3(C)(CC2)).O=C1CCC3(C)(C(C1)CCC2C4CCC(C(O)=C)C4(C)(C(O)CC23)).OC1=CCC3(C)(C(C1)CCC2C4CCC(=C(O)C)C4(C)(C(O)CC23)).OC(=C)C2CCC3C4CCC1CC(O)=CCC1(C)C4(CC(O)C23(C)).CC(=O)C2CCC3C4CCC1CC(=O)CCC1(C)C4(CC(O)C23(C)).OC(=C)C2CCC3C4CCC1C=C(O)CCC1(C)C4(CC(O)C23(C)).O=C(C)C2CCC3C4CCC1CC(=O)CCC1(C)C4(CC(O)C23(C)).O=C(C)C2CCC3C4CCC1C=C(O)CCC1(C)C4(CC(O)C23(C))",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.69",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(OCC)C2=NC(=CC=1NC(=C(C(=O)OCC)C=1C)C)C(=C2C)C(O)OCC.O=C(OCC)C2=NC(=CC=1N=C(C(=C(O)OCC)C=1C)C)C(=C2C)C(O)OCC.O=C(OCC)C2=NC(=CC=1N=C(C)C(C(=O)OCC)C=1C)C(=C2C)C(O)OCC",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.70",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(OCC)=C3C=CC(=NCC2N=C1C=CCC=C1CC2)C=C3.O=C(OCC)C3C=CC(=NCC2N=C1C=CCC=C1CC2)C=C3.O=C(OCC)C=1C=CC(=CC=1)NCC3N=C2C=CCC=C2CC3.O=C(OCC)C=3C=CC(=NCC2N=C1C=CCC=C1CC2)CC=3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.71",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(NN)CN=C(O)CC1=CC=CC=C1.OC(=CNC(O)=CC1=CC=CC=C1)NN.O=C(NC=C(O)NN)CC1=CC=CC=C1.OC(=NN)CN=C(O)CC1=CC=CC=C1.OC(=NC=C(O)NN)CC1=CC=CC=C1.NNC(=O)CNC(=O)CC1=CC=CC=C1.O=C(NN)CNC(=O)CC1=CC=CC=C1.O=C(NN)CNC(O)=CC1=CC=CC=C1.OC(=NN)CNC(O)=CC1=CC=CC=C1.O=C(NCC(O)=NN)CC1=CC=CC=C1",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.72",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N=C1NC(=C)C(C)S1.N=C1N=C(C)C(C)S1",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.73",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2C=1C=CC=CC=1C3=CC(=C(C=C23)NC(O)=C(Cl)Cl)Br.O=C2C1=CC(=NC(O)=C(Cl)Cl)C(=CC1=C3C=CC=CC23)Br.O=C2C=1C=CC=CC=1C3=CC(=C(N=C(O)C(Cl)Cl)C=C23)Br.O=C2C=1C=CC=CC=1C=3C=C(C(=CC2=3)NC(O)=C(Cl)Cl)Br.O=C(N=C2C=C3C(O)=C1C=CC=CC1=C3(C=C2Br))C(Cl)Cl.O=C1C3=CC(=NC(O)=C(Cl)Cl)C(=CC3(=C2C=CCC=C12))Br.OC(N=C2C=C3C(O)=C1C=CC=CC1=C3(C=C2Br))=C(Cl)Cl.O=C(N=C2C=C3C(=O)C=1C=CC=CC=1C3(C=C2Br))C(Cl)Cl.O=C(N=C1C=C2C(=O)C3C=CC=CC3(=C2(C=C1Br)))C(Cl)Cl.O=C(N=C1C=C2C(=O)C3=CCC=CC3(=C2(C=C1Br)))C(Cl)Cl.O=C2C=1C=CC=CC=1C3C=C(C(=NC(O)=C(Cl)Cl)C=C23)Br.O=C(NC2=CC=3C(=O)C=1C=CC=CC=1C=3(C=C2Br))C(Cl)Cl.O=C2C=1C=CC=CC=1C3=CC(=C(C=C23)NC(=O)C(Cl)Cl)Br.O=C2C=1C=CC=CC=1C=3C=C(C(N=C(O)C(Cl)Cl)=CC2=3)Br.O=C2C=1C=CC=CC=1C=3C=C(C(=NC(O)=C(Cl)Cl)CC2=3)Br.O=C2C=1C=CC=CC=1C=3C=C(C(=CC2=3)NC(=O)C(Cl)Cl)Br.O=C(N=C2C(=CC=1C=3C=CC=CC=3(C(=O)C=1C2))Br)C(Cl)Cl",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.74",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(NCCC[S+](C)C)C=3N=C(C2=NC(=CCN=C(O)C1=CC=CC=C1)SC2)SC=3.O=C(NCCC[S+](C)C)C=3N=C(C2=NC(=CCNC(=O)C1=CC=CC=C1)SC2)SC=3.OC(=NCCC[S+](C)C)C=3N=C(C2=NC(=CCN=C(O)C1=CC=CC=C1)SC2)SC=3.O=C(NCC=C2N=C(C1=NC(=CS1)C(O)=NCCC[S+](C)C)CS2)C3=CC=CC=C3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.75",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(O)C(NCC1=CC=CC=C1)CC(O)=NC(C)C.OC(O)=C(C=C(O)NC(C)C)NCC1=CC=CC=C1.O=C(NC(C)C)CC(NCC1=CC=CC=C1)=C(O)O.OC(O)=C(NCC1=CC=CC=C1)CC(O)=NC(C)C.CC(C)NC(=O)CC(NCC1=CC=CC=C1)C(=O)O.O=C(O)C(NCC1=CC=CC=C1)CC(=O)NC(C)C.O=C(O)C(C=C(O)NC(C)C)NCC1=CC=CC=C1",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.76",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(N)C1=CC=[N+](C=C1)CC(=O)OCCCCCCCCCCCCCCCC.O=C(N)C1=CC=[N+](C=C1)C=C(O)OCCCCCCCCCCCCCCCC.N=C(O)C1=CC=[N+](C=C1)C=C(O)OCCCCCCCCCCCCCCCC.O=C(OCCCCCCCCCCCCCCCC)C[N+]1=CC=C(C=C1)C(=N)O.CCCCCCCCCCCCCCCCOC(=O)C[N+]1=CC=C(C=C1)C(N)=O",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.77",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N=C1C2=NN=NN2(N=CC1).N=1N=C2C(N)=CC=NN2(N=1).NC1=CC=NN2N=NN=C12.N=C1C=CNN2N=NN=C12",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.78",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=S(=O)(N=C1N=CCS1)C3=CC=C(N=NC(=C(O)N=C2C=CC=CC2(OC))C(O)=C)C=C3.O=C(N=C1C=CC=CC1(OC))C(=NNC2=CC=C(C=C2)S(=O)(=O)N=C3N=CCS3)C(=O)C.O=C(C(N=NC1=CC=C(C=C1)S(=O)(=O)N=C2N=CCS2)=C(O)N=C3C=CC=CC3(OC))C.O=C(N=C1C=CC=CC1(OC))C(N=NC2=CC=C(C=C2)S(=O)(=O)N=C3N=CCS3)C(=O)C.O=C(N=C1C=CC=CC1(OC))C(=NN=C2C=CC(=CC2)S(=O)(=O)N=C3N=CCS3)C(=O)C.O=C(N=C1C=CC=CC1(OC))C(N=NC2=CC=C(C=C2)S(=O)(=O)N=C3N=CCS3)=C(O)C.O=C(N=C1C=CC=CC1(OC))C(=NN=C2C=CC(=CC2)S(=O)(=O)N=C3N=CCS3)C(O)=C.O=C(N=C1C=CC=CC1(OC))C(=NNC2=CC=C(C=C2)S(=O)(=O)N=C3N=CCS3)C(O)=C.O=C(N=C1C=CC=CC1(OC))C(N=NC2=CC=C(C=C2)S(=O)(=O)N=C3N=CCS3)C(O)=C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.79",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(C1=CC=C(C=C1)CC)C.OC(=C)C1=CC=C(C=C1)CC.CCC1=CC=C(C=C1)C(C)=O",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.80",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C1C=C(C=S(O)(=C)C1)C2C=CC=CC2.O=C1CC(C=S(O)(=C)C1)=C2C=CC=CC2.OC1=CC(C=S(O)(=C)C1)=C2C=CC=CC2.OC2=CS(O)(=C)=CC(=C1C=CC=CC1)C2",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.81",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(OCC)C=2C(=NC(=C(O)OCCN1CCNCC1)C=2C)CN.O=C(OCCN1CCNCC1)C=2NC(=C(C(=O)OCC)C=2C)CN.C1CNCCN1CCOC(=O)C=1NC(CN)=C(C=1(C))C(=O)OCC.O=C(OCCN1CCNCC1)C=2N=C(C(=C(O)OCC)C=2C)CN.O=C(OCC)C=2C(=NC(C(=O)OCCN1CCNCC1)C=2C)CN.O=C(OCCN1CCNCC1)C=2N=C(CN)C(C(=O)OCC)C=2C.O=C(OCCN1CCNCC1)C2=NC(=C(C(=O)OCC)C2C)CN",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.82",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(C=1N=C2C=C(C(=C)CC2(N=1))C)C3=CC=CC=C3.OC(C2=NC1C(=CC(=C)C(=C)C1)N2)C3=CC=CC=C3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.83",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)=C(O)O)C(=O)NCC(=O)O.O=C(O)CN=C(O)C(NC(O)=CCC(N)C(=O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(=N)C(O)O)C(O)=NC=C(O)O.O=C(O)C(N)CCC(O)=NC(C(=O)NC=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CCC(N)=C(O)O)C(=O)NC=C(O)O.O=C(O)CNC(O)=C(N=C(O)CCC(=N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)CNC(O)=C(N=C(O)CC=C(N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)CNC(O)=C(N=C(O)CCC(N)C(=O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)CNC(O)=C(N=C(O)CCC(N)=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CCC(=N)C(O)O)=C(O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CC=C(N)C(O)O)C(O)=NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CC=C(N)C(O)O)=C(O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)C(=O)O)=C(O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)=C(O)O)=C(O)NC=C(O)O.O=C(O)CN=C(O)C(NC(O)=CCC(=N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)CN=C(O)C(NC(O)=CC=C(N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)=C(O)O)C(O)=NC=C(O)O.O=C(O)CN=C(O)C(NC(=O)CC=C(N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)CN=C(O)C(N=C(O)CCC(N)C(=O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)CN=C(O)C(N=C(O)CCC(N)=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)CN=C(O)C(N=C(O)CCC(=N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(=N)C(O)O)C(=O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)C(=O)O)C(=O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)=C(O)O)C(=O)NC=C(O)O.O=C(O)CNC(=O)C(NC(O)=CC=C(N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(=N)C(O)O)C(O)=NC=C(O)O.O=C(O)CN=C(O)C(NC(=O)CCC(N)=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)C(N)CCC(=O)NC(C(O)=NC=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CC=C(N)C(O)O)C(O)=NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)=C(O)O)C(O)=NC=C(O)O.O=C(O)CNC(=O)C(N=C(O)CCC(N)C(=O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O.O=C(O)CN=C(O)C(NC(=O)CCC(=N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CC=C(N)C(O)O)C(=O)NC=C(O)O.O=C(O)C(N)CC=C(O)NC(=C(O)NC=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(=N)C(O)O)C(=O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CC=C(N)C(O)O)C(=O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CC=C(N)C(O)O)=C(O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(=N)C(O)O)=C(O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)=C(O)O)=C(O)NCC(=O)O.O=C(O)CN=C(O)C(NC(=O)CCC(N)C(=O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)C(N)CCC(O)=NC(=C(O)NC=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CC=C(N)C(O)O)=C(O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(=N)C(O)O)=C(O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CCC(N)=C(O)O)=C(O)NC=C(O)O.O=C(O)CN=C(O)C(N=C(O)CC=C(N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)C(N)CC=C(O)NC(C(O)=NC=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CCC(=N)C(O)O)C(=O)NC=C(O)O.O=C(O)CNC(O)=C(NC(O)=CCC(=N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CNC(O)=C(NC(O)=CC=C(N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CNC(O)=C(NC(O)=CCC(N)=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.N=C(CC=C(O)NC(=C(O)NC=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1)C(O)O.O=C(O)CNC(=O)C(NC(O)=CCC(=N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.OC(O)=CNC(O)=C(NC(O)=CCC(N)=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(=N)C(O)O)=C(O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)=C(O)O)C(=O)NC=C(O)O.O=C(O)CN=C(O)C(NC(O)=CCC(=N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CN=C(O)C(NC(O)=CC=C(N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CN=C(O)C(NC(O)=CCC(N)C(=O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CN=C(O)C(NC(O)=CCC(N)=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.N=C(CC=C(O)NC(C(O)=NC=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1)C(O)O.NC(CCC(=O)NC(CSCC(=O)C1=CC=C(O)C=C1)C(=O)NCC(=O)O)C(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)C(=O)O)=C(O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)=C(O)O)=C(O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CC=C(N)C(O)O)=C(O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)C(=O)O)C(=O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(=O)CCC(N)C(=O)O)=C(O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CC=C(N)C(O)O)C(=O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(=N)C(O)O)C(=O)NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CC=C(N)C(O)O)C(=O)NC=C(O)O.O=C(NC=C(O)O)C(NC(O)=CCC(N)=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CNC(O)=C(NC(O)=CCC(N)C(=O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(NC=C(O)O)C(NC(O)=CC=C(N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CNC(=O)C(N=C(O)CCC(N)=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)=C(O)O)C(=O)NCC(=O)O.O=C(O)CNC(=O)C(N=C(O)CC=C(N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C(O)CNC(=O)C(N=C(O)CCC(=N)C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CCC(N)=C(O)O)C(O)=NC=C(O)O.O=C(O)C(N)CCC(O)=NC(C(O)=NC=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CC=C(N)C(O)O)C(O)=NC=C(O)O.O=C(O)C(N)CC=C(O)NC(C(=O)NC=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.OC(O)=CN=C(O)C(NC(O)=CC=C(N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.OC(O)=CN=C(O)C(NC(O)=CCC(N)=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CN=C(O)C(NC(O)=CCC(N)=C(O)O)CSCC(O)=C1C=CC(=O)C=C1.O=C1C=CC(C=C1)=C(O)CSCC(N=C(O)CCC(=N)C(O)O)C(O)=NC=C(O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(=N)C(O)O)=C(O)NC=C(O)O.O=C(O)C(N)CC=C(O)NC(C(O)=NC=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CNC(=O)C(NC(O)=CCC(N)=C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C(O)CNC(=O)C(NC(O)=CCC(N)C(=O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)C(=O)O)=C(O)NC=C(O)O.O=C(NC=C(O)O)C(NC(O)=CCC(=N)C(O)O)CSC=C(O)C=1C=CC(O)=CC=1.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CC=C(N)C(O)O)C(=O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)=C(O)O)=C(O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CC=C(N)C(O)O)=C(O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(=N)C(O)O)C(=O)NCC(=O)O.O=C1C=CC(C=C1)=C(O)CSCC(NC(O)=CCC(N)C(=O)O)C(=O)NCC(=O)O",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.84",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(O)C1=CC=CC=C1C2OCCN(C2)SSN3CCOCC3.O=C(O)C1=CC=CC=C1C1CN(CCO1)SSN2CCOCC2",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.85",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(N=C1C=CC=C2C=CC=CC12)NN(C3=CC=CC=C3)C.OC(=NC=1C=CC=C2C=CC=CC=12)NN(C3=CC=CC=C3)C.O=C(N=C1C=CCC=2C=CC=CC1=2)NN(C3=CC=CC=C3)C.O=C(N=C1C=CC=C2C=CCC=C12)NN(C3=CC=CC=C3)C.OC(N=C1C=CCC=2C=CC=CC1=2)=NN(C3=CC=CC=C3)C.OC(=NC1=CC=CC=2C=CC=CC1=2)NN(C3=CC=CC=C3)C.O=C(NC2=CC=CC=1C=CC=CC=12)NN(C3=CC=CC=C3)C.OC(=NN(C1=CC=CC=C1)C)NC3=CC=CC=2C=CC=CC=23.CN(NC(=O)NC=2C=CC=C1C=CC=CC1=2)C3=CC=CC=C3.OC(N=C1C=CC=C2C=CC=CC12)=NN(C3=CC=CC=C3)C.OC(N=C1C=CC=C2C=CCC=C12)=NN(C3=CC=CC=C3)C.O=C(NC=2C=CC=C1C=CC=CC1=2)NN(C3=CC=CC=C3)C.OC(=NN(C1=CC=CC=C1)C)NC=3C=CC=C2C=CC=CC2=3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.86",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[O-][N+](O)=C1C=C(N)C=C(C1(=N))CCO.[O-][N+](O)=C1C(=N)C(C=C(N)C1)=CCO.[O-][N+](O)=C1C=C(N)CC(=CCO)C1(=N).O=[N+]([O-])C1C=C(N)C=C(C1(=N))CCO.O=[N+]([O-])C1=C(N)C(C=C(N)C1)=CCO.O=[N+]([O-])C1C(=N)C(=CCO)CC(=N)C1.O=[N+]([O-])C1C=C(N)CC(=CCO)C1(=N).O=[N+]([O-])C1C(=N)C(C=C(N)C1)=CCO.[O-][N+](O)=C1C(=N)C(=CCO)CC(=N)C1.O=[N+]([O-])C1=C(N)C(=CC(=N)C1)CCO.[O-][N+](O)=C1C(=N)C(=CC(=N)C1)CCO.O=[N+]([O-])C1=CC(=N)CC(C1(=N))CCO.O=[N+]([O-])C=1C=C(N)CC(=CCO)C=1(N).O=[N+]([O-])C1=C(N)C(=CCO)CC(=N)C1.NC1=CC(CCO)=C(N)C(=C1)[N+]([O-])=O.O=[N+]([O-])C1=CC(N)=CC(C1(=N))CCO.O=[N+]([O-])C1=CC(=N)CC(=C1(N))CCO.O=[N+]([O-])C=1C=C(N)C=C(C=1(N))CCO.O=[N+]([O-])C1=CC(N)=CC(=C1(N))CCO.O=[N+]([O-])C1C(=N)C(=CC(=N)C1)CCO",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.87",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC1=NCC=2C=NC(=C)C(N)C1=2.O=C1NCC=2C=NC(=C)C(N)C1=2",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.88",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC1=NC=C(NC(N)=S)C(O)=N1.O=C1N=CC(NC(N)=S)C(=O)N1.O=C1N=C(O)N=CC1(NC(N)=S).O=C1NC=C(NC(N)=S)C(=O)N1.O=C1N=C(O)N=CC1(NC(=N)S).O=C1N=C(O)C(=CN1)NC(=N)S.N=C(NC1=CN=C(O)N=C1(O))S.O=C1N=CC(NC(N)=S)=C(O)N1.O=C1N=CC(NC(=N)S)C(O)=N1.O=C1NC(O)=NC=C1(NC(=N)S).O=C1NC(O)=NC=C1(N=C(N)S).O=C1N=CC(NC(=N)S)=C(O)N1.N=C(NC=1C=NC(O)=NC=1(O))S.O=C1N=CC(NC(=N)S)C(=O)N1.O=C1N=C(O)C(=CN1)NC(N)=S.O=C1NC=C(NC(=N)S)C(=O)N1.O=C1N=CC(NC(N)=S)C(O)=N1.O=C1N=C(O)C(N=C(N)S)=CN1.O=C1N=C(O)NC=C1(N=C(N)S).OC=1N=CC(N=C(N)S)=C(O)N=1.OC1=NC=C(N=C(N)S)C(O)=N1.O=C1NC=C(N=C(N)S)C(=O)N1.O=C1N=C(O)N=CC1(N=C(N)S).O=C1N=CC(N=C(N)S)=C(O)N1.OC=1N=CC(NC(N)=S)=C(O)N=1.O=C1NC(O)=NC=C1(NC(N)=S).O=C1N=C(O)NC=C1(NC(N)=S).O=C1N=CC(N=C(N)S)C(=O)N1.O=C1N=C(O)NC=C1(NC(=N)S).NC(NC=1C=NC(O)=NC=1(O))=S.O=C1N=CC(N=C(N)S)C(O)=N1",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.89",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C1C3=CC=CC=C3(C(O)=C2C1=[N+](C(=C)N2C)C(C)C).O=C2C1=CC=CC=C1C(=O)C3C2=[N+](C(=C)N3(C))C(C)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.90",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(N=C1C=CC(O)C=C1)C2=CC=CC=C2(O).O=C(N=C1C=CC(O)C=C1)C2C=CC=CC2(=O).O=C(N=C1C=CC(O)C=C1)C2=CCC=CC2(=O).O=C1C=CC=CC1=C(O)N=C2C=CC(O)C=C2.O=C(N=C1C=CC(O)C=C1)C=2C=CC=CC=2(O).O=C(N=C1C=CC(O)C=C1)C2=CC=CCC2(=O)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.91",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(OCC)CCC(=C)NNC(=C)CCC(=O)OCC.O=C(OCC)CCC(=C)NNC(=C)CC=C(O)OCC.OC(OCC)=CCC(=C)NNC(=C)CC=C(O)OCC",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.92",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "N(=NCC=C(N=NC(NC)S)C)C(=NC)S.N(=NCC=C(N=NC(NC)S)C)C(NC)=S",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.93",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(C)C(N)C3N=C(C=C2C=NC=1C=CC=CC=12)C(O)N3(CCO).O=C(C)C(N)C3N=C(C=C2C=NC1=CC=CC=C12)C(O)N3(CCO).OC(=C(N)C3N=C(C=C2C=NC=1C=CC=CC=12)C(O)N3(CCO))C.OC(=C)C(N)C3N=C(C=C2C=NC=1C=CC=CC=12)C(O)N3(CCO).N=C(C(O)C)C3N=C(C=C2C=NC1=CC=CC=C12)C(O)N3(CCO).OCCN3C(N=C(C=C2C=NC=1C=CC=CC=12)C3(O))=C(N)C(O)C.OC(=C)C(N)C3N=C(C=C2C=NC1=CC=CC=C12)C(O)N3(CCO).OC(=C(N)C3N=C(C=C2C=NC1=CC=CC=C12)C(O)N3(CCO))C.N=C(C(O)C)C3N=C(C=C2C=NC=1C=CC=CC=12)C(O)N3(CCO).OCCN3C(N=C(C=C2C=NC1=CC=CC=C12)C3(O))=C(N)C(O)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.94",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=S(=O)(C=C1NC(O)=NC1(O))NC2=CC=C(C=C2)Cl.O=C2NC(=CS(=O)(=O)NC1=CC=C(C=C1)Cl)C(O)N2.O=C2NC(=CS(=O)(=O)N=C1C=CC(=CC1)Cl)C(O)N2.O=S(=O)(N=C1C=CC(=CC1)Cl)C=C2NC(O)=NC2(O)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.95",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C2ON[N+](=C1CCCCC1)C2C3=CC=CC=C3.OC=1ON[N+](C=1C2=CC=CC=C2)=C3CCCCC3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.96",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC(=NC(C=C(O)OCC1=CC=CC=C1)=C(O)OCC2=CC=CC=C2)OCC3=CC=CC=C3.O=C(OCC1=CC=CC=C1)NC(=C(O)OCC2=CC=CC=C2)CC(=O)OCC3=CC=CC=C3.O=C(CC(NC(=O)OCC1=CC=CC=C1)C(=O)OCC2=CC=CC=C2)OCC3=CC=CC=C3.O=C(OCC1=CC=CC=C1)C(N=C(O)OCC2=CC=CC=C2)C=C(O)OCC3=CC=CC=C3.O=C(OCC1=CC=CC=C1)CC(N=C(O)OCC2=CC=CC=C2)C(=O)OCC3=CC=CC=C3.O=C(OCC1=CC=CC=C1)NC(C=C(O)OCC2=CC=CC=C2)C(=O)OCC3=CC=CC=C3.O=C(OCC1=CC=CC=C1)NC(C(=O)OCC2=CC=CC=C2)CC(=O)OCC3=CC=CC=C3.O=C(OCC1=CC=CC=C1)NC(C=C(O)OCC2=CC=CC=C2)=C(O)OCC3=CC=CC=C3.O=C(OCC1=CC=CC=C1)CC(N=C(O)OCC2=CC=CC=C2)=C(O)OCC3=CC=CC=C3",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.97",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "COC1=CC=CC(=C1(O))C3N(CCCN3(C(C#N)C=2C=CC=CC=2(OC)))C(C#N)C=4C=CC=CC=4(OC).N#CC(C=1C=CC=CC=1(OC))N3CCCN(C(C#N)C=2C=CC=CC=2(OC))C3C4C=CC=C(OC)C4(=O).N#CC(C=1C=CC=CC=1(OC))N4CCCN(C(C#N)C=2C=CC=CC=2(OC))C4(C3=CC=CC(OC)C3(=O)).N#CC(C=1C=CC=CC=1(OC))N4CCCN(C(C#N)C=2C=CC=CC=2(OC))C4(C3=CCC=C(OC)C3(=O)).N#CC(C=1C=CC=CC=1(OC))N4CCCN(C(C#N)C=2C=CC=CC=2(OC))C4(C=3C=CC=C(OC)C=3(O)).N#CC(C=1C=CC=CC=1(OC))N4CCCN(C(C#N)C=2C=CC=CC=2(OC))C4(C3=CC=CC(OC)=C3(O))",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.98",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "OC3=NN=C(O)C1=C3(N=C(N1CC2=CC=CC=C2)SCCCCC).O=C1N=NC(=O)C2N(C(=NC12)SCCCCC)CC3=CC=CC=C3.O=C1NN=C(O)C=2N=C(N(C1=2)CC3=CC=CC=C3)SCCCCC.OC=3N=NC(O)=C1C=3(N=C(N1CC2=CC=CC=C2)SCCCCC).O=C3NN=C(O)C1=C3(N=C(N1CC2=CC=CC=C2)SCCCCC).CCCCCSC3=NC=1C(O)=NN=C(O)C=1N3(CC2=CC=CC=C2).O=C1N=NC(O)=C2N(C(=NC12)SCCCCC)CC3=CC=CC=C3.O=C2N=NC(O)=C3N=C(N(CC1=CC=CC=C1)C23)SCCCCC.O=C3NNC(=O)C1=C3(N=C(N1CC2=CC=CC=C2)SCCCCC)",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.99",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C(N=C(CC(=O)N)C(O)NC(C(=O)OC)CC(C)C)OCC1=CC=CC=C1.O=C(OC)C(NC(O)C(N=C(O)OCC1=CC=CC=C1)=CC(=N)O)CC(C)C.O=C(OCC1=CC=CC=C1)NC(=CC(=N)O)C(O)NC(=C(O)OC)CC(C)C.O=C(N=C(CC(=N)O)C(O)NC(=C(O)OC)CC(C)C)OCC1=CC=CC=C1.O=C(N=C(CC(=N)O)C(O)NC(C(=O)OC)CC(C)C)OCC1=CC=CC=C1.O=C(N=C(C=C(O)N)C(O)NC(C(=O)OC)CC(C)C)OCC1=CC=CC=C1.O=C(OCC1=CC=CC=C1)NC(=CC(=N)O)C(O)NC(C(=O)OC)CC(C)C.O=C(OCC1=CC=CC=C1)NC(=CC(=O)N)C(O)NC(=C(O)OC)CC(C)C.O=C(N)C=C(N=C(O)OCC1=CC=CC=C1)C(O)NC(C(=O)OC)CC(C)C.O=C(N)C=C(N=C(O)OCC1=CC=CC=C1)C(O)NC(=C(O)OC)CC(C)C.O=C(N=C(C=C(O)N)C(O)NC(=C(O)OC)CC(C)C)OCC1=CC=CC=C1.O=C(N=C(CC(=O)N)C(O)NC(=C(O)OC)CC(C)C)OCC1=CC=CC=C1.O=C(OCC1=CC=CC=C1)NC(=CC(=O)N)C(O)NC(C(=O)OC)CC(C)C.N=C(O)C=C(N=C(O)OCC1=CC=CC=C1)C(O)NC(=C(O)OC)CC(C)C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "tautomer_enum.test.100",
+      "task": "tautomer_enumeration",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "O=C1CCCCCC=C=S(O)(O)C1.OC1=CCCCCC=C=S(O)(O)C1.OC1=CS(O)(O)=C=CCCCCC1",
+      "score": {},
+      "error": true,
+      "correction": false
+    }
+  ],
+  "summary": {}
+}

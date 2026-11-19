@@ -1,0 +1,20 @@
+hydra:
+  run:
+    dir: .
+  job:
+    chdir: false
+
+input: ../raw_data/tautomers_merged.csv
+output: benchmark.json
+n_binary: 5000
+n_mcq: 5000
+n_enum: 5000
+min_taut: 2
+max_taut: 100
+seed: 42
+vector_db: true
+limit: null
+# Path to the released evaluation artifacts whose structures this build must
+# not reuse. A directory is read as every */benchmark/benchmark.json under it.
+# null reproduces the evaluation set itself; the 3M job points it at Branches/.
+holdout: null

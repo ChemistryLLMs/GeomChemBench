@@ -1,0 +1,4007 @@
+{
+  "model": "google/gemini-pro-1.5",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "charge_sign.test.1",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.2",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.3",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.4",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.5",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.6",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.7",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.8",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.9",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.10",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.11",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.12",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.13",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.14",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.15",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.16",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.17",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.18",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.19",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.20",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.21",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.22",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.23",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.24",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.25",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.26",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.27",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.28",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.29",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.30",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.31",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.32",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.33",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.34",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.35",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.36",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.37",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.38",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.39",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.40",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.41",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.42",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.43",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.44",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.45",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.46",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.47",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.48",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.49",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.50",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.51",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.52",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.53",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.54",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.55",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.56",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.57",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.58",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.59",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.60",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.61",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.62",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.63",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.64",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.65",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.66",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.67",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.68",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.69",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.70",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.71",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.72",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.73",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.74",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.75",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.76",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.77",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.78",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.79",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.80",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.81",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.82",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.83",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.84",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.85",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.86",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.87",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.88",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.89",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.90",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.91",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.92",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.93",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.94",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.95",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.96",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.97",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.98",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.99",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_sign.test.100",
+      "task": "charge_sign",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.1",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.2",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.3",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.4",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.5",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.6",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.7",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.8",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.9",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.10",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.11",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.12",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.13",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.14",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.15",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.16",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.17",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.18",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.19",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.20",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.21",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.22",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.23",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.24",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.25",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.26",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.27",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.28",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.29",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.30",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.31",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.32",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.33",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.34",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.35",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.36",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.37",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.38",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.39",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.40",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.41",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.42",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.43",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.44",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.45",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.46",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.47",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.48",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.49",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.50",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.51",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.52",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.53",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.54",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.55",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.56",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.57",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.58",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.59",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.60",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.61",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.62",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.63",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.64",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.65",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.66",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.67",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.68",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.69",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.70",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.71",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.72",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.73",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.74",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.75",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.76",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.77",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.78",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.79",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.80",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.81",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.82",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.83",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.84",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.85",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.86",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.87",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.88",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.89",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.90",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.91",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.92",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.93",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.94",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.95",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.96",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.97",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.98",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.99",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_comparison.test.100",
+      "task": "charge_comparison",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "D",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.1",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.2",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.3",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.4",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"2\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.5",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.6",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.7",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"4\", \"3\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.8",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.9",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"4\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.10",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.11",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"4\", \"2\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.12",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"2\", \"4\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.13",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.14",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"2\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.15",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.16",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"2\", \"3\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.17",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"2\", \"4\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.18",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"2\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.19",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"4\", \"1\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.20",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.21",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.22",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.23",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"2\", \"3\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.24",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"1\", \"2\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.25",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"1\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.26",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.27",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.28",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.29",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"2\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.30",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"2\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.31",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"2\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.32",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.33",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.34",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"2\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.35",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"1\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.36",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"4\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.37",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.38",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"2\", \"1\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.39",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.40",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.41",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.42",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"1\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.43",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.44",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.45",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"1\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.46",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"2\", \"1\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.47",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.48",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"4\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.49",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.50",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"1\", \"3\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.51",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"4\", \"3\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.52",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"1\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.53",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"1\", \"2\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.54",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"2\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.55",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.56",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.57",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"1\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.58",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"1\", \"2\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.59",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.60",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"4\", \"3\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.61",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"4\", \"3\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.62",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"4\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.63",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.64",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"4\", \"2\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.65",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"3\", \"1\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.66",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"2\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.67",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.68",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"2\", \"4\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.69",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"2\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.70",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.71",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.72",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"1\", \"2\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.73",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.74",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"4\", \"3\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.75",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.76",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.77",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"4\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.78",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.79",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"4\", \"3\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.80",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.81",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.82",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.83",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.84",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"4\", \"1\", \"3\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.85",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.86",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.87",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"4\", \"2\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.88",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.89",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"4\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.90",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.91",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.92",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.93",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"3\", \"1\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.94",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.95",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.96",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.97",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.98",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"4\", \"1\", \"3\", \"2\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.99",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_ranking.test.100",
+      "task": "charge_ranking",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.1",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.2",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.3",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.4",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.5",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.6",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.7",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.8",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.9",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.10",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.11",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.12",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.13",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.14",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.15",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.16",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.17",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.18",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.19",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.20",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.21",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.22",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.23",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.24",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.25",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.26",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.27",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.28",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.29",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.30",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.31",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.32",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.33",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.34",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.35",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.36",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.37",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.38",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.39",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.40",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.41",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.42",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.43",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.44",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.45",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.46",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.47",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.48",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.49",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.50",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.51",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.52",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.53",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.54",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.55",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.56",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.57",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.58",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.59",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.60",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.61",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.62",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.63",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.64",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.65",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.66",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.67",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.68",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.69",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.70",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.71",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.72",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.73",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.74",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.75",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.76",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.77",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.78",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.79",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.80",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.81",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.82",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.83",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.84",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.85",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.86",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.87",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.88",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.89",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.90",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.91",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.92",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.93",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.94",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "C",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.95",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.96",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.97",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.98",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.99",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "B",
+      "score": {},
+      "error": true,
+      "correction": false
+    },
+    {
+      "sample_id": "charge_acidic.test.100",
+      "task": "charge_acidic",
+      "raw_response": null,
+      "parsed": null,
+      "ground_truth": "A",
+      "score": {},
+      "error": true,
+      "correction": false
+    }
+  ],
+  "summary": {}
+}

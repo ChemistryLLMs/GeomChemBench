@@ -1,0 +1,1483 @@
+{
+  "model": "glm4_32b",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "tautomer_detection.test.1",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "1dc95735ee33b72392f1202485bd30d41542465110216d4d08aadce925704915",
+      "inference_fingerprint": "f55f90dd4e215d85e56f069b74f2a1f6acaf107fb1991e01828c41e7a5e0851e",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.2",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "2ae7f746ee14cf40378e143c15a100dd26862fe0a15f1be81fd75890d269f6c9",
+      "inference_fingerprint": "16185b864cdf9af450c996e9512d2adde7ebd8740869f9c07b43c2559cc29809",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.3",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"No\"}",
+      "parsed": "No",
+      "ground_truth": "No",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "96bdeb585cb58370a5654427cd17d14d1e146f9dc82f703cf18b70aacce92369",
+      "inference_fingerprint": "f1ae1bcd0059e94341c2036ec3c5e4900f4c2cf3ee8e759602da0f975793b5a2",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.4",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "bb89328ea23edd248ce3f3c5e0db9ea3d60165dc4d0098be8859b6ccebdee3af",
+      "inference_fingerprint": "5bdfc8f64a4758d589ce47b423d217b7388eb0b9f16339e594ec49df85957cdc",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.5",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "9d38bf34c963256b746d31c142ce82693f705d5d9f8b3f5612422cc600225994",
+      "inference_fingerprint": "e0bf2e1faae8c1ea4f1713c4cd789d35209e0259bf0ca9b0a0af885accbdde76",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.6",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "9cece2059d7a2da9ac70244c29b09344b82201a9347bd869c76bed1700478f98",
+      "inference_fingerprint": "66d19f679dc482a7d2d4d33790e12fb2cfdc88f731b69f04642fc8dc59425559",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.7",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "c05bcbed2cd8f69e08b5919cf279b8db5146e692c670c06a7b0b1ac320f71d13",
+      "inference_fingerprint": "a62802052c623a7f6327c08aed911a25e3b467d6b430cfcc34f4cda1a44726a1",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.8",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "18d3560137a6ca6df375c8b45baa9b8dba8d18e05525dce4ae3f08b2a5a0c261",
+      "inference_fingerprint": "2d5bd674b068ab3d287fbafe451b65ede154b6d01972ac864a452280b34d73b4",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.9",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "d3f696f438e50a3675681fe912836f53c633c9db639d30fdaab229f2ec8339a7",
+      "inference_fingerprint": "f2b522cf5943caa3fd3baa168edf3a8e0ae5b4e15c910dfd3348829cbf9fea8b",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.10",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "384d600e8c1e1d9311b7ada22f78bdebcfd275f2eff0694dbae6abf01d71f33e",
+      "inference_fingerprint": "8de9b2689974940cd4c7f2168a3913617afa5f954e34efe0b461a4b59ebf1e79",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.11",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "f305522ef38891cd3133bfac73a7258346d3593fea29ced8e65c3e78b27d083c",
+      "inference_fingerprint": "316945260895eb6896fc085e354c0fd2675b8062ad77f72c77eea56954668396",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.12",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "d4bf7c6b4baef868ca1d71a01b045013326ad0433211d454ce0d9ad5c992914d",
+      "inference_fingerprint": "f2afa1750e6e087cdf8f66ed2e7795ec6ad7fd4f0e68a3000919944e38a4a784",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.13",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "738a1bb773fe811f1f7330038c48d9603cd7b133b4d5a96e6b068bb317383566",
+      "inference_fingerprint": "b0b26078f003aaede7a0cf04f1508469864ca311036626492ebcecae638024ff",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.14",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "a483ac0fb3ae9644af910de24cbbd8d7a363ad3be927ea5556458e675a7b360d",
+      "inference_fingerprint": "d422faccc89f84288f1cbef68043face65f5971808d3e7c27942388fe68a2183",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.15",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "9c8e6f5d02ccc853f714470c60dc7acf093968deb8ff55cf9f949129e5fe9a6a",
+      "inference_fingerprint": "be33ec8c244d1c562a5ebb3a0d22f4fc21a7c6fa2fcf94e0f45d4526c4858716",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.16",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "f447076a037112549ef07ffe1fb083e3fc152bd9d0ea3d971abb07cda63b915f",
+      "inference_fingerprint": "e5fe422cc8b1c24434d1da59aebab034e7cf662558754698ac10c2707045e96e",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.17",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "c91599ab6ce4e34bad9dd89d6faa9b7a8ceb3da6e09a926eff9e373e5ef6e365",
+      "inference_fingerprint": "eebf2ced9e64cdd6a20668c23bb77a786ff5942d35233c4915750293ee3099db",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.18",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "No",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "99927470054b9e78246317b9e94a73cb6e5b0f5be147ce3ab7c801b85ee2594c",
+      "inference_fingerprint": "82e3e9c9344698342fa02a6ac9c8da0e8a16af38f1ea1b270267893c8271b8b3",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.19",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "e36d51ff8a9ba06ddc535c744f6690c545876f299047cc646b03f301006d86af",
+      "inference_fingerprint": "1fc204b89300fa60b558a32c8bc7a019faf73f09195ae6cae37c54eb7fee0f56",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_detection.test.20",
+      "task": "tautomer_detection",
+      "raw_response": "{\"answer\": \"Yes\"}",
+      "parsed": "Yes",
+      "ground_truth": "Yes",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "8337fb41d5806f8c72ba7f991641a424de27b0b127c092ebd268cefe13380076",
+      "inference_fingerprint": "3129fd13778770b9b84300bf41e4772a0977d12f69e76894008105c4aa834235",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.1",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "055eec138b7d8e3fd7cdf354051f3804f8155e911536971c7a692dc463e5d0c0",
+      "inference_fingerprint": "9d236278ccc251742cc217299e73145b909342b7caa633c2377c57273ec8ae9f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.2",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "d42892e20516aa25b7455a5535f3d24dc2fd57562dab215e58e0a3f72656f3c4",
+      "inference_fingerprint": "219da9f5b3060f860d99cd19c2e63bc02c580e0d71f104506efda0dc79b4e4e9",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.3",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "47e3e5a32b432eda0b621f3820b06667177a0a7440c4f9c3fe29f90a7cc7b6bd",
+      "inference_fingerprint": "a06ae9b744d7a12572ff3e0d4a18794874204409fba036bf6d25f2c0258037ab",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.4",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "cee40e8fd4df56684f3c0800dd7af286c9cab5cb7f3e621f0c35e034b1c4a255",
+      "inference_fingerprint": "94d18abd15771c59f42d48d8ff242e99e5dff2c7909317a285fb88cc3b922d32",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.5",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "ec17da33364c38c2951a957faffbdc4e9aa9fc513178821c9552b2b7556bedb5",
+      "inference_fingerprint": "40c0e0b9262ba158eea536311878e63f3f5e6cb37901b25a2b194c1150fb64c0",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.6",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "bfa96c6c667454898a56036062320b3bf7402a3a710651e9544f913743b6db9b",
+      "inference_fingerprint": "6442be531f5eeb318507a2f3c9f88a9ae7fbecd89a594480993ac9525e317108",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.7",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "4ce1d8f95a3c56df90efa2c0d9e8659e5c7b3767e9e76ea70a50d52b6e940017",
+      "inference_fingerprint": "eec4d58e23bbf3459cf2c494c2969e41d8d827f985cfcfd05453b36a98ebabe1",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.8",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "de29335c352220c5afa684c483ff41da7ba5d4959aa6cac7acfc5a2573eba546",
+      "inference_fingerprint": "528a750a94b4d0b81fad3365d871d0d2ce34b3b9fa6c3f22fa5a9e829bf3b253",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.9",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "bb106618dff1a4b539fe81ef13c6ead45e5b9f0a8e74a066cd730191003565e1",
+      "inference_fingerprint": "a8bdc8c20d6435605a6051ceb2599b7b53a52275f67a2d136630222fa7b9049f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.10",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "bf7f33c72dcf8a18650118bc00642500c64bc5f7e25eb7e26d7e269d0d655d6c",
+      "inference_fingerprint": "2b631c2bb42fca233b347f7f5f50d02128ec004c12957f900d2fd8b7cb9ac7d8",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.11",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "4e2c07a9372dac615f2f8d05bc8f0375ee9c1fad8fb15f1ec2baf63ed30df390",
+      "inference_fingerprint": "7502c9a6526e829ff8f44982bbb7ce2f0426aab6a7381f7b0196432ff4f810ca",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.12",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "f1fcb527bc4414ce21fc0433c058d35166ab6326299b02a0c48a00b9e2eac262",
+      "inference_fingerprint": "74382c22c17c6e2e76200c127ea9f4f00f914de95aa70e1e26cf7e12f7f5892a",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.13",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "0545a3c758f504fa02870ef9c426c9367ac6a55084e1c233ace83d710dabb357",
+      "inference_fingerprint": "305431b520f60a1e9a96059129133219605a22fa09776fe9a8438995db6bd83e",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.14",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "69e0ed1477f2b6b3653202f4e64d2da2dae484ced55b56efa4dc6dfb3633dffe",
+      "inference_fingerprint": "71b00d4aa5ad53427d86efe89af3cce895fcd6034860708cf9aced11aeb136c0",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.15",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "445750fe939597808d5e5ff7e328cb35305e51cf0fd7789815158cccb8c53d89",
+      "inference_fingerprint": "66e276f1ed12e9cd00ef19550fdb4f59754c031e44964be547dbf7977f0fe70a",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.16",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "d11a1cbebba153426b26713bc7a50d8220038e557d127ecaa9cd98c323ab399e",
+      "inference_fingerprint": "a0f1e58e4bafe426b05e99fb384e5f7b7b329781cdb4030b1a8e8956440003a8",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.17",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "0f0538902945d1e4251da3ea524c56c6d563fb2643d956e3891fc553c63456e4",
+      "inference_fingerprint": "ccfdb9265442c2ace694d2f766c96e66fb7a6a9ed3d3175bdb347c67fa5f41ad",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.18",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "5488226b470f2434288f039945c62ca1ce8d7489b7c523e41f4d4b899bb24b0b",
+      "inference_fingerprint": "4bcc2b4d5dc749462608f39cb84f3501b123eda03dc252f7f3fd20053a1008e8",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.19",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "1bd486f73bd274b51fc035999e1dd2b8c9c77d446668e7b546c060f747546c38",
+      "inference_fingerprint": "7165ede4053853ac07dca240a26025336d5bc4164c9e76fa6c65e4e9c006a45f",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_multi_detection.test.20",
+      "task": "tautomer_multi_detection",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "85336485dc38741156d63453b56fd1ae496a8cfd0c00cabd11e4ce732730bd4d",
+      "inference_fingerprint": "824dc8c06134f0224bfb9c67ba89ee637a21b45edb9c4aad421fdfae4552d171",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.1",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"COC1=CC=NC2N=CC(c3ccnc(=N)[nH]3)=C12\", \"COC1=CC=NC2N=CC(c3ccn(=N)[nH]3)=C12\"]}",
+      "parsed": "COC1=CC=NC2N=CC(c3ccnc(=N)[nH]3)=C12\nCOC1=CC=NC2N=CC(c3ccn(=N)[nH]3)=C12",
+      "ground_truth": "COC1=CC=NC2N=CC(c3cc[nH]c(=N)n3)=C12.COC1=CC=NC2N=CC(c3ccnc(=N)[nH]3)=C12.COC1=CC=NC2N=CC(c3ccnc(N)n3)=C12",
+      "score": {
+        "correct": false,
+        "jaccard": 0.3333,
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "sorensen": 0.4,
+        "n_pred": 2,
+        "n_valid": 1,
+        "n_invalid": 1,
+        "n_duplicate": 0,
+        "n_gt": 3,
+        "pct_valid_smiles": 0.5,
+        "support": {
+          "jaccard_with_penalty": 0.25,
+          "f1_with_penalty": 0.4
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "185e1fb5fb8907e24d59b31393166d57782847a516d19705f216192a40864a79",
+      "inference_fingerprint": "b415763e68614c910e167affe231f87bafd80d193200d7910cf49bd4faebb594",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.2",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Oc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C=Oc1ccccc1C=Cc1ccccc1\", \"O=C1C(O)=C(Cc2ccccc2)C=Oc1ccccc1C(O)=Cc1ccccc1\", \"O=C1C=Oc1ccccc1C(O)=C(Cc2ccccc2)C(O)=Cc1ccccc1\", \"O=C1C=Oc1ccccc1C(O)=C(Cc2ccccc2)C=Oc1ccccc1\", \"O=C1C=Oc1ccccc1C=Oc1ccccc1C(O)=Cc2ccccc2\", \"O=C1C=Oc1ccccc1C=Oc1ccccc1C(O)=C(Cc2ccccc2)\"]}",
+      "parsed": "O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1\nO=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Oc1ccccc1\nO=C1C(O)=C(Cc2ccccc2)C=Oc1ccccc1C=Cc1ccccc1\nO=C1C(O)=C(Cc2ccccc2)C=Oc1ccccc1C(O)=Cc1ccccc1\nO=C1C=Oc1ccccc1C(O)=C(Cc2ccccc2)C(O)=Cc1ccccc1\nO=C1C=Oc1ccccc1C(O)=C(Cc2ccccc2)C=Oc1ccccc1\nO=C1C=Oc1ccccc1C=Oc1ccccc1C(O)=Cc2ccccc2\nO=C1C=Oc1ccccc1C=Oc1ccccc1C(O)=C(Cc2ccccc2)",
+      "ground_truth": "O=C1C(=CCc2ccccc2)C(=O)C(Cc2ccccc2)=C1O.O=C1C(=CCc2ccccc2)C(=O)C(O)C1=Cc1ccccc1.O=C1C(=CCc2ccccc2)C(O)=C(O)C1=Cc1ccccc1.O=C1C(=Cc2ccccc2)C(=O)C(C=Cc2ccccc2)C1O.O=C1C(=Cc2ccccc2)C(=O)C(CCc2ccccc2)=C1O.O=C1C(=Cc2ccccc2)C(=O)C(O)C1=CCc1ccccc1.O=C1C(=Cc2ccccc2)C(O)=C(C=Cc2ccccc2)C1O.O=C1C(=Cc2ccccc2)C(O)=C(O)C1C=Cc1ccccc1.O=C1C(=Cc2ccccc2)C(O)C(=O)C1C=Cc1ccccc1.O=C1C(=Cc2ccccc2)C(O)C(O)=C1C=Cc1ccccc1.O=C1C(=O)C(C=Cc2ccccc2)C(O)=C1Cc1ccccc1.O=C1C(=O)C(CCc2ccccc2)=C(O)C1=Cc1ccccc1.O=C1C(=O)C(CCc2ccccc2)C(=O)C1=Cc1ccccc1.O=C1C(=O)C(Cc2ccccc2)=C(O)C1=CCc1ccccc1.O=C1C(=O)C(Cc2ccccc2)C(=O)C1=CCc1ccccc1.O=C1C(=O)C(Cc2ccccc2)C(=O)C1C=Cc1ccccc1.O=C1C(=O)C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1.O=C1C(C=Cc2ccccc2)=C(O)C(=Cc2ccccc2)C1O.O=C1C(C=Cc2ccccc2)=C(O)C(O)=C1Cc1ccccc1.O=C1C(O)=C(C=Cc2ccccc2)C(=O)C1Cc1ccccc1.O=C1C(O)=C(C=Cc2ccccc2)C(O)=C1Cc1ccccc1.O=C1C(O)=C(Cc2ccccc2)C(=O)C1C=Cc1ccccc1.O=C1C(O)=C(Cc2ccccc2)C(O)=C1C=Cc1ccccc1.OC1=C(O)C(C=Cc2ccccc2)=C(O)C1=Cc1ccccc1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0417,
+        "precision": 0.125,
+        "recall": 0.0417,
+        "f1": 0.08,
+        "sorensen": 0.0625,
+        "n_pred": 8,
+        "n_valid": 1,
+        "n_invalid": 7,
+        "n_duplicate": 0,
+        "n_gt": 24,
+        "pct_valid_smiles": 0.125,
+        "support": {
+          "jaccard_with_penalty": 0.0323,
+          "f1_with_penalty": 0.0625
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "52f85d340bec8d8da2d1737e12cdf28c6f01835278e776a7a20d303e45eb1d24",
+      "inference_fingerprint": "332abb9adbcfde992929d272b83bf0e2100dd1f6894eee90767d9ce8f7930855",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.3",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(O)c3ccccc3C(=O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(=O)c3ccccc3C(O)=C2C(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\", \"NC1=C2C(O)c3ccccc3C(=O)=C2C(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\"]}",
+      "parsed": "NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\nNC1=C2C(O)c3ccccc3C(=O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\nNC1=C2C(=O)c3ccccc3C(O)=C2C(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O\nNC1=C2C(O)c3ccccc3C(=O)=C2C(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O",
+      "ground_truth": "N=C1C(S(=O)(=O)O)=CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C2=C(O)c3ccccc3C(=O)C12.N=C1C(S(=O)(=O)O)=CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C2C(=O)c3ccccc3C(=O)C12.N=C1C(S(=O)(=O)O)=CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C2C(=O)c3ccccc3C(O)=C12.N=C1C(S(=O)(=O)O)=CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)c2c1c(O)c1ccccc1c2O.N=C1C(S(=O)(=O)O)=CC(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)=C2C(=O)c3ccccc3C(=O)C12.N=C1C(S(=O)(=O)O)=CC(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)=C2C(=O)c3ccccc3C(O)=C12.N=C1C2=C(C(=O)c3ccccc3C2=O)C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)CC1S(=O)(=O)O.N=C1C2=C(C(=O)c3ccccc3C2=O)C(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)=CC1S(=O)(=O)O.NC1=C(S(=O)(=O)O)CC(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C2=C1C(=O)c1ccccc1C2=O.NC1=C2C(=O)c3ccccc3C(=O)C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O.NC1=C2C(=O)c3ccccc3C(O)=C2C(=Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)C=C1S(=O)(=O)O.Nc1c(S(=O)(=O)O)cc(Nc2cccc(S(=O)(=O)CCOS(=O)(=O)O)c2)c2c1C(=O)c1ccccc1C2=O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0769,
+        "precision": 0.25,
+        "recall": 0.0833,
+        "f1": 0.1429,
+        "sorensen": 0.125,
+        "n_pred": 4,
+        "n_valid": 2,
+        "n_invalid": 2,
+        "n_duplicate": 0,
+        "n_gt": 12,
+        "pct_valid_smiles": 0.5,
+        "support": {
+          "jaccard_with_penalty": 0.0667,
+          "f1_with_penalty": 0.125
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "b6ab2caf78dcef26d9d6195a8cfcc1959869adbfd07ddd8560a48b95a481070c",
+      "inference_fingerprint": "85b7c0f1a3fc13b32682d24fe52b1453cdf22514ae84493db12e2739db91766b",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.4",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O\"]}",
+      "parsed": "CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O",
+      "ground_truth": "CCOC1=C(O)C=CC(=CN=NC(=O)N=NCC2=CC(OCC)C(=O)C=C2)C1.CCOC1=C(O)C=CC(=CN=NC(=O)N=NCc2ccc(O)c(OCC)c2)C1.CCOC1=CC(=CN=NC(=O)NNCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1=CC(=CN=NC(=O)NNCc2ccc(O)c(OCC)c2)C=CC1=O.CCOC1=CC(=CN=NC(O)=NNCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1=CC(=CN=NC(O)=NNCc2ccc(O)c(OCC)c2)C=CC1=O.CCOC1=CC(=CNN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1=CC(=CNN=C(O)N=NCc2ccc(O)c(OCC)c2)C=CC1=O.CCOC1=CC(=CNNC(=O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1=CC(=CNNC(=O)N=NCc2ccc(O)c(OCC)c2)C=CC1=O.CCOC1C=C(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1C=C(C=NNC(=O)N=NCC2=CC(OCC)C(=O)C=C2)C=CC1=O.CCOC1C=C(CN=NC(=O)N=NC=C2C=CC(=O)C(OCC)C2)C=CC1=O.CCOc1cc(C=NN=C(O)N=NCC2=CC(OCC)C(=O)C=C2)ccc1O.CCOc1cc(C=NN=C(O)N=NCc2ccc(O)c(OCC)c2)ccc1O.CCOc1cc(C=NNC(=O)N=NCC2=CC(OCC)C(=O)C=C2)ccc1O.CCOc1cc(C=NNC(=O)N=NCc2ccc(O)c(OCC)c2)ccc1O.CCOc1cc(CN=NC(=O)N=NC=C2C=CC(=O)C(OCC)C2)ccc1O.CCOc1cc(CN=NC(=O)NN=CC2=CC(OCC)C(=O)C=C2)ccc1O.CCOc1cc(CN=NC(O)=NN=CC2=CC(OCC)C(=O)C=C2)ccc1O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.05,
+        "precision": 1.0,
+        "recall": 0.05,
+        "f1": 0.0952,
+        "sorensen": 0.0952,
+        "n_pred": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 20,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.05,
+          "f1_with_penalty": 0.0952
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "7d577adc4f106ca8231f668e634d6c871b8644e2e1e01b46ff1560f67aa36ca4",
+      "inference_fingerprint": "ade06dd5f5734334995e4832e968a620491ad0f7b0b1f17b774a849483da4edc",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.5",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"O=NN(CCCl)C(=O)NCCCl\", \"N=CNO(CCCl)C(=O)NCCCl\", \"O=NN(CCCl)N=CNC(=O)CCl\", \"N=CNO(CCCl)N=CNC(=O)CCl\"]}",
+      "parsed": "O=NN(CCCl)C(=O)NCCCl\nN=CNO(CCCl)C(=O)NCCCl\nO=NN(CCCl)N=CNC(=O)CCl\nN=CNO(CCCl)N=CNC(=O)CCl",
+      "ground_truth": "O=NN(CCCl)C(=O)NCCCl.O=NN(CCCl)C(O)=NCCCl",
+      "score": {
+        "correct": false,
+        "jaccard": 0.3333,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.5,
+        "sorensen": 0.3333,
+        "n_pred": 4,
+        "n_valid": 2,
+        "n_invalid": 2,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 0.5,
+        "support": {
+          "jaccard_with_penalty": 0.2,
+          "f1_with_penalty": 0.3333
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "a67bab74c8224b2e9f97cca62101296686226f5211bac16bb0435ae9e3aca4fd",
+      "inference_fingerprint": "17bcf6182bf1b9c852f2086a9ca66e45fc615eb05cdd069a49c6cb5476c6f60c",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.6",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"NC(=CC1C=NC2=C1CCC=N2)C(=O)O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\", \"NC(=CC1C=NC2=C1CCC=N2)C(=O)O\", \"NC(=CC1C=NC2=C1CCC=N2)C(O)=O\"]}",
+      "parsed": "NC(=CC1C=NC2=C1CCC=N2)C(=O)O\nNC(=CC1C=NC2=C1CCC=N2)C(O)=O\nNC(=CC1C=NC2=C1CCC=N2)C(=O)O\nNC(=CC1C=NC2=C1CCC=N2)C(O)=O",
+      "ground_truth": "N=C(CC1C=NC2=C1CCC=N2)C(=O)O.NC(=CC1C=NC2=C1CCC=N2)C(=O)O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.5,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "sorensen": 0.3333,
+        "n_pred": 4,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 3,
+        "n_gt": 2,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.2,
+          "f1_with_penalty": 0.3333
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "947a1996c4e6aeefbfc1b1b8d93b1b011c98b3429218fa6a1abe2f79a7e14e8c",
+      "inference_fingerprint": "83661604569366a60d0dd63c3757f71c57963ce6b963fb0474057c07200ce612",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.7",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"OCCCN=C1N=C2CC=CC=C2c2ccccc21\"]}",
+      "parsed": "OCCCN=C1N=C2CC=CC=C2c2ccccc21",
+      "ground_truth": "OCCCN=C1N=C2CC=CC=C2c2ccccc21.OCCCN=c1[nH]c2ccccc2c2ccccc12.OCCCNc1nc2ccccc2c2ccccc12",
+      "score": {
+        "correct": false,
+        "jaccard": 0.3333,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "sorensen": 0.5,
+        "n_pred": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 3,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.3333,
+          "f1_with_penalty": 0.5
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "cb0d18b8cece0914dc30f5ab6fe1980d2b8d05ec6d2051b30f9ece3ce74c2c39",
+      "inference_fingerprint": "56e8304ca60db5b80176d854f82604372f998a67eadaf19a28f0a70e7ac05157",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.8",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"NC1=C2NNC(c3oc(CO)c(O)c3O)C2NC=[N+]1[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1O\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1[O-]\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1O\", \"NC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1\"]}",
+      "parsed": "NC1=C2NNC(c3oc(CO)c(O)c3O)C2NC=[N+]1[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1O\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1[O-]\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1O\nNC1=C2NNC(c3oc(CO)c(O)c3O)C2N=N1",
+      "ground_truth": "N=C1C2NNC(C3=C(O)C(=O)C(CO)O3)C2NC=[N+]1[O-].N=C1C2NNC(C3OC(CO)=C(O)C3=O)C2NC=[N+]1[O-].N=C1C2NNC(C3OC(CO)C(=O)C3=O)C2NC=[N+]1[O-].N=C1C2NNC(c3oc(CO)c(O)c3O)C2NC=[N+]1[O-].NC1=C2NNC(C3=C(O)C(=O)C(CO)O3)C2NC=[N+]1[O-].NC1=C2NNC(C3OC(CO)=C(O)C3=O)C2NC=[N+]1[O-].NC1=C2NNC(C3OC(CO)C(=O)C3=O)C2NC=[N+]1[O-].NC1=C2NNC(c3oc(CO)c(O)c3O)C2NC=[N+]1[O-]",
+      "score": {
+        "correct": false,
+        "jaccard": 0.1111,
+        "precision": 0.1429,
+        "recall": 0.125,
+        "f1": 0.2,
+        "sorensen": 0.1333,
+        "n_pred": 7,
+        "n_valid": 2,
+        "n_invalid": 4,
+        "n_duplicate": 1,
+        "n_gt": 8,
+        "pct_valid_smiles": 0.4286,
+        "support": {
+          "jaccard_with_penalty": 0.0714,
+          "f1_with_penalty": 0.1333
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "de88298991fbc45f0dd169a384e86b081783863d2ed9e3992e3f4d8c363022db",
+      "inference_fingerprint": "a7468a74386c7f2e45a44b1f9377bf86ea7fee3856c8f59f661931520f1deb82",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.9",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CCOC(=O)c1ccc(N(CC(=O)O)S(=O)(=O)c2ccc(C)cc2)s1\"]}",
+      "parsed": "CCOC(=O)c1ccc(N(CC(=O)O)S(=O)(=O)c2ccc(C)cc2)s1",
+      "ground_truth": "CCOC(=O)c1ccc(N(C=C(O)O)S(=O)(=O)c2ccc(C)cc2)s1.CCOC(=O)c1ccc(N(CC(=O)O)S(=O)(=O)c2ccc(C)cc2)s1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.5,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "sorensen": 0.6667,
+        "n_pred": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.5,
+          "f1_with_penalty": 0.6667
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "ebe306ab1c8b7f3e7bb32adba0b1bc77c00351658189e4b10fc3d5ed7f47a14f",
+      "inference_fingerprint": "966b2d74897f7ea0c73177c56e3c8f41da0aeea4eb7d61178c50cb0c6c3ddc42",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.10",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\", \"Cc1c(CN=NC(=N)S)ccc2c1N=C1C=CC=CCC=21\"]}",
+      "parsed": "Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21\nCc1c(CN=NC(=N)S)ccc2c1N=C1C=CC=CCC=21",
+      "ground_truth": "Cc1c(CN=NC(=N)S)ccc2c1=NC1=CC=CCC=21.Cc1c(CN=NC(N)=S)ccc2c1=NC1=CC=CCC=21",
+      "score": {
+        "correct": false,
+        "jaccard": 0.5,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "sorensen": 0.5,
+        "n_pred": 2,
+        "n_valid": 1,
+        "n_invalid": 1,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 0.5,
+        "support": {
+          "jaccard_with_penalty": 0.3333,
+          "f1_with_penalty": 0.5
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "66381e3e65642f6efca2ab7041304698a4edf0e68d8777bfcaab132be7fb0587",
+      "inference_fingerprint": "8b53c23acff438df9ca6b298055cac8038241df46b23b766798482be3d36f9b8",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.11",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\", \"NC=NC=NC=CCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\"]}",
+      "parsed": "NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1\nNC=NC=NC=CCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1",
+      "ground_truth": "N=C(N)NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1.N=C(N)NCCCC(=NC(=O)C1CCCC1)C(O)=C1Nc2ccccc2S1.N=C(N)NCCCC(=NC(=O)C1CCCC1)C(O)c1nc2ccccc2s1.N=C(N)NCCCC(=NC(O)=C1CCCC1)C(=O)C1Nc2ccccc2S1.N=C(N)NCCCC(=NC(O)=C1CCCC1)C(O)=C1Nc2ccccc2S1.N=C(N)NCCCC(=NC(O)=C1CCCC1)C(O)c1nc2ccccc2s1.N=C(N)NCCCC(N=C(O)C1=CCCC1)=C(O)C1Nc2ccccc2S1.N=C(N)NCCCC(N=C(O)C1=CCCC1)C(=O)C1Nc2ccccc2S1.N=C(N)NCCCC(N=C(O)C1=CCCC1)C(O)=C1Nc2ccccc2S1.N=C(N)NCCCC(N=C(O)C1=CCCC1)C(O)c1nc2ccccc2s1.N=C(N)NCCCC(N=C(O)C1CCCC1)=C(O)c1nc2ccccc2s1.N=C(N)NCCCC(N=C(O)C1CCCC1)C(=O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(=O)C1=CCCC1)=C(O)C1Nc2ccccc2S1.N=C(N)NCCCC(NC(=O)C1=CCCC1)C(=O)C1Nc2ccccc2S1.N=C(N)NCCCC(NC(=O)C1=CCCC1)C(O)=C1Nc2ccccc2S1.N=C(N)NCCCC(NC(=O)C1=CCCC1)C(O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(=O)C1CCCC1)=C(O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(=O)C1CCCC1)C(=O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(O)=C1CCCC1)=C(O)c1nc2ccccc2s1.N=C(N)NCCCC(NC(O)=C1CCCC1)C(=O)c1nc2ccccc2s1.NC(N)=NCCCC(=NC(=O)C1CCCC1)C(=O)C1Nc2ccccc2S1.NC(N)=NCCCC(=NC(=O)C1CCCC1)C(O)=C1Nc2ccccc2S1.NC(N)=NCCCC(=NC(=O)C1CCCC1)C(O)c1nc2ccccc2s1.NC(N)=NCCCC(=NC(O)=C1CCCC1)C(=O)C1Nc2ccccc2S1.NC(N)=NCCCC(=NC(O)=C1CCCC1)C(O)=C1Nc2ccccc2S1.NC(N)=NCCCC(=NC(O)=C1CCCC1)C(O)c1nc2ccccc2s1.NC(N)=NCCCC(N=C(O)C1=CCCC1)=C(O)C1Nc2ccccc2S1.NC(N)=NCCCC(N=C(O)C1=CCCC1)C(=O)C1Nc2ccccc2S1.NC(N)=NCCCC(N=C(O)C1=CCCC1)C(O)=C1Nc2ccccc2S1.NC(N)=NCCCC(N=C(O)C1=CCCC1)C(O)c1nc2ccccc2s1.NC(N)=NCCCC(N=C(O)C1CCCC1)=C(O)c1nc2ccccc2s1.NC(N)=NCCCC(N=C(O)C1CCCC1)C(=O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(=O)C1=CCCC1)=C(O)C1Nc2ccccc2S1.NC(N)=NCCCC(NC(=O)C1=CCCC1)C(=O)C1Nc2ccccc2S1.NC(N)=NCCCC(NC(=O)C1=CCCC1)C(O)=C1Nc2ccccc2S1.NC(N)=NCCCC(NC(=O)C1=CCCC1)C(O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(=O)C1CCCC1)=C(O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(=O)C1CCCC1)C(=O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(O)=C1CCCC1)=C(O)c1nc2ccccc2s1.NC(N)=NCCCC(NC(O)=C1CCCC1)C(=O)c1nc2ccccc2s1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0244,
+        "precision": 0.5,
+        "recall": 0.025,
+        "f1": 0.0476,
+        "sorensen": 0.0476,
+        "n_pred": 2,
+        "n_valid": 2,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 40,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.0244,
+          "f1_with_penalty": 0.0476
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "6d43e7beb56d7a1220cb358853a280f152e196a08f19a64fff8bb4a8a27389cd",
+      "inference_fingerprint": "f4f927af9e02c4c813a3b359e3f7688a60d76e5bd0895fa288126b7d55f738a1",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.12",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CCSC1=NN=C(O)NC1N=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CCSC1=NN=C(O)NC1=N\", \"CC",
+      "parsed": null,
+      "ground_truth": "CCSC1=NN=C(O)NC1N=N.CCSC1=NNC(=O)NC1N=N.CCSC1=NNC(O)=NC1N=N",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "sorensen": 0.0,
+        "n_pred": 0,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 3,
+        "pct_valid_smiles": 0.0,
+        "support": {
+          "jaccard_with_penalty": 0.0,
+          "f1_with_penalty": 0.0
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": true,
+      "parse_source": null,
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "79ec62eb55bfcb07d9fe641a078a6ba2d09bdeae62583e21435acc2af1c10941",
+      "inference_fingerprint": "29b49fa163bbbcac5e8eb2e7b2ae8021c8d688b838abd1bc35150c1c58b28804",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.13",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"Clc1ccc(CN=C2CC=CC=N2)cc1\", \"Clc1ccc(C=CNC2CC=CC=N2)cc1\", \"Clc1ccc(C=CNC2CC=CC=N2)cc1\", \"Clc1ccc(CN=C2CC=CC=N)cc1\", \"Clc1ccc(CN=C2CC=CC=N)cc1\", \"Clc1ccc(C=CNC2CC=CC=N)cc1\", \"Clc1ccc(C=CNC2CC=CC=N)cc1\"]}",
+      "parsed": "Clc1ccc(CN=C2CC=CC=N2)cc1\nClc1ccc(C=CNC2CC=CC=N2)cc1\nClc1ccc(C=CNC2CC=CC=N2)cc1\nClc1ccc(CN=C2CC=CC=N)cc1\nClc1ccc(CN=C2CC=CC=N)cc1\nClc1ccc(C=CNC2CC=CC=N)cc1\nClc1ccc(C=CNC2CC=CC=N)cc1",
+      "ground_truth": "Clc1ccc(CN=C2CC=CC=N2)cc1.Clc1ccc(CN=c2cccc[nH]2)cc1.Clc1ccc(CNc2ccccn2)cc1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.25,
+        "precision": 0.1429,
+        "recall": 0.3333,
+        "f1": 0.4,
+        "sorensen": 0.2,
+        "n_pred": 7,
+        "n_valid": 2,
+        "n_invalid": 4,
+        "n_duplicate": 1,
+        "n_gt": 3,
+        "pct_valid_smiles": 0.4286,
+        "support": {
+          "jaccard_with_penalty": 0.1111,
+          "f1_with_penalty": 0.2
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "f35300a39a79aee45b014312a4d9081ea7dd66b3bdee4b57b3a16f2e1380baa0",
+      "inference_fingerprint": "b74a222dd7688dc678fc8dafd92acefe26cc9ec48fc76717d20eda81776abd06",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.14",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"C=C(O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\", \"C=O.OCC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\"]}",
+      "parsed": "C=C(O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1\nC=O.OCC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1",
+      "ground_truth": "C=C(O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1.CC(=O)OC1CCC2(C)C(=CC3C2CCC2(C)C(O)CCC32)C1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.25,
+        "precision": 0.3333,
+        "recall": 0.5,
+        "f1": 0.4,
+        "sorensen": 0.4,
+        "n_pred": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.25,
+          "f1_with_penalty": 0.4
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "bc0a321da19a6eadb9ac1b692f358bf95791a45da9ca6693311e07b0ebf8821b",
+      "inference_fingerprint": "d95d69530418b68b860e1434c94e1d5a7bc389b55460b30fcf08e19c06b599dd",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.15",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"COC(O)=CCc1ccc(NCCO)cc1\", \"COC=CC(O)Cc1ccc(NCCO)cc1\", \"COC=CCc1ccc(NCCO)cc1O\"]}",
+      "parsed": "COC(O)=CCc1ccc(NCCO)cc1\nCOC=CC(O)Cc1ccc(NCCO)cc1\nCOC=CCc1ccc(NCCO)cc1O",
+      "ground_truth": "COC(=O)CCc1ccc(NCCO)cc1.COC(O)=CCc1ccc(NCCO)cc1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.25,
+        "precision": 0.3333,
+        "recall": 0.5,
+        "f1": 0.4,
+        "sorensen": 0.4,
+        "n_pred": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.25,
+          "f1_with_penalty": 0.4
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "44961f31ec6f7d19ef317313d5a7b7bc2a55a39faedf968a2b0d1cc92d276932",
+      "inference_fingerprint": "5705350b9720074e28cb2ae0ecc6bc2bfa0e3c4d464958b97faca66b73940c1d",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.16",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"COC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1\", \"COC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1\", \"COC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1\"]}",
+      "parsed": "COC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1\nCOC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1\nCOC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1",
+      "ground_truth": "COC(=O)C(=O)C1=C(O)C2=CCC=CC2=CC1.COC(=O)C(=O)C1=C(O)c2ccccc2CC1.COC(=O)C(=O)C1CC=C2C=CCC=C2C1=O.COC(=O)C(=O)C1CC=c2ccccc2=C1O.COC(=O)C(=O)C1CCc2ccccc2C1=O.COC(=O)C(O)=C1CC=C2C=CCC=C2C1=O.COC(=O)C(O)=C1CC=c2ccccc2=C1O.COC(=O)C(O)=C1CCc2ccccc2C1=O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.125,
+        "precision": 0.3333,
+        "recall": 0.125,
+        "f1": 0.2222,
+        "sorensen": 0.1818,
+        "n_pred": 3,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 2,
+        "n_gt": 8,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.1,
+          "f1_with_penalty": 0.1818
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "6424e06181b524c531d60946193687b27b4647f062d1bc204fb5aa6d4889348c",
+      "inference_fingerprint": "730aa3a55e5e05bfbf37d9b226ed1abe5c83c685972bc5f2b199ee5d10d9daf6",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.17",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"O=C(O)CSC=c1nc2c([nH]1)=CCC=C2\", \"O=C(O)CSC=c1nc2c(n1)=CCC=C2\"]}",
+      "parsed": "O=C(O)CSC=c1nc2c([nH]1)=CCC=C2\nO=C(O)CSC=c1nc2c(n1)=CCC=C2",
+      "ground_truth": "O=C(O)CSC=c1nc2c([nH]1)=CCC=C2.OC(O)=CSC=c1nc2c([nH]1)=CCC=C2",
+      "score": {
+        "correct": false,
+        "jaccard": 0.5,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "sorensen": 0.5,
+        "n_pred": 2,
+        "n_valid": 1,
+        "n_invalid": 1,
+        "n_duplicate": 0,
+        "n_gt": 2,
+        "pct_valid_smiles": 0.5,
+        "support": {
+          "jaccard_with_penalty": 0.3333,
+          "f1_with_penalty": 0.5
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "68b6a7d3557bb4f400d60e1dd695afc8ba2e156c98607f4b9f826759e0dca0d5",
+      "inference_fingerprint": "6814a5fb6f6a016bfa3d474a3d04438f37f670799992cfc89f1a46c5ccc3c0dd",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.18",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O\"]}",
+      "parsed": "CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O",
+      "ground_truth": "C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C1OC(=C)O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C1OC(C)=O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C1OC(=C)O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C1OC(C)=O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C1OC(=C)O.C=C(O)OC1C(COC(C)=O)OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C1OC(C)=O.C=C(O)OC1C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)OC(COC(C)=O)C1OC(C)=O.C=C(O)OC1C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)OC(COC(C)=O)C1OC(C)=O.C=C(O)OC1C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)OC(COC(C)=O)C1OC(C)=O.C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(=C)O)C1N=C1C=CC([N+](=O)[O-])=CC1=[N+]([O-])O.C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(=C)O)C1N=C1C=CC([N+](=O)[O-])=CC1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(=C)O)C1Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(C)=O)C1N=C1C=CC([N+](=O)[O-])=CC1=[N+]([O-])O.C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(C)=O)C1N=C1C=CC([N+](=O)[O-])=CC1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(=C)O)C(OC(C)=O)C1Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(=C)O)C1N=C1C=CC([N+](=O)[O-])=CC1=[N+]([O-])O.C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(=C)O)C1N=C1C=CC([N+](=O)[O-])=CC1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(=C)O)C1Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1N=C1C=CC([N+](=O)[O-])=CC1=[N+]([O-])O.C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1N=C1C=CC([N+](=O)[O-])=CC1[N+](=O)[O-].C=C(O)OC1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(=C)O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(=C)O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(=C)O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(=C)O)C1OC(C)=O.C=C(O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(=C)O.C=C(O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2=[N+]([O-])O)C(OC(C)=O)C1OC(C)=O.CC(=O)OCC1OC(OC(C)=O)C(N=C2C=CC([N+](=O)[O-])=CC2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O.CC(=O)OCC1OC(OC(C)=O)C(Nc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C(OC(C)=O)C1OC(C)=O",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0208,
+        "precision": 1.0,
+        "recall": 0.0208,
+        "f1": 0.0408,
+        "sorensen": 0.0408,
+        "n_pred": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 48,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.0208,
+          "f1_with_penalty": 0.0408
+        }
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "b1be4e5c167bd9eccf64e895af3db48eed130cceba5b5699703d283a9ba8b1c1",
+      "inference_fingerprint": "77f43a6fa2c43fbaf684cbcdcd69360488d0b33b54da7ed437b8175002824ef4",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.19",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1\"]}",
+      "parsed": "CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1",
+      "ground_truth": "CC1=C(CCC(C)N=C(O)CCl)C(C)(C)CCC1.CC1=C(CCC(C)NC(=O)CCl)C(C)(C)CCC1.CC1=C(CCC(C)NC(O)=CCl)C(C)(C)CCC1",
+      "score": {
+        "correct": false,
+        "jaccard": 0.3333,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "sorensen": 0.5,
+        "n_pred": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "n_duplicate": 0,
+        "n_gt": 3,
+        "pct_valid_smiles": 1.0,
+        "support": {
+          "jaccard_with_penalty": 0.3333,
+          "f1_with_penalty": 0.5
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "1cb395e29239153070bba9c203968a28ee9e6b5bfe050fc7dcc41344f9e28a8a",
+      "inference_fingerprint": "dcaef37b16d7c12e5274cc317aedec72df6b1e8ee71278c7782e11cb3bc55f71",
+      "evaluator_version": "tautomer-evaluator-v5"
+    },
+    {
+      "sample_id": "tautomer_enum.test.20",
+      "task": "tautomer_enumeration",
+      "raw_response": "{\"smiles\": [\"COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=NC(N)=S\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=NC(S)=N\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(N)=N\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC=NH\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC=NH2\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH)=N\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH2)=N\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH)=NH\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH2)=NH\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH)=NH2\", \"COC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH2)=NH2\"]}",
+      "parsed": "COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=NC(N)=S\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=NC(S)=N\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(N)=N\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC=NH\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC=NH2\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH)=N\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH2)=N\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH)=NH\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH2)=NH\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH)=NH2\nCOC1=CC2=C(CC1=N)C1=CCC(N)=C=C1C2N=SC(NH2)=NH2",
+      "ground_truth": "COC1=C(N)CC2=C3C=CC(=N)C=C3C(N=NC(=N)S)C2=C1.COC1=C(N)CC2=C3C=CC(=N)C=C3C(N=NC(N)=S)C2=C1.COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(=N)S.COC1=CC2=C(CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S.COC1=CC2=C(CC1=N)C1C=CC(=N)C=C1C2N=NC(=N)S.COC1=CC2=C(CC1=N)C1C=CC(=N)C=C1C2N=NC(N)=S.COC1=CC2=C(CC1=N)c1ccc(N)cc1C2N=NC(=N)S.COC1=CC2=C(CC1=N)c1ccc(N)cc1C2N=NC(N)=S.COC1=CC2C(=C3C=CC(=N)C=C3C2N=NC(=N)S)C=C1N.COC1=CC2C(=C3C=CC(=N)C=C3C2N=NC(=N)S)CC1=N.COC1=CC2C(=C3C=CC(=N)C=C3C2N=NC(N)=S)C=C1N.COC1=CC2C(=C3C=CC(=N)C=C3C2N=NC(N)=S)CC1=N.COC1=CC2C(=CC1=N)C1=C(CC(=N)C=C1)C2N=NC(=N)S.COC1=CC2C(=CC1=N)C1=C(CC(=N)C=C1)C2N=NC(N)=S.COC1=CC2C(=CC1=N)C1=CCC(=N)C=C1C2N=NC(=N)S.COC1=CC2C(=CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S.COC1=CC2C(=CC1=N)c1ccc(N)cc1C2N=NC(=N)S.COC1=CC2C(=CC1=N)c1ccc(N)cc1C2N=NC(N)=S.COC1C=C2C(=C3C=CC(=N)C=C3C2N=NC(=N)S)C=C1N.COC1C=C2C(=C3C=CC(=N)C=C3C2N=NC(=N)S)CC1=N.COC1C=C2C(=C3C=CC(=N)C=C3C2N=NC(N)=S)C=C1N.COC1C=C2C(=C3C=CC(=N)C=C3C2N=NC(N)=S)CC1=N.COC1C=C2C(=CC1=N)C1=C(CC(=N)C=C1)C2N=NC(=N)S.COC1C=C2C(=CC1=N)C1=C(CC(=N)C=C1)C2N=NC(N)=S.COC1C=C2C(=CC1=N)C1=CCC(=N)C=C1C2N=NC(=N)S.COC1C=C2C(=CC1=N)C1=CCC(=N)C=C1C2N=NC(N)=S.COC1C=C2C(=CC1=N)c1ccc(N)cc1C2N=NC(=N)S.COC1C=C2C(=CC1=N)c1ccc(N)cc1C2N=NC(N)=S.COc1cc2c(cc1N)-c1ccc(N)cc1C2N=NC(=N)S.COc1cc2c(cc1N)-c1ccc(N)cc1C2N=NC(N)=S.COc1cc2c(cc1N)C1=C(CC(=N)C=C1)C2N=NC(=N)S.COc1cc2c(cc1N)C1=C(CC(=N)C=C1)C2N=NC(N)=S.COc1cc2c(cc1N)C1=CCC(=N)C=C1C2N=NC(=N)S.COc1cc2c(cc1N)C1=CCC(=N)C=C1C2N=NC(N)=S.COc1cc2c(cc1N)C1C=CC(=N)C=C1C2N=NC(=N)S.COc1cc2c(cc1N)C1C=CC(=N)C=C1C2N=NC(N)=S",
+      "score": {
+        "correct": false,
+        "jaccard": 0.0256,
+        "precision": 0.0833,
+        "recall": 0.0278,
+        "f1": 0.05,
+        "sorensen": 0.0417,
+        "n_pred": 12,
+        "n_valid": 4,
+        "n_invalid": 8,
+        "n_duplicate": 0,
+        "n_gt": 36,
+        "pct_valid_smiles": 0.3333,
+        "support": {
+          "jaccard_with_penalty": 0.0213,
+          "f1_with_penalty": 0.0417
+        }
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "glm4_32b",
+      "sample_fingerprint": "b7045c174bf1b2e0af4ed2238e597e1340dbdbc7d804a5cd5d776085edcd0e5a",
+      "inference_fingerprint": "d3f46a78efb62561296e9fbd27163745f1e847eb7bf6d2bdb8eed4d751bc437c",
+      "evaluator_version": "tautomer-evaluator-v5"
+    }
+  ],
+  "summary": {
+    "tautomer_detection": {
+      "correct": 12,
+      "total": 20,
+      "accuracy": 0.6
+    },
+    "tautomer_multi_detection": {
+      "correct": 7,
+      "total": 20,
+      "accuracy": 0.35
+    },
+    "tautomer_enumeration": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0,
+      "avg_jaccard": 0.2279,
+      "avg_precision": 0.4622,
+      "avg_recall": 0.2666,
+      "avg_f1": 0.3373,
+      "avg_sorensen": 0.2731,
+      "avg_pct_valid_smiles": 0.6908,
+      "n": 20,
+      "support": {
+        "avg_jaccard_with_penalty": 0.1741,
+        "avg_f1_with_penalty": 0.2731
+      }
+    },
+    "corrections_used": 11,
+    "coverage": {
+      "requested": 60,
+      "scored": 60,
+      "api_errors": 0,
+      "parse_failures_counted_incorrect": 1,
+      "low_confidence_parses": 0
+    },
+    "reasoning_enabled": null
+  }
+}

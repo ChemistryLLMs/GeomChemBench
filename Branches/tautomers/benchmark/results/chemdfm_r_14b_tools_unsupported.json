@@ -1,0 +1,10 @@
+{
+ "model": "chemdfm_r_14b",
+ "conditions": [
+  "bare",
+  "rdkit"
+ ],
+ "reason": "no tool call the hermes parser could read under tool_choice=auto (smoke test, job 4468682)",
+ "source": "smoke",
+ "time": "2026-10-29 18:35:38"
+}

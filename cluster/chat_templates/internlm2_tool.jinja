@@ -1,0 +1,36 @@
+{#- InternLM2-Chat with InternLM's own tool format (the plugin role), for the
+    tool job of internlm2_chat_7b (cluster/trend_models.yaml). Without tools it
+    renders exactly what the model's Hugging Face template renders: the BOS
+    token, then every message as <|im_start|>role ... <|im_end|>. With tools:
+    their definitions in a system message named <|plugin|> after the system
+    prompt, each call as <|action_start|><|plugin|> {"name", "parameters"}
+    <|action_end|> (what vLLM's internlm tool parser reads), and each result in
+    an environment message named <|plugin|>. -#}
+{{- bos_token }}
+{%- set start = 0 %}
+{%- if messages and messages[0]['role'] == 'system' %}
+    {{- '<|im_start|>system\n' + messages[0]['content'] + '<|im_end|>\n' }}
+    {%- set start = 1 %}
+{%- endif %}
+{%- if tools %}
+    {{- '<|im_start|>system name=<|plugin|>\n' + (tools | map(attribute='function') | list | tojson) + '<|im_end|>\n' }}
+{%- endif %}
+{%- for message in messages[start:] %}
+    {%- if message['role'] == 'assistant' and message.tool_calls %}
+        {{- '<|im_start|>assistant\n' + (message['content'] or '') }}
+        {%- for call in message.tool_calls %}
+            {%- set function = call.function if call.function is defined else call %}
+            {{- '<|action_start|><|plugin|>\n{"name": "' + function.name + '", "parameters": ' }}
+            {%- if function.arguments is string %}{{- function.arguments }}{%- else %}{{- function.arguments | tojson }}{%- endif %}
+            {{- '}<|action_end|>' }}
+        {%- endfor %}
+        {{- '<|im_end|>\n' }}
+    {%- elif message['role'] == 'tool' %}
+        {{- '<|im_start|>environment name=<|plugin|>\n' + message['content'] + '<|im_end|>\n' }}
+    {%- else %}
+        {{- '<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>\n' }}
+    {%- endif %}
+{%- endfor %}
+{%- if add_generation_prompt %}
+    {{- '<|im_start|>assistant\n' }}
+{%- endif %}

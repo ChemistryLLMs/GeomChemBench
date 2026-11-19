@@ -1,0 +1,129 @@
+Model qwen38_27b, run 5000ppt
+  tautomer_detection         n= 5000  acc  65.0% [63.6%, 66.3%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 98/100
+  tautomer_multi_detection   n= 5000  acc  60.0% [58.7%, 61.4%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 98/100
+  tautomer_enumeration       n= 5000  acc   2.9% [ 2.5%,  3.4%]  F1 0.311  Sør 0.238  Jac 0.226  Valid 64.2%  unreadable=1573 corrections=2146 near-cap=0  same as 100ppt: 45/52
+  chirality_enantiomer       n= 5000  acc  95.1% [94.5%, 95.7%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 99/100
+  chirality_rs               n= 5000  acc  66.3% [65.0%, 67.6%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 99/100
+  chirality_convert          n= 5000  acc  97.7% [97.3%, 98.1%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 100/100
+  chirality_count            n= 5000  acc  31.7% [30.4%, 33.0%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 98/100
+  charge_sign                n= 5000  acc  71.4% [70.2%, 72.7%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 98/100
+  charge_comparison          n= 5000  acc  64.5% [63.1%, 65.8%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 99/100
+  charge_ranking             n= 5000  acc  15.5% [14.5%, 16.6%]  tau +0.235  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 92/100
+  charge_acidic              n= 5000  acc  86.4% [85.5%, 87.4%]  unreadable=0 corrections=0 near-cap=0  same as 100ppt: 98/100
+
+Examples to read by eye:
+--- tautomer_detection.test.3156  score=True
+    question ...'e the following two molecules tautomers of each other? <SMILES_1> CCOC(=O)C(C(C)=O)C1C=C(O)SC1 </SMILES_1> <SMILES_2> C=C(O)C(=C(O)OCC)C1C=C(O)SC1 </SMILES_2> Respond with JSON only: {"answer": "Yes"} or {"answer": "No"}'
+    answer   '{"answer": "Yes"}'
+    parsed   'Yes'
+    key      'Yes'
+--- tautomer_detection.test.3446  score=True
+    question ...'O)N(C=C(O)NC=C(O)Oc2ccc([N+](=O)[O-])cc2)C1O)OCc1ccccc1 </SMILES_1> <SMILES_2> O=C(N=C1CC(O)N(CC(O)=NC=C(O)Oc2ccc([N+](=O)[O-])cc2)C1=O)OCc1ccccc1 </SMILES_2> Respond with JSON only: {"answer": "Yes"} or {"answer": "No"}'
+    answer   '{"answer": "No"}'
+    parsed   'No'
+    key      'No'
+--- tautomer_multi_detection.test.332  score=True
+    question ...'N)N)C2N=CC=CC2=C1\nB) COC1=Cc2cccnc2C(=NC(=N)NC(=N)N)C1\nC) COC1=CC(=NC(=N)N=C(N)N)c2ncccc2C1\nD) CCNc1nc(N)[nH]c(=O)c1N=Nc1ccccc1\nRespond with JSON only: {"answer": "A"}, {"answer": "B"}, {"answer": "C"} or {"answer": "D"}'
+    answer   '{"answer": "C"}'
+    parsed   'C'
+    key      'C'
+--- tautomer_multi_detection.test.2122  score=False
+    question ...'C)C1N=C2C(=NC(=N)NC2O)NC1=O\nC) CCOC(=O)C=C(C(=O)OCC)C1=NC2C(=O)NC(=N)NC2=NC1O\nD) CCOC(=O)C=C(c1nc2c(O)nc(N)[nH]c-2nc1=O)C(O)OCC\nRespond with JSON only: {"answer": "A"}, {"answer": "B"}, {"answer": "C"} or {"answer": "D"}'
+    answer   '{"answer": "C"}'
+    parsed   'C'
+    key      'D'
+--- tautomer_enum.test.4189  score=False
+    question ...'utomerEnumerator rules for the following molecule. Include the input molecule itself. <SMILES> CC(CC=C(O)O)C1CCC2C3CCC4CC(O)CCC4(C)C3CC(O)C12C </SMILES> Respond with JSON only: {"smiles": ["tautomer1", "tautomer2", ...]}'
+    answer   '{"smiles": ["CC(CC=C(O)O)C1CCC2C3CCC4CC(O)CCC4(C)C3CC(O)C12C", "CC(C=C(O)O)C1CCC2C3CCC4CC(O)CCC4(C)C3CC(O)C12C"]}'
+    parsed   'CC(CC=C(O)O)C1CCC2C3CCC4CC(O)CCC4(C)C3CC(O)C12C\nCC(C=C(O)O)C1CCC2C3CCC4CC(O)CCC4(C)C3CC(O)C12C'
+    key      'CC(CC=C(O)O)C1CCC2C3CCC4CC(O)CCC4(C)C3CC(O)C12C.CC(CCC(=O)O)C1CCC2C3CCC4CC(O)CCC4(C)C3CC(O)C12C'
+--- tautomer_enum.test.3981  score=False
+    question ...'the standard RDKit TautomerEnumerator rules for the following molecule. Include the input molecule itself. <SMILES> O=C1c2ccccc2CCC1CCc1ccncc1 </SMILES> Respond with JSON only: {"smiles": ["tautomer1", "tautomer2", ...]}'
+    answer   '{"smiles": ["O=C1c2ccccc2CCC1CCc1ccncc1", "OC1=Cc2ccccc2CCC1CCc1ccncc1"]}'
+    parsed   'O=C1c2ccccc2CCC1CCc1ccncc1\nOC1=Cc2ccccc2CCC1CCc1ccncc1'
+    key      'O=C1c2ccccc2CCC1CCc1ccncc1.OC1=C(CCc2ccncc2)CCc2ccccc21'
+--- chirality_enantiomer.test.3318  score=True
+    question ...'c(SC2=C(C(=O)O)N3C(=O)[C@@H](NC(=O)[C@H](N)c4ccccc4)[C@H]3CC2)s1 </SMILES_2>\nA) Enantiomers\nB) Diastereomers\nC) Structurally different compounds\nRespond with JSON only: {"answer": "A"}, {"answer": "B"} or {"answer": "C"}'
+    answer   '{"answer": "B"}'
+    parsed   'B'
+    key      'B'
+--- chirality_enantiomer.test.2485  score=True
+    question ...'_2> Cc1cc(COc2ccc(N3CC[C@@H]([C@H](C)C(=O)NO)C3=O)cc2)c2ccccc2n1 </SMILES_2>\nA) Enantiomers\nB) Diastereomers\nC) Structurally different compounds\nRespond with JSON only: {"answer": "A"}, {"answer": "B"} or {"answer": "C"}'
+    answer   '{"answer": "A"}'
+    parsed   'A'
+    key      'A'
+--- chirality_rs.test.3905  score=False
+    question ...'of the stereocenter in <SMILES> CC[C@@H]1C(=O)N2N=CN(C)C2=[N+](C)C1=O </SMILES>? (Answer No if there is no defined stereocenter)\nA) R\nB) S\nC) No\nRespond with JSON only: {"answer": "A"}, {"answer": "B"} or {"answer": "C"}'
+    answer   '{"answer": "A"}'
+    parsed   'A'
+    key      'B'
+--- chirality_rs.test.2934  score=False
+    question ...'=O)(=O)N[C@@H](CNC(=O)N2CCC3(CC2)CCN(c2ccc(C(=N)N)cc2)C3=O)C(=O)O)cc1 </SMILES>? (Answer No if there is no defined stereocenter)\nA) R\nB) S\nC) No\nRespond with JSON only: {"answer": "A"}, {"answer": "B"} or {"answer": "C"}'
+    answer   '{"answer": "A"}'
+    parsed   'A'
+    key      'B'
+--- chirality_convert.test.4780  score=True
+    question ...'all centers inverted)\nNow answer the question below.\n\nGive the SMILES of the enantiomer (invert all stereocenters) of <SMILES> CCO[C@@H]1CSc2nc(=O)c(CC)c(Cc3ccccc3)n21 </SMILES>. Respond with JSON only: {"smiles": "..."}'
+    answer   '{"smiles": "CCO[C@H]1CSc2nc(=O)c(CC)c(Cc3ccccc3)n21"}'
+    parsed   'CCO[C@H]1CSc2nc(=O)c(CC)c(Cc3ccccc3)n21'
+    key      'CCO[C@H]1CSc2nc(=O)c(CC)c(Cc3ccccc3)n21'
+--- chirality_convert.test.1790  score=True
+    question ...' the question below.\n\nGive the SMILES of the enantiomer (invert all stereocenters) of <SMILES> CCCCN(C)C(=O)[C@H]1Cc2ccccc2CN1C(=O)[C@H](CC(C)C)NC(=O)[C@@H](O)c1ccccc1 </SMILES>. Respond with JSON only: {"smiles": "..."}'
+    answer   '{"smiles": "CCCCN(C)C(=O)[C@@H]1Cc2ccccc2CN1C(=O)[C@@H](CC(C)C)NC(=O)[C@H](O)c1ccccc1"}'
+    parsed   'CCCCN(C)C(=O)[C@@H]1Cc2ccccc2CN1C(=O)[C@@H](CC(C)C)NC(=O)[C@H](O)c1ccccc1'
+    key      'CCCCN(C)C(=O)[C@@H]1Cc2ccccc2CN1C(=O)[C@@H](CC(C)C)NC(=O)[C@H](O)c1ccccc1'
+--- chirality_count.test.4135  score=True
+    question ...'hout stereochemistry. How many tetrahedral stereocenters does <SMILES> CCCOC(=O)N1CCC(c2ccc(OC)c(OC3CCCC3)c2)C1 </SMILES> have? Count the atoms that carry four different substituents. Respond with JSON only: {"count": N}'
+    answer   '{"count": 1}'
+    parsed   '1'
+    key      '1'
+--- chirality_count.test.1141  score=True
+    question ...'ithout stereochemistry. How many tetrahedral stereocenters does <SMILES> COc1ccc(NC(C)C(=O)O)c(C(=O)c2ccccc2)c1 </SMILES> have? Count the atoms that carry four different substituents. Respond with JSON only: {"count": N}'
+    answer   '{"count": 1}'
+    parsed   '1'
+    key      '1'
+--- charge_sign.test.2309  score=True
+    question ...'sign of the Gasteiger partial charge on atom [1] in <SMILES> CN1CCN(c2ccc(Nc3ncc4ccc(-c5ccccc5N(C)S(C)(=O)=O)n4n3)c[cH:1]2)CC1 </SMILES>?\nA) Positive\nB) Negative\nRespond with JSON only: {"answer": "A"} or {"answer": "B"}'
+    answer   '{"answer": "B"}'
+    parsed   'B'
+    key      'B'
+--- charge_sign.test.1145  score=True
+    question ...'l charge on atom [1] in <SMILES> C[C@H](NC(=O)[C@@H](NC(=O)OCc1ccccc1)[CH3:1])C(=O)NN(CC(N)=O)C(=O)C=CC(=O)N(Cc1ccco1)Cc1ccco1 </SMILES>?\nA) Positive\nB) Negative\nRespond with JSON only: {"answer": "A"} or {"answer": "B"}'
+    answer   '{"answer": "B"}'
+    parsed   'B'
+    key      'B'
+--- charge_comparison.test.777  score=True
+    question ...'-[c:4]1c(oc3c4c(c[cH:2]c3[c:3]1=O)O[C@H](C(C)=[CH2:1])C4)CO2 </SMILES>?\nA) Atom 1 (C)\nB) Atom 2 (C)\nC) Atom 3 (C)\nD) Atom 4 (C)\nRespond with JSON only: {"answer": "A"}, {"answer": "B"}, {"answer": "C"} or {"answer": "D"}'
+    answer   '{"answer": "A"}'
+    parsed   'A'
+    key      'A'
+--- charge_comparison.test.2053  score=False
+    question ...' O[C@@H]1[C@@H]([OH:3])C=C(CP(O)(O)=[O:2])[O:4][C@H]1C[OH:1] </SMILES>?\nA) Atom 1 (O)\nB) Atom 2 (O)\nC) Atom 3 (O)\nD) Atom 4 (O)\nRespond with JSON only: {"answer": "A"}, {"answer": "B"}, {"answer": "C"} or {"answer": "D"}'
+    answer   '{"answer": "B"}'
+    parsed   'B'
+    key      'D'
+--- charge_ranking.test.4363  score=False
+    question ...' <SMILES> Cc1cccc2c1C(=[O:4])N(CC[O:1][N+](=O)[O-:3])C[O:2]2 </SMILES>.\nAtom symbols: [1]=O, [2]=O, [3]=O, [4]=O\nRespond with JSON only: {"ranking": ["1","2","3","4"]} (replace with the actual order, most negative first)'
+    answer   '{"ranking": ["3", "1", "2", "4"]}'
+    parsed   ['3', '1', '2', '4']
+    key      '["2", "1", "4", "3"]'
+--- charge_ranking.test.4931  score=True
+    question ...']c2[n:1]cc(Br)c(Oc3ccc([N+:4](=O)[O-])cc3F)[n:2]2)cc(OC)c1OC </SMILES>.\nAtom symbols: [1]=N, [2]=N, [3]=N, [4]=N\nRespond with JSON only: {"ranking": ["1","2","3","4"]} (replace with the actual order, most negative first)'
+    answer   '{"ranking": ["3", "1", "2", "4"]}'
+    parsed   ['3', '1', '2', '4']
+    key      '["3", "1", "2", "4"]'
+--- charge_acidic.test.1204  score=True
+    question ...' H attached to atom [2] (aliphatic amine N)\nC) H attached to atom [3] (alcohol O)\nD) H attached to atom [4] (aliphatic amine N)\nRespond with JSON only: {"answer": "A"}, {"answer": "B"}, {"answer": "C"} or {"answer": "D"}'
+    answer   '{"answer": "A"}'
+    parsed   'A'
+    key      'A'
+--- charge_acidic.test.2541  score=True
+    question ...' amine N)\nB) H attached to atom [2] (carboxylic acid O)\nC) H attached to atom [3] (amide N)\nD) H attached to atom [4] (amide N)\nRespond with JSON only: {"answer": "A"}, {"answer": "B"}, {"answer": "C"} or {"answer": "D"}'
+    answer   '{"answer": "B"}'
+    parsed   'B'
+    key      'B'
+
+WARNINGS
+  - tautomer_enumeration: 1573/5000 answers unreadable (counted wrong)
+
+All hard checks passed.

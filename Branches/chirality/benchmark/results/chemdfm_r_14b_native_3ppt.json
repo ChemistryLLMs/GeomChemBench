@@ -1,0 +1,459 @@
+{
+  "model": "chemdfm_r_14b_native",
+  "temperature": 0.9,
+  "native_format": {
+    "condition": "native answer format (scripts/native_format.py)",
+    "system_prompt": "You are a helpful assistant that is good at reasoning. You always reason thoroughly before giving response. The reasoning process and answer are enclosed within <think> </think> and <answer> </answer> tags, respectively.\ni.e.,\n<think>\nreasoning process here\n</think>\n<answer>\nanswer here\n</answer>",
+    "answer_tags": [
+      "<answer>",
+      "</answer>"
+    ],
+    "think_tags": [
+      "<think>",
+      "</think>"
+    ],
+    "sampling": {
+      "temperature": 0.9,
+      "top_p": 0.9,
+      "top_k": 20,
+      "repetition_penalty": 1.05
+    },
+    "seed": 1234,
+    "max_tokens": 8192,
+    "max_model_len": 16384,
+    "response_format": null,
+    "server_args": [
+      "--max-model-len",
+      "16384",
+      "--gpu-memory-utilization",
+      "0.90",
+      "--dtype",
+      "bfloat16",
+      "--override-generation-config",
+      "{\"max_new_tokens\": 8192}"
+    ],
+    "parser": "native-parse-v1",
+    "sources": "model card (system prompt, GenerationConfig of its inference example)"
+  },
+  "results": [
+    {
+      "sample_id": "chirality_enantiomer.test.1",
+      "task": "chirality_enantiomer",
+      "raw_response": "<think>\nTo approach the problem, we first examine the SMILES notation for both molecules to identify their structural features, noting in particular the peptide bond formation, the presence of a ketone group, and the arrangement of the stereogenic centers indicated by the '@' symbols. By analyzing these groups and assessing whether any inversion or retention of configuration has occurred among the chiral centers, we evaluate whether they represent mirror images (enantiomers), share identical connectivity with some differences in stereochemistry (diastereomers), or simply possess different molecular graphs (structurally different compounds). Recognizing that both molecules share similar connectivity but have variations in their stereochemical configurations leads us to conclude that they fit into a category defined by such differences. Therefore, based on this systematic comparison and the understanding of stereochemical descriptors provided by the SMILES notation, one can determine which category best describes the relationship between the two structures.\n</think>\n<answer>\nB\n</answer>",
+      "reasoning": "To approach the problem, we first examine the SMILES notation for both molecules to identify their structural features, noting in particular the peptide bond formation, the presence of a ketone group, and the arrangement of the stereogenic centers indicated by the '@' symbols. By analyzing these groups and assessing whether any inversion or retention of configuration has occurred among the chiral centers, we evaluate whether they represent mirror images (enantiomers), share identical connectivity with some differences in stereochemistry (diastereomers), or simply possess different molecular graphs (structurally different compounds). Recognizing that both molecules share similar connectivity but have variations in their stereochemical configurations leads us to conclude that they fit into a category defined by such differences. Therefore, based on this systematic comparison and the understanding of stereochemical descriptors provided by the SMILES notation, one can determine which category best describes the relationship between the two structures.",
+      "answer_text": "B",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "letter",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 635,
+        "total_tokens": 828,
+        "completion_tokens": 193,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "You will receive two molecules in separate <SMILES_1> and <SMILES_2> tags and must classify their relationship: A) Enantiomers — non-superimposable mirror images, ALL chiral centers inverted (R→S and S→R); B) Diastereomers — same connectivity, but only SOME centers differ; C) Structurally different compounds — different molecular graphs.\n\nExamples (for format reference only):\n  <SMILES_1> [C@@H](N)(C(=O)O)C </SMILES_1>\n  <SMILES_2> [C@H](N)(C(=O)O)C </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>A</answer>  (L-alanine / D-alanine: all centers inverted)\n  <SMILES_1> C[C@@H](O)[C@H](N)C(=O)O </SMILES_1>\n  <SMILES_2> C[C@H](O)[C@H](N)C(=O)O </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>B</answer>  (L-threonine / L-allo-threonine: one center differs)\n  <SMILES_1> [C@@H](N)(C(=O)O)C </SMILES_1>\n  <SMILES_2> CCO </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>C</answer>  (L-alanine / ethanol: different compounds)\nNow answer the question below.\n\nWhat is the stereochemical relationship between these two molecules? <SMILES_1> CC(C)CCNC(=O)[C@H](NC(=O)[C@H](C)CC(=O)[C@@H](N)CC(C)C)C(C)C </SMILES_1>\n<SMILES_2> CC(C)CCNC(=O)[C@H](NC(=O)[C@@H](C)CC(=O)[C@@H](N)CC(C)C)C(C)C </SMILES_2>\nA) Enantiomers\nB) Diastereomers\nC) Structurally different compounds\nPut only your final answer, the letter of the correct option (A, B or C), between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "f5dae3781b9b4a693cee9f1dd8e11b5340fa4ff5263997343c4051eae9b32cdb",
+      "request_fingerprint": "6dc124044845e0bc4bb141638666772f16dc1c380b7c768a08c8952358d9165b",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.2",
+      "task": "chirality_enantiomer",
+      "raw_response": "<think>\nThe analysis begins by examining the SMILES representations for the two molecules, which reveal they share identical connectivity, including the arrangement of rings, substituents, and functional groups such as ketone and amide bonds. However, attention is paid to the stereochemical designations (using symbols like '@') in the SMILES notation, which indicate the three‐dimensional configuration at specific chiral centers. By comparing these stereochemical annotations, it becomes clear that while most chiral centers have similar configurations, there is one center where the relative orientation differs between the two molecules, a critical detail when determining whether they are diastereomers or enantiomers. This difference in configuration is essential because enantiomers are defined as molecules that are nonsuperimposable mirror images with all chiral centers inverted, whereas diastereomers are structural isomers that differ in configuration at one or more chiral centers yet remain distinct from each other. The overall molecular structure, including aromatic components like the pyrrolic nitrogen and the phenyl substituent, remains consistent between the two molecules, reinforcing that they are not simply structurally different compounds. Therefore, by assessing the connectivity and the stereochemical variations observed in the SMILES strings, one can determine the proper classification of these molecules according to the provided options.\n</think>\n<answer>\nB\n</answer>",
+      "reasoning": "The analysis begins by examining the SMILES representations for the two molecules, which reveal they share identical connectivity, including the arrangement of rings, substituents, and functional groups such as ketone and amide bonds. However, attention is paid to the stereochemical designations (using symbols like '@') in the SMILES notation, which indicate the three‐dimensional configuration at specific chiral centers. By comparing these stereochemical annotations, it becomes clear that while most chiral centers have similar configurations, there is one center where the relative orientation differs between the two molecules, a critical detail when determining whether they are diastereomers or enantiomers. This difference in configuration is essential because enantiomers are defined as molecules that are nonsuperimposable mirror images with all chiral centers inverted, whereas diastereomers are structural isomers that differ in configuration at one or more chiral centers yet remain distinct from each other. The overall molecular structure, including aromatic components like the pyrrolic nitrogen and the phenyl substituent, remains consistent between the two molecules, reinforcing that they are not simply structurally different compounds. Therefore, by assessing the connectivity and the stereochemical variations observed in the SMILES strings, one can determine the proper classification of these molecules according to the provided options.",
+      "answer_text": "B",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "letter",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 643,
+        "total_tokens": 918,
+        "completion_tokens": 275,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "You will receive two molecules in separate <SMILES_1> and <SMILES_2> tags and must classify their relationship: A) Enantiomers — non-superimposable mirror images, ALL chiral centers inverted (R→S and S→R); B) Diastereomers — same connectivity, but only SOME centers differ; C) Structurally different compounds — different molecular graphs.\n\nExamples (for format reference only):\n  <SMILES_1> [C@@H](N)(C(=O)O)C </SMILES_1>\n  <SMILES_2> [C@H](N)(C(=O)O)C </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>A</answer>  (L-alanine / D-alanine: all centers inverted)\n  <SMILES_1> C[C@@H](O)[C@H](N)C(=O)O </SMILES_1>\n  <SMILES_2> C[C@H](O)[C@H](N)C(=O)O </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>B</answer>  (L-threonine / L-allo-threonine: one center differs)\n  <SMILES_1> [C@@H](N)(C(=O)O)C </SMILES_1>\n  <SMILES_2> CCO </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>C</answer>  (L-alanine / ethanol: different compounds)\nNow answer the question below.\n\nWhat is the stereochemical relationship between these two molecules? <SMILES_1> O=C1[C@H]2Cc3c([nH]c4ccccc34)[C@@H](c3ccccc3)N2C(=O)[C@H]2CCCN12 </SMILES_1>\n<SMILES_2> O=C1[C@H]2Cc3c([nH]c4ccccc34)[C@H](c3ccccc3)N2C(=O)[C@H]2CCCN12 </SMILES_2>\nA) Enantiomers\nB) Diastereomers\nC) Structurally different compounds\nPut only your final answer, the letter of the correct option (A, B or C), between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "3198813519240925e9f21c75e28ea44081d1d46c9e9c076591a44732a77fd694",
+      "request_fingerprint": "ae79a0cc476769b9ec71fd00031996a28e23aad4dfbd593283f2bc703ac3a030",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_enantiomer.test.3",
+      "task": "chirality_enantiomer",
+      "raw_response": "<think>\nTo determine the relationship, I first examine the provided SMILES notation for each molecule and note the stereochemical markers (the '@' symbols) attached to specific chiral centers, which indicate the three-dimensional configuration of the molecule. By comparing these configurations, I observe that although there are differences in one of the chiral centers between the two structures, the connectivity and overall structure remain identical except for this inversion. Since the two molecules share the same connectivity but differ only at one stereocenter, they fulfill the criteria for diastereomers, which are defined as molecules with the same connectivity but differing in stereochemistry at some of the chiral centers. This analysis leads to the conclusion regarding the nature of their stereochemical relationship.\n</think>\n<answer>\nB\n</answer>",
+      "reasoning": "To determine the relationship, I first examine the provided SMILES notation for each molecule and note the stereochemical markers (the '@' symbols) attached to specific chiral centers, which indicate the three-dimensional configuration of the molecule. By comparing these configurations, I observe that although there are differences in one of the chiral centers between the two structures, the connectivity and overall structure remain identical except for this inversion. Since the two molecules share the same connectivity but differ only at one stereocenter, they fulfill the criteria for diastereomers, which are defined as molecules with the same connectivity but differing in stereochemistry at some of the chiral centers. This analysis leads to the conclusion regarding the nature of their stereochemical relationship.",
+      "answer_text": "B",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "letter",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 621,
+        "total_tokens": 781,
+        "completion_tokens": 160,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "You will receive two molecules in separate <SMILES_1> and <SMILES_2> tags and must classify their relationship: A) Enantiomers — non-superimposable mirror images, ALL chiral centers inverted (R→S and S→R); B) Diastereomers — same connectivity, but only SOME centers differ; C) Structurally different compounds — different molecular graphs.\n\nExamples (for format reference only):\n  <SMILES_1> [C@@H](N)(C(=O)O)C </SMILES_1>\n  <SMILES_2> [C@H](N)(C(=O)O)C </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>A</answer>  (L-alanine / D-alanine: all centers inverted)\n  <SMILES_1> C[C@@H](O)[C@H](N)C(=O)O </SMILES_1>\n  <SMILES_2> C[C@H](O)[C@H](N)C(=O)O </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>B</answer>  (L-threonine / L-allo-threonine: one center differs)\n  <SMILES_1> [C@@H](N)(C(=O)O)C </SMILES_1>\n  <SMILES_2> CCO </SMILES_2>\n  A) Enantiomers  B) Diastereomers  C) Structurally different\n  → <answer>C</answer>  (L-alanine / ethanol: different compounds)\nNow answer the question below.\n\nWhat is the stereochemical relationship between these two molecules? <SMILES_1> CCC[C@@H](N[C@H]1CCc2ccccc2N(CC(=O)O)C1=O)C(=O)OCC </SMILES_1>\n<SMILES_2> CCC[C@H](N[C@H]1CCc2ccccc2N(CC(=O)O)C1=O)C(=O)OCC </SMILES_2>\nA) Enantiomers\nB) Diastereomers\nC) Structurally different compounds\nPut only your final answer, the letter of the correct option (A, B or C), between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "b973e8ddf16f926c3644745c7ac5251727d175e9674ffef272a5c16b5c740026",
+      "request_fingerprint": "227875e95a67df6095c3471146e111b78d598ad13151356a4f1c25a095ad0017",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_rs.test.1",
+      "task": "chirality_rs",
+      "raw_response": "<think>\nTo determine the configuration, I first examined the SMILES string for chiral centers and noted the presence of an aromatic ring with fluoro substituent and another with chloro substituents, along with an ether linkage and a cyclic secondary amine. Recognizing the chiral center indicated by the stereochemical notation [C@H], I then applied the Cahn–Ingold–Prelog priority rules by assigning priorities based on atomic numbers and connectivity of these substituents around the stereocenter. By evaluating the substituent order around the central carbon and correlating this with the conventions for R and S configurations, it became clear which configuration matches the stereochemical descriptor provided in the notation.\n</think>\n<answer>\nS\n</answer>",
+      "reasoning": "To determine the configuration, I first examined the SMILES string for chiral centers and noted the presence of an aromatic ring with fluoro substituent and another with chloro substituents, along with an ether linkage and a cyclic secondary amine. Recognizing the chiral center indicated by the stereochemical notation [C@H], I then applied the Cahn–Ingold–Prelog priority rules by assigning priorities based on atomic numbers and connectivity of these substituents around the stereocenter. By evaluating the substituent order around the central carbon and correlating this with the conventions for R and S configurations, it became clear which configuration matches the stereochemical descriptor provided in the notation.",
+      "answer_text": "S",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "option text",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 417,
+        "total_tokens": 571,
+        "completion_tokens": 154,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "CIP priority rules assign R (rectus) or S (sinister) to each tetrahedral chiral center based on the decreasing atomic-number priority of substituents. You will receive a SMILES and three answer choices: A) R, B) S, C) No (no defined stereocenter). Exactly one choice is correct.\n\nExamples (for format reference only):\n  What is the CIP configuration of the stereocenter in <SMILES> [C@@H](N)(C(=O)O)C </SMILES>? (Answer No if there is no defined stereocenter)\n  A) R\n  B) S\n  C) No\n  → <answer>B</answer>  (L-alanine has S configuration by CIP rules)\n  What is the CIP configuration of the stereocenter in <SMILES> NCC(=O)O </SMILES>? (Answer No if there is no defined stereocenter)\n  A) R\n  B) S\n  C) No\n  → <answer>C</answer>  (glycine has no chiral center)\nNow answer the question below.\n\nWhat is the CIP configuration of the stereocenter in <SMILES> Fc1ccccc1O[C@H](CC1CNC1)c1ccc(Cl)c(Cl)c1 </SMILES>? (Answer No if there is no defined stereocenter)\nA) R\nB) S\nC) No\nPut only your final answer, the letter of the correct option (A, B or C), between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "e3a91374302b0cf191ef1020af1c94d2cef94fb3a92d59b46fbda7cc5c0917fb",
+      "request_fingerprint": "09f06fe901aa6ac7ce8b4e2da22286289e08703f20cbbcba0683042dc2e15c05",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_rs.test.2",
+      "task": "chirality_rs",
+      "raw_response": "<think>\nThe process begins by interpreting the SMILES notation to identify the chiral center and its attached substituents, including the carboxamide group, urea moiety, and the chloro substituent, along with the pyridinic nitrogen as an aromatic heteroatom. Next, the substituents are ranked based on their atomic numbers according to Cahn–Ingold–Prelog priority rules. The ranking helps establish the spatial orientation around the chiral carbon, thereby determining whether the configuration aligns with R or S stereochemistry. By carefully comparing these substituent priorities and applying the established conventions, one can ascertain the correct stereochemical descriptor for the molecule.\n</think>\n<answer>\nB\n</answer>",
+      "reasoning": "The process begins by interpreting the SMILES notation to identify the chiral center and its attached substituents, including the carboxamide group, urea moiety, and the chloro substituent, along with the pyridinic nitrogen as an aromatic heteroatom. Next, the substituents are ranked based on their atomic numbers according to Cahn–Ingold–Prelog priority rules. The ranking helps establish the spatial orientation around the chiral carbon, thereby determining whether the configuration aligns with R or S stereochemistry. By carefully comparing these substituent priorities and applying the established conventions, one can ascertain the correct stereochemical descriptor for the molecule.",
+      "answer_text": "B",
+      "parsed": "B",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "letter",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 418,
+        "total_tokens": 566,
+        "completion_tokens": 148,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "CIP priority rules assign R (rectus) or S (sinister) to each tetrahedral chiral center based on the decreasing atomic-number priority of substituents. You will receive a SMILES and three answer choices: A) R, B) S, C) No (no defined stereocenter). Exactly one choice is correct.\n\nExamples (for format reference only):\n  What is the CIP configuration of the stereocenter in <SMILES> [C@@H](N)(C(=O)O)C </SMILES>? (Answer No if there is no defined stereocenter)\n  A) R\n  B) S\n  C) No\n  → <answer>B</answer>  (L-alanine has S configuration by CIP rules)\n  What is the CIP configuration of the stereocenter in <SMILES> NCC(=O)O </SMILES>? (Answer No if there is no defined stereocenter)\n  A) R\n  B) S\n  C) No\n  → <answer>C</answer>  (glycine has no chiral center)\nNow answer the question below.\n\nWhat is the CIP configuration of the stereocenter in <SMILES> O=C(Cn1c(=O)oc2cc(Cl)ccc21)Nc1ccccn1 </SMILES>? (Answer No if there is no defined stereocenter)\nA) R\nB) S\nC) No\nPut only your final answer, the letter of the correct option (A, B or C), between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "c6125230c362e4cb0b10db349d5c2f5bb6c38f0984f08661143d6f5b67999792",
+      "request_fingerprint": "989f7855e1da93a114087a2eaf635ec85ddb80f00e953f01e02c5d7d7f8b3415",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_rs.test.3",
+      "task": "chirality_rs",
+      "raw_response": "<think>\nFirst, we examine the SMILES string to identify any chiral centers by noting that a chiral carbon is present if it is bonded to four distinct substituents, which can include hydrogen atoms; however, the structure provided does not indicate a stereogenic center in its connectivity as no such carbon atom with four different substituents is discernible. Next, by analyzing the substituents around what would be the potential stereocenter—including groups such as the aromatic ring and heteroatoms like pyrrolic and pyridinic nitrogen—it becomes evident that there is no arrangement fulfilling the criteria for applying the Cahn–Ingold–Prelog priority rules. Since these priority rules rely on the differences in atomic numbers and substituent order around a tetrahedral carbon, and because the structure lacks such a chiral configuration, we conclude that no stereochemical assignment is required and thus no defined stereocenter exists.\n</think>\n<answer>\nC\n</answer>",
+      "reasoning": "First, we examine the SMILES string to identify any chiral centers by noting that a chiral carbon is present if it is bonded to four distinct substituents, which can include hydrogen atoms; however, the structure provided does not indicate a stereogenic center in its connectivity as no such carbon atom with four different substituents is discernible. Next, by analyzing the substituents around what would be the potential stereocenter—including groups such as the aromatic ring and heteroatoms like pyrrolic and pyridinic nitrogen—it becomes evident that there is no arrangement fulfilling the criteria for applying the Cahn–Ingold–Prelog priority rules. Since these priority rules rely on the differences in atomic numbers and substituent order around a tetrahedral carbon, and because the structure lacks such a chiral configuration, we conclude that no stereochemical assignment is required and thus no defined stereocenter exists.",
+      "answer_text": "C",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "letter",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 411,
+        "total_tokens": 610,
+        "completion_tokens": 199,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "CIP priority rules assign R (rectus) or S (sinister) to each tetrahedral chiral center based on the decreasing atomic-number priority of substituents. You will receive a SMILES and three answer choices: A) R, B) S, C) No (no defined stereocenter). Exactly one choice is correct.\n\nExamples (for format reference only):\n  What is the CIP configuration of the stereocenter in <SMILES> [C@@H](N)(C(=O)O)C </SMILES>? (Answer No if there is no defined stereocenter)\n  A) R\n  B) S\n  C) No\n  → <answer>B</answer>  (L-alanine has S configuration by CIP rules)\n  What is the CIP configuration of the stereocenter in <SMILES> NCC(=O)O </SMILES>? (Answer No if there is no defined stereocenter)\n  A) R\n  B) S\n  C) No\n  → <answer>C</answer>  (glycine has no chiral center)\nNow answer the question below.\n\nWhat is the CIP configuration of the stereocenter in <SMILES> Cc1nccn1CCCNC(=O)c1cccc(Cl)c1 </SMILES>? (Answer No if there is no defined stereocenter)\nA) R\nB) S\nC) No\nPut only your final answer, the letter of the correct option (A, B or C), between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "36f1c18912dacd47d91ae60090ebe37c16bff6256cd1749d42ff765718809863",
+      "request_fingerprint": "5789908e598be9081187322f24dce72804ab64444835481294a2ec94b956108f",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_convert.test.1",
+      "task": "chirality_convert",
+      "raw_response": "<think>\nTo derive the enantiomer's SMILES notation from the given structure, one begins by identifying the stereocenter marked with chirality symbols in the original notation; the '@' symbols indicate the absolute configuration at that center. Recognizing this, the next step is to invert the stereochemical descriptor at that specific position while ensuring that the connectivity of atoms and substituents remains unchanged. This inversion effectively converts an R‐configuration into an S‐configuration (or vice versa), reflecting the mirror image relationship of the two stereoisomers. By carefully maintaining the connectivity and substituent positions in the molecular framework while adjusting the stereochemical notation, one can generate the corresponding SMILES notation for the enantiomer, which is consistent with the established conventions for denoting chiral centers.\n</think>\n<answer>\nO=C(O)COc1cccc2c1CC[C@H](CCCOC(c1ccccc1)c1ccccc1)C2\n</answer>",
+      "reasoning": "To derive the enantiomer's SMILES notation from the given structure, one begins by identifying the stereocenter marked with chirality symbols in the original notation; the '@' symbols indicate the absolute configuration at that center. Recognizing this, the next step is to invert the stereochemical descriptor at that specific position while ensuring that the connectivity of atoms and substituents remains unchanged. This inversion effectively converts an R‐configuration into an S‐configuration (or vice versa), reflecting the mirror image relationship of the two stereoisomers. By carefully maintaining the connectivity and substituent positions in the molecular framework while adjusting the stereochemical notation, one can generate the corresponding SMILES notation for the enantiomer, which is consistent with the established conventions for denoting chiral centers.",
+      "answer_text": "O=C(O)COc1cccc2c1CC[C@H](CCCOC(c1ccccc1)c1ccccc1)C2",
+      "parsed": "O=C(O)COc1cccc2c1CC[C@H](CCCOC(c1ccccc1)c1ccccc1)C2",
+      "ground_truth": "O=C(O)COc1cccc2c1CC[C@H](CCCOC(c1ccccc1)c1ccccc1)C2",
+      "score": {
+        "correct": true,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "smiles",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 298,
+        "total_tokens": 498,
+        "completion_tokens": 200,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "The enantiomer of a chiral molecule is its non-superimposable mirror image: all stereocenters are inverted (R→S and S→R), atomic connectivity is unchanged. You will receive a SMILES and must return the SMILES of its complete enantiomer.\n\nExample (for format reference only):\n  Give the SMILES of the enantiomer of <SMILES> [C@@H](N)(C(=O)O)C </SMILES>\n  → <answer>[C@H](N)(C(=O)O)C</answer>  (D-alanine: all centers inverted)\nNow answer the question below.\n\nGive the SMILES of the enantiomer (invert all stereocenters) of <SMILES> O=C(O)COc1cccc2c1CC[C@@H](CCCOC(c1ccccc1)c1ccccc1)C2 </SMILES>. Put only your final answer, the SMILES of the enantiomer, between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "b4eba784b2681caef4cdf65358a9e58143387d8b1c57c6cd0ed8ab131a9788c4",
+      "request_fingerprint": "74b94ccf20d25ecdfb208dcc0678550f05410e747c8e33bdc220e1747e521f7e",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_convert.test.2",
+      "task": "chirality_convert",
+      "raw_response": "<think>\nTo derive the enantiomer, I first recognize that the original SMILES notation indicates stereochemical configuration at one chiral center using the '@' symbol; since inorganic stereochemistry follows the Cahn–Ingold–Prelog priority rules, reversing this configuration entails switching from '@' to '@@' while maintaining the same connectivity of substituents including groups such as the methoxy ester (COC(=O)), the sulfonamide (NS(=O)(=O)), and the fluoro-substituted aromatic rings, which remain unaltered under inversion of chirality. This inversion ensures that each stereocenter in the molecule is reflected, thereby generating the enantiomeric structure with all corresponding centers now bearing the opposite configuration as defined by their connectivity and spatial arrangement.\n</think>\n<answer>\nCOC(=O)[C@H](NS(=O)(=O)c1ccc(-c2ccc(F)cc2)cc1)C(C)C\n</answer>",
+      "reasoning": "To derive the enantiomer, I first recognize that the original SMILES notation indicates stereochemical configuration at one chiral center using the '@' symbol; since inorganic stereochemistry follows the Cahn–Ingold–Prelog priority rules, reversing this configuration entails switching from '@' to '@@' while maintaining the same connectivity of substituents including groups such as the methoxy ester (COC(=O)), the sulfonamide (NS(=O)(=O)), and the fluoro-substituted aromatic rings, which remain unaltered under inversion of chirality. This inversion ensures that each stereocenter in the molecule is reflected, thereby generating the enantiomeric structure with all corresponding centers now bearing the opposite configuration as defined by their connectivity and spatial arrangement.",
+      "answer_text": "COC(=O)[C@H](NS(=O)(=O)c1ccc(-c2ccc(F)cc2)cc1)C(C)C",
+      "parsed": "COC(=O)[C@H](NS(=O)(=O)c1ccc(-c2ccc(F)cc2)cc1)C(C)C",
+      "ground_truth": "COC(=O)[C@H](NS(=O)(=O)c1ccc(-c2ccc(F)cc2)cc1)C(C)C",
+      "score": {
+        "correct": true,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "smiles",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 303,
+        "total_tokens": 513,
+        "completion_tokens": 210,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "The enantiomer of a chiral molecule is its non-superimposable mirror image: all stereocenters are inverted (R→S and S→R), atomic connectivity is unchanged. You will receive a SMILES and must return the SMILES of its complete enantiomer.\n\nExample (for format reference only):\n  Give the SMILES of the enantiomer of <SMILES> [C@@H](N)(C(=O)O)C </SMILES>\n  → <answer>[C@H](N)(C(=O)O)C</answer>  (D-alanine: all centers inverted)\nNow answer the question below.\n\nGive the SMILES of the enantiomer (invert all stereocenters) of <SMILES> COC(=O)[C@@H](NS(=O)(=O)c1ccc(-c2ccc(F)cc2)cc1)C(C)C </SMILES>. Put only your final answer, the SMILES of the enantiomer, between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "1299f0b087ec0522080591b5c9451777cad57d5929d042eeac7791508534d56c",
+      "request_fingerprint": "d8aeb92189253e4a6a177edff26aee800e2c6b4ee2666f915ce2f2677c15dc7a",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_convert.test.3",
+      "task": "chirality_convert",
+      "raw_response": "<think>\nTo derive the enantiomer's SMILES notation from the original molecule, one first examines the structural components including the cyclic sugar framework, substituents like hydroxyl and hydroxymethyl groups, and the bridging glycosidic bonds, while noting the explicit stereochemical designations (using symbols such as @@ for chiral centers). The next step involves systematically flipping each chiral center to its opposite configuration, thereby inverting every R to an S and vice versa, which ensures that the molecule’s three-dimensional structure becomes the non-superimposable mirror image; this inversion must be carefully applied according to IUPAC stereochemical nomenclature. Additionally, any charged groups, such as the sulfonate moiety, should remain unaltered since they are not part of the stereocenter modifications, and the presence of counterions like sodium must be maintained in their original form. By combining these modified stereodescriptors with the unchanged connectivity of the ring systems and substituents, one reconstructs the full enantiomer’s SMILES notation.\n</think>\n<answer>\nC[C@H]1O[C@H](O[C@H]2[C@H](O[C@H]3O[C@@H](CO)[C@@H](O)[C@H](S(=O)(=O)[O-])[C@H]3O)[C@H](CO)OC[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O.[Na+]\n</answer>",
+      "reasoning": "To derive the enantiomer's SMILES notation from the original molecule, one first examines the structural components including the cyclic sugar framework, substituents like hydroxyl and hydroxymethyl groups, and the bridging glycosidic bonds, while noting the explicit stereochemical designations (using symbols such as @@ for chiral centers). The next step involves systematically flipping each chiral center to its opposite configuration, thereby inverting every R to an S and vice versa, which ensures that the molecule’s three-dimensional structure becomes the non-superimposable mirror image; this inversion must be carefully applied according to IUPAC stereochemical nomenclature. Additionally, any charged groups, such as the sulfonate moiety, should remain unaltered since they are not part of the stereocenter modifications, and the presence of counterions like sodium must be maintained in their original form. By combining these modified stereodescriptors with the unchanged connectivity of the ring systems and substituents, one reconstructs the full enantiomer’s SMILES notation.",
+      "answer_text": "C[C@H]1O[C@H](O[C@H]2[C@H](O[C@H]3O[C@@H](CO)[C@@H](O)[C@H](S(=O)(=O)[O-])[C@H]3O)[C@H](CO)OC[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O.[Na+]",
+      "parsed": "C[C@H]1O[C@H](O[C@H]2[C@H](O[C@H]3O[C@@H](CO)[C@@H](O)[C@H](S(=O)(=O)[O-])[C@H]3O)[C@H](CO)OC[C@H]2O)[C@@H](O)[C@H](O)[C@H]1O.[Na+]",
+      "ground_truth": "C[C@H]1O[C@@H](O[C@@H]2[C@@H](O[C@@H]3O[C@H](CO)[C@H](O)[C@@H](S(=O)(=O)[O-])[C@@H]3O)[C@@H](CO)OC[C@@H]2O)[C@@H](O)[C@@H](O)[C@@H]1O.[Na+]",
+      "score": {
+        "correct": false,
+        "valid_smiles": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "smiles",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 364,
+        "total_tokens": 689,
+        "completion_tokens": 325,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "The enantiomer of a chiral molecule is its non-superimposable mirror image: all stereocenters are inverted (R→S and S→R), atomic connectivity is unchanged. You will receive a SMILES and must return the SMILES of its complete enantiomer.\n\nExample (for format reference only):\n  Give the SMILES of the enantiomer of <SMILES> [C@@H](N)(C(=O)O)C </SMILES>\n  → <answer>[C@H](N)(C(=O)O)C</answer>  (D-alanine: all centers inverted)\nNow answer the question below.\n\nGive the SMILES of the enantiomer (invert all stereocenters) of <SMILES> C[C@@H]1O[C@H](O[C@H]2[C@H](O[C@H]3O[C@@H](CO)[C@@H](O)[C@H](S(=O)(=O)[O-])[C@H]3O)[C@H](CO)OC[C@H]2O)[C@H](O)[C@H](O)[C@H]1O.[Na+] </SMILES>. Put only your final answer, the SMILES of the enantiomer, between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "fcc1af8095ddbbc5c8b73ba97524491d8d3a3185f1d165f0ef8a199513125f07",
+      "request_fingerprint": "624a8fe0e06a70fbc7f8fb303981aed60fa80c482e7fc8f1334589a0555dd127",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_count.test.1",
+      "task": "chirality_count",
+      "raw_response": "<think>\nI began by examining the SMILES notation to identify all the chiral centers, noting that these centers are defined as atoms attached to four distinct substituents which give rise to tetrahedral geometry; with this in mind, I carefully analyzed each fragment of the molecule, recognizing features such as hydroxy groups (–OH), primary amine groups (–NH2), carboxamide functionalities (–CONH–), and the aromatic benzene ring, all of which contribute to the stereochemical complexity of the molecule. By mapping out these substituents and determining their connectivity around each potential stereogenic center, and considering that multiple cyclic structures and repeating units were present in the SMILES string, I methodically counted those centers where a central atom was bonded to four different groups; throughout this evaluation, special attention was paid to ensuring that every instance符合条件 was included. Ultimately, combining these observations enabled me to determine the total number of tetrahedral stereocenters in the molecule.\n</think>\n<answer>\n15\n</answer>",
+      "reasoning": "I began by examining the SMILES notation to identify all the chiral centers, noting that these centers are defined as atoms attached to four distinct substituents which give rise to tetrahedral geometry; with this in mind, I carefully analyzed each fragment of the molecule, recognizing features such as hydroxy groups (–OH), primary amine groups (–NH2), carboxamide functionalities (–CONH–), and the aromatic benzene ring, all of which contribute to the stereochemical complexity of the molecule. By mapping out these substituents and determining their connectivity around each potential stereogenic center, and considering that multiple cyclic structures and repeating units were present in the SMILES string, I methodically counted those centers where a central atom was bonded to four different groups; throughout this evaluation, special attention was paid to ensuring that every instance符合条件 was included. Ultimately, combining these observations enabled me to determine the total number of tetrahedral stereocenters in the molecule.",
+      "answer_text": "15",
+      "parsed": "15",
+      "ground_truth": "12",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "integer",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 415,
+        "total_tokens": 628,
+        "completion_tokens": 213,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "A tetrahedral stereocenter is an atom carrying four different substituents. The SMILES you receive is written WITHOUT stereochemistry, so no configuration is shown: you must find the stereogenic atoms in the molecular graph yourself and count them.\n\nExamples (for format reference only):\n  How many tetrahedral stereocenters does <SMILES> CC(N)C(=O)O </SMILES> have?\n  → <answer>1</answer>  (alanine: one carbon bearing CH3, NH2, COOH and H)\n  How many tetrahedral stereocenters does <SMILES> CC(O)C(N)C(=O)O </SMILES> have?\n  → <answer>2</answer>  (threonine: both backbone carbons)\nNow answer the question below.\n\nThe SMILES below is written without stereochemistry. How many tetrahedral stereocenters does <SMILES> CCCCCCC(=O)NC(C(=O)NC(CO)C(=O)NC1CCNC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCN)NC(=O)C(C(C)O)NC(=O)C(Cc2ccccc2)NC(=O)C(CCN)NC1=O)C(C)O </SMILES> have? Count the atoms that carry four different substituents. Put only your final answer, the number of stereocenters as an integer, between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "1ecc317313f57c7b7a28536746969e9fca69b145110ee8f24d9b035014a7a49a",
+      "request_fingerprint": "9b1e0ea10a2cd027e120c24da0a1da74b077db57c1d8d64c9ac951b13c58bacf",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_count.test.2",
+      "task": "chirality_count",
+      "raw_response": "<think>\nTo determine the number of stereocenters in the given SMILES notation, I first examined the structure for any chiral centers, which are defined as atoms bonded to four distinct groups. I noted the presence of cyclic and acyclic segments in the molecule along with specific functional groups such as phenol, guanidine, carboxamide, and olefin; however, these groups do not inherently create tetrahedral stereogenic centers unless they are attached to a carbon atom in a specific arrangement where each substituent is unique. By methodically analyzing the connectivity and substitution patterns of each atom in the structure, especially focusing on any ring junctions or branching points, I observed that while there are multiple substituents attached to various atoms, none satisfied the tetrahedral configuration necessary for a stereocenter. As such, based on the evaluation of the molecular structure provided by the SMILES string, it was determined that there are no atoms with four different substituents, leading to the conclusion regarding the absence of tetrahedral stereocenters.\n</think>\n<answer>\n0\n</answer>",
+      "reasoning": "To determine the number of stereocenters in the given SMILES notation, I first examined the structure for any chiral centers, which are defined as atoms bonded to four distinct groups. I noted the presence of cyclic and acyclic segments in the molecule along with specific functional groups such as phenol, guanidine, carboxamide, and olefin; however, these groups do not inherently create tetrahedral stereogenic centers unless they are attached to a carbon atom in a specific arrangement where each substituent is unique. By methodically analyzing the connectivity and substitution patterns of each atom in the structure, especially focusing on any ring junctions or branching points, I observed that while there are multiple substituents attached to various atoms, none satisfied the tetrahedral configuration necessary for a stereocenter. As such, based on the evaluation of the molecular structure provided by the SMILES string, it was determined that there are no atoms with four different substituents, leading to the conclusion regarding the absence of tetrahedral stereocenters.",
+      "answer_text": "0",
+      "parsed": "0",
+      "ground_truth": "4",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "integer",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 379,
+        "total_tokens": 605,
+        "completion_tokens": 226,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "A tetrahedral stereocenter is an atom carrying four different substituents. The SMILES you receive is written WITHOUT stereochemistry, so no configuration is shown: you must find the stereogenic atoms in the molecular graph yourself and count them.\n\nExamples (for format reference only):\n  How many tetrahedral stereocenters does <SMILES> CC(N)C(=O)O </SMILES> have?\n  → <answer>1</answer>  (alanine: one carbon bearing CH3, NH2, COOH and H)\n  How many tetrahedral stereocenters does <SMILES> CC(O)C(N)C(=O)O </SMILES> have?\n  → <answer>2</answer>  (threonine: both backbone carbons)\nNow answer the question below.\n\nThe SMILES below is written without stereochemistry. How many tetrahedral stereocenters does <SMILES> N=C(N)NCCCC1NC(=O)C(CCCN=C(N)N)NC(=O)C(Cc2ccc(O)cc2)NC(=O)C=CC(Cc2ccc3ccccc3c2)NC1=O </SMILES> have? Count the atoms that carry four different substituents. Put only your final answer, the number of stereocenters as an integer, between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "34ddc1aa99b8e090556aafc33560f6478dfac53d78c45d13f738e85e8c094ad9",
+      "request_fingerprint": "5391413c6fe52f513213d0b58337867c0e1099ac4a3adcedafcc1f0036a5913e",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    },
+    {
+      "sample_id": "chirality_count.test.3",
+      "task": "chirality_count",
+      "raw_response": "<think>\nI begin by interpreting the SMILES notation to construct the molecule's three-dimensional structure, identifying all chiral centers based on their connectivity and bonding environment, which is critical for determining whether they exhibit tetrahedral geometry; I then systematically inspect each stereogenic center by analyzing the substituents attached to these centers—ensuring that none of them is achiral—to determine if they possess the necessary four distinct substituents, which is the defining characteristic of a tetrahedral stereocenter; after mapping out the entire structure and noting every atom符合条件的定义, I perform a tally of such centers, ensuring that overlapping or symmetry-related centers are not double-counted, thereby arriving at the final count of tetrahedral stereocenters in the molecule.\n</think>\n<answer>\n18\n</answer>",
+      "reasoning": "I begin by interpreting the SMILES notation to construct the molecule's three-dimensional structure, identifying all chiral centers based on their connectivity and bonding environment, which is critical for determining whether they exhibit tetrahedral geometry; I then systematically inspect each stereogenic center by analyzing the substituents attached to these centers—ensuring that none of them is achiral—to determine if they possess the necessary four distinct substituents, which is the defining characteristic of a tetrahedral stereocenter; after mapping out the entire structure and noting every atom符合条件的定义, I perform a tally of such centers, ensuring that overlapping or symmetry-related centers are not double-counted, thereby arriving at the final count of tetrahedral stereocenters in the molecule.",
+      "answer_text": "18",
+      "parsed": "18",
+      "ground_truth": "20",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "tag",
+      "parse_detail": "integer",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 509,
+        "total_tokens": 676,
+        "completion_tokens": 167,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": null
+      },
+      "prompt": "A tetrahedral stereocenter is an atom carrying four different substituents. The SMILES you receive is written WITHOUT stereochemistry, so no configuration is shown: you must find the stereogenic atoms in the molecular graph yourself and count them.\n\nExamples (for format reference only):\n  How many tetrahedral stereocenters does <SMILES> CC(N)C(=O)O </SMILES> have?\n  → <answer>1</answer>  (alanine: one carbon bearing CH3, NH2, COOH and H)\n  How many tetrahedral stereocenters does <SMILES> CC(O)C(N)C(=O)O </SMILES> have?\n  → <answer>2</answer>  (threonine: both backbone carbons)\nNow answer the question below.\n\nThe SMILES below is written without stereochemistry. How many tetrahedral stereocenters does <SMILES> CSCCC(NC(=O)C(NC(=O)C(CCCNC(=N)N)NC(=O)C1CCCN1C(=O)C(C)NC(=O)C(CCCNC(=N)N)NC(=O)C(C)N)C(C)O)C(=O)NC(C(=O)NC(Cc1cnc[nH]1)C(=O)N1CCCC1C(=O)NC(CCCCN)C(=O)N1CCCC1C(=O)NC(C)C(=O)NC(CCC(N)=O)C(=O)N1CCCC1C(=O)NC(CCCCNC(=O)CCCCC1SCC2NC(=O)NC21)C(N)=O)C(C)C </SMILES> have? Count the atoms that carry four different substituents. Put only your final answer, the number of stereocenters as an integer, between <answer> and </answer>.",
+      "model": "chemdfm_r_14b_native",
+      "sample_fingerprint": "2132e1dea0845b176ccc71880294e87dfdc3dfc542ba62e3d1cbd36cf57980c8",
+      "request_fingerprint": "c234bbbdf7d282b8c7f46fe39c3686b5de048c4093adf9306fb83db8c1cd8f54",
+      "evaluator_version": "chirality-evaluator-v4+native-parse-v1"
+    }
+  ],
+  "summary": {
+    "chirality_enantiomer": {
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0,
+      "unreadable": 0,
+      "cut_at_max_tokens": 0,
+      "parse_sources": {
+        "tag": 3
+      },
+      "median_completion_tokens": 193
+    },
+    "chirality_rs": {
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333,
+      "unreadable": 0,
+      "cut_at_max_tokens": 0,
+      "parse_sources": {
+        "tag": 3
+      },
+      "median_completion_tokens": 154
+    },
+    "chirality_convert": {
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6667,
+      "valid_smiles": 3,
+      "pct_valid_smiles": 1.0,
+      "unreadable": 0,
+      "cut_at_max_tokens": 0,
+      "parse_sources": {
+        "tag": 3
+      },
+      "median_completion_tokens": 210
+    },
+    "chirality_count": {
+      "correct": 0,
+      "total": 3,
+      "accuracy": 0.0,
+      "unreadable": 0,
+      "cut_at_max_tokens": 0,
+      "parse_sources": {
+        "tag": 3
+      },
+      "median_completion_tokens": 213
+    },
+    "coverage": {
+      "requested": 12,
+      "scored": 12,
+      "api_errors": 0,
+      "parse_failures_counted_incorrect": 0,
+      "low_confidence_parses": 0
+    },
+    "reasoning_enabled": true
+  }
+}

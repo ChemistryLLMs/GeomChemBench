@@ -1,0 +1,49 @@
+Branches/tautomers/metricks/metricks.ipynb
+Branches/tautomers/raw_data/find_tautomers.ipynb
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Hydra runtime output (machine-specific absolute paths, not reproducible)
+.hydra/
+**/.hydra/
+
+# Validation stamps (derived from the artifact's digest)
+*.validated
+
+# Logs and run artifacts
+*.log
+*.out
+# Raw response caches are rebuildable and large; the scored result files they
+# produce are the evidence for the manuscript's table, so those are tracked.
+**/results/*.jsonl
+# One-off debugging runs. Deliberately not shipped: they are neither a
+# published measurement nor reproducible, and they were dropped from the tree
+# by the Banches -> Branches rename rather than carried across.
+**/results/*_test*.json
+**/benchmark_test.json
+output/
+tmp/
+
+# Office lock files
+.~lock.*#
+
+# Large generated shards and source dumps — never belong in git
+# (the 3M shards are ~3.8 GB and are rebuilt by cluster/build_3m.slurm)
+**/benchmark_3m.json
+Branches/chirality/raw_data/chembl_36_chemreps.txt
+# Derived from that ChEMBL dump by generate_chiral_data.py: 302 MB in total,
+# and chiral_molecules_pool.csv alone exceeds GitHub's 100 MB per-file limit.
+Branches/chirality/raw_data/*_pool.csv
+Branches/chirality/raw_data/*_train.csv
+
+# scratch output from small probe runs
+Branches/*/benchmark/results/_smoke_*
+
+# Exceptions: usage logs of the Codex runs, tracked in the original repository
+# despite the **/results/*.jsonl rule above.
+!Branches/*/benchmark/results/codex_gpt_56_luna_low_100ppt_usage.jsonl
+!Branches/*/benchmark/results/codex_gpt_56_luna_low_rdkit_100ppt_usage.jsonl

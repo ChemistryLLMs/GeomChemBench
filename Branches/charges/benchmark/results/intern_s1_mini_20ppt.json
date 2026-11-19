@@ -1,0 +1,1678 @@
+{
+  "model": "intern_s1_mini",
+  "temperature": 0.0,
+  "results": [
+    {
+      "sample_id": "charge_sign.test.1",
+      "task": "charge_sign",
+      "raw_response": "Based on the SMILES notation provided, the atom labeled [1] is a carbon atom in a methyl group attached to a nitrogen atom. In this context, the nitrogen atom is likely to be more electronegative than carbon, leading to a partial negative charge on the nitrogen and a partial positive charge on the carbon. Therefore, the Gasteiger partial charge on the labeled carbon atom is expected to be positive.\n\nThus, the answer is {\"answer\": \"A\"}.",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "7d0d319c41ff5c3c6b3a86ffff4cfb6c2622b5a9abb79282a398d3bbb5a7a7f4",
+      "inference_fingerprint": "63a54f7f7473948030e91ee3c2adc8b3ec998c7f4d4ae3bf6992bf66ed7bef8b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.2",
+      "task": "charge_sign",
+      "raw_response": "Based on the given SMILES and the task, the JSON response is:\n\n{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "56bc5903c2a620bad2435cbcfb8a5241ddb995dbbb1dc9c36bc5b76191a31ad6",
+      "inference_fingerprint": "870026323d901d38e01f875ebd716b2b397617fbab7e748cf8541c8c738561a5",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.3",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "e038f775dc7999f2df704bbc7bdaffbdb2debd44119448f8937ced7aaf40edad",
+      "inference_fingerprint": "5f12e38bdbd150be96e27318804cab5d13ff67a8727937f8611c2eb40ad5cb45",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.4",
+      "task": "charge_sign",
+      "raw_response": "Based on the SMILES string provided, the atom labeled [1] is a carbon atom attached to a methyl group (CH3). To determine the sign of the Gasteiger partial charge on this carbon atom, we need to consider the electronegativity differences and the surrounding substituents.\n\nIn this case, the carbon atom is bonded to a methyl group (CH3), which is an electron-donating group, and the rest of the molecule. The presence of the electron-donating methyl group typically results in a small negative charge on the carbon atom due to the electron-donating nature of the methyl group.\n\nTherefore, the Gasteiger partial charge on the atom labeled [1] is likely to be negative.\n\nThe correct answer is:\n\n```json\n{\"answer\": \"B\"}\n```",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "23af4a157f056e5d95d8d2f39971ee7fb50210517220981a3f6e8172dfdac571",
+      "inference_fingerprint": "531c57d29341dbd64b4ea0d218c9c00d2267f4e9c7b3abac6ddd838a8de682db",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.5",
+      "task": "charge_sign",
+      "raw_response": "Based on the SMILES notation provided, the atom labeled [1] is a carbon atom bonded to an oxygen atom in a methoxy group (-OCH3). In the context of Gasteiger-Marsili partial charges, the carbon atom in a methoxy group typically carries a small negative charge due to the electronegativity difference between carbon and oxygen.\n\nTherefore, the Gasteiger partial charge on the atom labeled [1] is negative.\n\nThe correct answer is {\"answer\": \"B\"}.",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "a9f3d26c419eeb047e1c7abedbcc2fd94849d2700c427e162290cddce6355d5b",
+      "inference_fingerprint": "13f23a65148418eaa4545f871f2cb0385289d919ba9a36cb3ee7a84cb9def798",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.6",
+      "task": "charge_sign",
+      "raw_response": "Based on the SMILES analysis, the JSON response is: {\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "c3dbbb83a06886b9c18b70104bfa5c18f3d5771868fa48a137bd8d723ea51ff6",
+      "inference_fingerprint": "78dd535e42bdeb9da376e98615b7f55b946d7bc212dbd27bb9155220e4d7d715",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.7",
+      "task": "charge_sign",
+      "raw_response": "Based on the given SMILES string, the Gasteiger partial charge on atom [1] is negative. Therefore, the correct answer is:\n\n```json\n{\"answer\": \"B\"}\n```",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "cc71dcb2af2cc90e163340df2d2be42eae1cf2c5d466917e5b1479bb4b56fd28",
+      "inference_fingerprint": "b7acdda0b79640a722cb2f6a09a168e402ac2f5af86b4cc824d29f14d4df0a44",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.8",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "d72814988a4c5444b591a833225b0184e0bf164089dca963da3610abc3e81ba1",
+      "inference_fingerprint": "741cb4c56ea559421c8840fadc44a01084fac6f530b9b24fb963a2d72f55d65f",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.9",
+      "task": "charge_sign",
+      "raw_response": "Based on the given SMILES string, the Gasteiger partial charge on atom [1] is negative. Therefore, the correct answer is:\n\n```json\n{\"answer\": \"B\"}\n```",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "e88572a924f281780e0ef645d0822d01a46e0dd2c2727015bed81834c2136af2",
+      "inference_fingerprint": "f6d23d1d5f0f151a17da704847b5c9d6ed2a866122bd3e78ca2966fc6fa5e770",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.10",
+      "task": "charge_sign",
+      "raw_response": "Based on the SMILES notation provided, the atom labeled [1] is a carbon atom in a methyl group attached to a nitrogen atom in a heterocyclic ring system. To determine the sign of the Gasteiger partial charge on this carbon atom, we need to consider the electronegativity differences and the surrounding substituents.\n\nIn this molecule, the carbon atom in the methyl group is bonded to a nitrogen atom, which is more electronegative than carbon. This results in a partial positive charge on the carbon atom due to the electron-withdrawing effect of the nitrogen atom. Additionally, the presence of electron-withdrawing groups (such as the trifluoromethyl group) in the molecule further contributes to the positive charge on the carbon atom.\n\nTherefore, the Gasteiger partial charge on the carbon atom labeled [1] is positive.\n\nThe correct answer is:\n\n```json\n{\"answer\": \"A\"}\n```",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "9f2f0cf3e7ff07ae86149b85824d8ac090a1709fe4f74634c5f17e1cbab4dad6",
+      "inference_fingerprint": "89c83b94cea8d8edbf882bc708ff93af3847c464ce644818d77e1ed4bb510a6a",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.11",
+      "task": "charge_sign",
+      "raw_response": "Based on the SMILES notation provided, the atom labeled [1] is a hydrogen atom attached to a benzene ring. In this context, the hydrogen atom typically carries a small positive charge due to the electronegativity difference between carbon and hydrogen. Therefore, the Gasteiger partial charge on this hydrogen atom is positive.\n\nThus, the correct answer is:\n\n```json\n{\"answer\": \"A\"}\n```",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "36d1b4b652158ae852d505826ac509e1f2d4a76445a7e2ef2da72b014cc3a614",
+      "inference_fingerprint": "11ce0662bb46b120d7653eb1fed408079ddc5a4a6c131a55e5a764bd6dd44ccd",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.12",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "feb6df0f743d208d2896f9b86a0960f69e8e2927e61e719dfad439351faa9af7",
+      "inference_fingerprint": "2b5fdb8b4ac005c56ff0bd6962014e530cc0f37494b3c6f3b8c2a9551c377214",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.13",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "2885faed30c16caaa568788ea3337fc4aad6937b9fbaa0ad002d2d150f1e75f7",
+      "inference_fingerprint": "a5528cd2d63e4421b5bd473b05e751cdec2c9d775f4ebe7c61fdf5f3a2049918",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.14",
+      "task": "charge_sign",
+      "raw_response": "Based on the given SMILES, the Gasteiger partial charge on atom [1] is negative. Therefore, the correct answer is:\n\n```json\n{\"answer\": \"B\"}\n```",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "061b6fa48d7a70174f066d2fbb047c0402b3e4aaaa8567815f1f43feac6a337c",
+      "inference_fingerprint": "78d905c37d4f7a15b3470167d053affe36d2e6a9d640b6e71d48b3c05d494f9e",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.15",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "619513607563f5449a9875cd834b8ae256b2e1238631e7217a5f9c1c083d0e76",
+      "inference_fingerprint": "90194d2289a7136598b3112d45c6b129f00039f5ccf445c5f119cb2801fb69e8",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.16",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "eb5dbb3f82cc7327932fc311173d86766bc60e11cf46b1bbd83cfc8f8ef71e04",
+      "inference_fingerprint": "bc668bdbd0234d55cd0140fcada7f655a08b9ac50823d93f133d7da536636809",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.17",
+      "task": "charge_sign",
+      "raw_response": "Based on the SMILES notation provided, the atom labeled [1] is a carbon atom in a benzene ring. To determine the sign of its Gasteiger partial charge, we need to consider the electronegativity of the surrounding atoms and the overall electronic environment.\n\nIn this molecule, the carbon atom in the benzene ring is bonded to a phenyl group (another benzene ring) and a carbonyl group (C=O). The carbonyl group is highly electronegative due to the oxygen atom, which pulls electron density away from the carbon atom in the benzene ring. This results in a partial positive charge on the carbon atom in the benzene ring.\n\nTherefore, the Gasteiger partial charge on the atom labeled [1] is positive.\n\nThe correct answer is:\n```json\n{\"answer\": \"A\"}\n```",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "e612d53726a7eb4c538c1d03f87e145dfb683a1189769b60f145c5c583360cbd",
+      "inference_fingerprint": "f6cfc6ece60d82d3455a9a27e753b299a90efa315ea4062eab08e446170ed748",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.18",
+      "task": "charge_sign",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "748449d675d566b54923c9b3437270b9376bd1f8e2a46c87f3583b760f69efc7",
+      "inference_fingerprint": "11656920c0903687dda44e1e6e4b9a4620c0d131d58fbc67af691e833dd71751",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.19",
+      "task": "charge_sign",
+      "raw_response": "Based on the given SMILES, the atom labeled [1] is a carbon atom in a pyridine ring. The pyridine ring is electron-deficient due to the presence of the nitrogen atom, which withdraws electron density. The carbon atom in the pyridine ring typically carries a partial positive charge due to this electron withdrawal. Therefore, the Gasteiger partial charge on this carbon atom is positive.\n\nThus, the answer is {\"answer\": \"A\"}.",
+      "parsed": "A",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "35d5d7626381c938df30e6de8c614302edd87783b63fd648697d82aab52144a2",
+      "inference_fingerprint": "39d972262e2e36fc28edccdaa38fa7cc0d2fc8fb9bff9f989e5d9f73fa5095b6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_sign.test.20",
+      "task": "charge_sign",
+      "raw_response": "Based on the SMILES string provided, the atom labeled [1] is a carbon atom in a carboxyl group (COOH). In the Gasteiger-Marsili partial charge calculation, the carbon in a carboxyl group typically carries a small negative charge due to the electronegativity of the oxygen atoms.\n\nThus, the sign of the Gasteiger partial charge on atom [1] is:\n\n{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "bfa7d6b83f14155e77a10b1e78a26baa6b0963c7610b7d729e4961d6495d7547",
+      "inference_fingerprint": "45d59b48325c94ead60bd2340a1a60591be3c2a07796709a110e8a64b636bf55",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.1",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "330a52e52764bee49e3ed5b1033db404a86d1fc13450bc8f438963bca48c76b7",
+      "inference_fingerprint": "333279419fc35f1c951ae31ee8e3ede1d8b90ecfa09a66f65e88a6f31ba5f8ea",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.2",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "1226aac762016744275fa997a83bbbb77f60970eff0257d2936e273a5dcccfc6",
+      "inference_fingerprint": "869e3d4d039689ef80060f467add2f9d26766ac1edc909ecd3c2a6ebe157eec0",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.3",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "6d7dc7c0b925935bbbd2e49db96e43c33bd6bffc90bbc0b6e345bf22ab836788",
+      "inference_fingerprint": "3d4bca008993c36fd9e17e41d29aef68d4c51a742aecbd12ee66d59179f7c2d6",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.4",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "c2b0b38ab863f7e17f4e6f5527e5252fdae35279f5e81740c77b3ae479ca73c6",
+      "inference_fingerprint": "01e8a44eba717e49a72dcf4b39ea478db73b50cef51bba9d3ce543adcd1126b4",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.5",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "1e95edb4973ad493c5d59213a1096d30c8f60da4873fc353db074e0bcbd93a3d",
+      "inference_fingerprint": "5cc0357e6247838fb26c88ce51153d7c9ba1a18d35b3fb5fe3eaae22b1573939",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.6",
+      "task": "charge_comparison",
+      "raw_response": "Based on the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "a3ac19e9c883ad8bd789ce8d23a1ec749cbe5366aa542fdd4e055c88fdfb0bdf",
+      "inference_fingerprint": "3fcb239a906f4eb96d30a21e5f62563b1a4c07ed3fa6c9497a001272aa676050",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.7",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "08160255db9b805e11568261fd2b580e143b085d6bbb543e85c345d841b800ca",
+      "inference_fingerprint": "8e1718730f9427d32665935ba4d294231be098174850fde38cdd4c03e97d1b6e",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.8",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "7f9e38c7927fa15ab3bcfda3254ea1cd91499546f1204d60f0ccee0790d21dcf",
+      "inference_fingerprint": "d341587826bf325b79e0718f86cbd046956f37db13fb92e0bb3012d8fa1e1c5d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.9",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is Atom 1 (N). Therefore, the correct answer is:\n\n```json\n{\"answer\": \"A\"}\n```",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "a49d7e8be277a1fd7a129fcfb355f76a5ec79c70af0f39b382a52548ebb9c5ec",
+      "inference_fingerprint": "e6c872529cb4850b7b9955b506c4f2b6e027a65fe21c0806d30603b6cce5ace8",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.10",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is Atom 4 (N). Therefore, the correct answer is:\n\n```json\n{\"answer\": \"D\"}\n```",
+      "parsed": "D",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "6fe92bee0ad6ada67fbbed74fd1bbd38d1257a1a608b484e3f96f977b3944235",
+      "inference_fingerprint": "8cc7e9ce771003b2d359fbd5a433704a62f06174266fa3613f37f392e2583f0c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.11",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "A",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "359b174c9fa2ae4ed9c91a0e6bf9084e1d824426101f33c44ab95171848b9824",
+      "inference_fingerprint": "59b9957fcad35b73bb6260d1ea432c0eb5c3284107c48156639735ee99a5a05f",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.12",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is Atom 4 (N). Therefore, the correct answer is:\n\n```json\n{\"answer\": \"D\"}\n```",
+      "parsed": "D",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "e1e35c722ffbbba24e3070af631e1a4cb876d8c39fbfee8348e3e1ba3b3e6d62",
+      "inference_fingerprint": "d3c6835f5f231ec884e6fd87dc0229a13c6d5f3d6b2efebc1943a0c74e6ae21d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.13",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES string and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is Atom 3 (N). Therefore, the correct answer is:\n\n```json\n{\"answer\": \"C\"}\n```",
+      "parsed": "C",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "4f212fc710579eb78e5d101193765a17842ada27452e8280694cc357baed17b6",
+      "inference_fingerprint": "9dd4908b395ba831be530133c057abac8b19bdbb2bf14a59cfad79361123f88e",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.14",
+      "task": "charge_comparison",
+      "raw_response": "Based on the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "B",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "17aaf0dd4ef92b23abd144257244590c5cb30937d67082bb28ed387d714f93a0",
+      "inference_fingerprint": "53b9cdf448b0d0a0c08a4352c51f2e3c2134fde1324a91ab5f49156db367bb8b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.15",
+      "task": "charge_comparison",
+      "raw_response": "Based on the analysis, the correct answer is {\"answer\": \"A\"}.",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "ba73d4721edaf1d23e6a7b1f17d366097724d69eba69e0b19b0bfcbc4486e8fa",
+      "inference_fingerprint": "191ce8a3020f0ce9ef37623e941b0b259e27a9bf30d7d0a4f4465695d15d3199",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.16",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is Atom 1 (C). Therefore, the correct answer is:\n\n```json\n{\"answer\": \"A\"}\n```",
+      "parsed": "A",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "a5de2b5243a9e5dc9f5b95da7ab72f5e61fbd0cde579c0aee20924479028b4db",
+      "inference_fingerprint": "b49dbee5fd1adb83d1aa84a1539a4e99aba65f54415d6d02b635bb136ebc4f6b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.17",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "617a154ce0a1a1a33f7ea0b05b4575a55abf1e0e3c356c8a031cba18869edbea",
+      "inference_fingerprint": "ecb51cc8ab9e268874eea4a215131c429eeac4b568b9d98a3e4a234762d83a3e",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.18",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "3876e6d0303afa976f9648c5395613fc8ddcdcc64c6b48ead8d870e4035b0791",
+      "inference_fingerprint": "4fcb36837bff1c8d14849b5d8b088f8acddef2ea67422cf04af4d2ae9704b4d2",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.19",
+      "task": "charge_comparison",
+      "raw_response": "Based on the molecular structure, the atom with the most negative Gasteiger partial charge is:\n\n{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "bcaa7cfb5d38907650b4f554c8d44a631f58a4d9157446db503cfa66646ee5ad",
+      "inference_fingerprint": "106ede15c701852674e2ce649a3c889d8e7202ce68f483a3559d23ecbc6e7186",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_comparison.test.20",
+      "task": "charge_comparison",
+      "raw_response": "Based on the given SMILES string and the analysis of the molecular structure, the atom with the most negative Gasteiger partial charge is Atom 1 (N). Therefore, the correct answer is:\n\n```json\n{\"answer\": \"A\"}\n```",
+      "parsed": "A",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "91f41a5733b2c5b338bd238bc2a9dbefecdfa3e7397bc565c7530f323d940611",
+      "inference_fingerprint": "c76836e955b86219df1a8718f6d34c83a0e6807fc083b65d5c5477b021a20ee8",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.1",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\", \"1\", \"3\", \"4\"]}",
+      "parsed": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"4\", \"1\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "45eb8fbd551be5938ff195ee1a7e352baa567192181b855043c1ecd87ec03f5d",
+      "inference_fingerprint": "e9bb21f73abb3ef21fb95bbd71103ca51dad9a48e8e46d4699b4e471e4df1af2",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.2",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "376ca4f8d2b96db1a7b6a9265708f918b1ce783f1ba3c536718072868438da9a",
+      "inference_fingerprint": "66fe790903f2a86fa932cf42a64ae9a96b506f053fbc1daddb8a3d6c183a0a13",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.3",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"2\",\"3\",\"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "3f88784cf188ebb22505cffcaaff627fe635e8adf6914c00e4f4561cdd4d0731",
+      "inference_fingerprint": "d2baba3570c7399ec39eb4acd95cb33bf4615240e5456e63be6abf73ad99121b",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.4",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\", \"1\", \"3\", \"4\"]}",
+      "parsed": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "0773f6cf5e50f3cd9b43a55733d67f61f89f4f819ce003b32d8d0dacae4d3cdb",
+      "inference_fingerprint": "10062e26b3ddeb858296beb4f0e74ee23326a492a3510cc122cfdfbf2fcb4bbd",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.5",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\", \"4\", \"1\", \"2\"]}",
+      "parsed": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"4\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "e03cd64c5b0c92cd91538ca8e3850226b2e38859694fbbdccaec66b2832739e6",
+      "inference_fingerprint": "b3a6199acfb3a885d6f87c1f5d5bdc18ae88aa4b015ab6db2b425a6022cf3616",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.6",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\", \"1\", \"2\", \"4\"]}",
+      "parsed": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "264d0accaca7994d2e9aeb74f20debbd39182564070f1023fd47c44e92eaea4c",
+      "inference_fingerprint": "624eb16197d4695dbb299d5c99dd94680f6b4a610f7ca2a7f28f86cfca521afb",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.7",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"4\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "62496698581f45f13b768787e4be65010034531358c1924089be71755112320d",
+      "inference_fingerprint": "ce92f06b8293fa9b7bc27d0d18ce89ceebfa9c0592871c0a004cd3b8540b2b7a",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.8",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "adfd63a8dadeccf6f57cefc7dd924946dff64a23ab38a15002b431de4a43b28c",
+      "inference_fingerprint": "817e3f668389215f031e611fe9bfddeeaa1b0ec6ef5977cfa3662144a6152334",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.9",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"1\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "1118cf1cac84e41af9a110ebbe57cdfb0082ad8907f636cc185fca816dd28b7f",
+      "inference_fingerprint": "6a7779401d4f72e5a89846dd5333e0b1185e218a2f7afe12b27c15ed6bd2f5c0",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.10",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"2\", \"1\", \"3\", \"4\"]}",
+      "parsed": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"2\", \"1\", \"3\", \"4\"]",
+      "score": {
+        "correct": true,
+        "kendall_tau": 1.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "45f0a5fc65b9c79e2642da94c630903de1ac5c2535412afd93c5de5138d571c4",
+      "inference_fingerprint": "da9a8f862d7059f3a4ce6caad6b8d10acaeb4be5dc6c6cd76afbd79e954f6ad5",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.11",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"2\", \"3\", \"1\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "0c755077fa985bf5099b25754f86dc2288c17199df27df1137c1081cceef59e4",
+      "inference_fingerprint": "7e0ce4958a1ea841e0577be80000a5b2189cbc3ba07e01672c8bfbb490a7dd51",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.12",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"2\", \"1\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "07de3a641efe0206518f7724ea275cc9930a59edca53bf5ac16158eec7c55e55",
+      "inference_fingerprint": "439d96aa3ccfe620c1507f18add0bc2c50019420b3a9e35840a7f761cf50c9d4",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.13",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "8a1304d7a3b9df8b501383c24510f5d8bb6c192a746b994a368f02afe0e4a823",
+      "inference_fingerprint": "6ec116a4a25f9728260f4a62f72c878a5153ac81aa012c807260cf84c50d2b87",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.14",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"3\", \"1\", \"2\", \"4\"]}",
+      "parsed": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "ground_truth": "[\"3\", \"2\", \"1\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "b3767788c0e465b6d45f9706e69b6709668e6fc11be52487793a56bcb7867fd2",
+      "inference_fingerprint": "6b58243d4335b66c654a95dd7fb4042370890c147d7141d53aa44bc85dd159bd",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.15",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"3\", \"4\", \"1\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": -0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "b6d4e36f3351e11fdc1f8f71057dfa64c149fffe6677e108f58a9b33bf39c826",
+      "inference_fingerprint": "3a8538103a27a242e38723d7bb896c28d20bc50d70bc7316384453d0a2894325",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.16",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"4\", \"1\", \"2\", \"3\"]}",
+      "parsed": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "ground_truth": "[\"4\", \"2\", \"1\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "9a39ffab905d17fac54cbc2fe20f6b971855ccbb90b593d6133a49efaedd2a9c",
+      "inference_fingerprint": "3d66e98ca3cd42966be44aeeea7991d93ced8d95229fcc1c740a47677aaf580c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.17",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"2\",\"3\",\"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"2\", \"4\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "51ffe3efa101112d5f4c08792a27aabf5d5db3d8077e9393a07c710a21b8d0eb",
+      "inference_fingerprint": "12dfd918a94e99314ab836556add59b3acf467b9de1042b9a6268a3792d82a3e",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.18",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"3\", \"2\", \"4\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.6667
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "8a5d0bb80e84b43751c52ed3d43644eebc9bdaedf2f1001b68f3905520da8544",
+      "inference_fingerprint": "e08757999897872eac2e3567ee328c3f495dff9e22177e70d5328041b361fafc",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.19",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\",\"2\",\"3\",\"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"3\", \"2\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.0
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "4c3329c214b1f3088f8f066da7eafb1382b0d8676405ada7334108a9f096a67e",
+      "inference_fingerprint": "17cb4650fe1c8df9c136cdfa57e605908abe540436da0458d05a05e0170b5f41",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_ranking.test.20",
+      "task": "charge_ranking",
+      "raw_response": "{\"ranking\": [\"1\", \"2\", \"3\", \"4\"]}",
+      "parsed": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ground_truth": "[\"1\", \"4\", \"2\", \"3\"]",
+      "score": {
+        "correct": false,
+        "kendall_tau": 0.3333
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "17fa7f44cde3243bf45351980ebcab94b046388787812026e925700dc491ed86",
+      "inference_fingerprint": "8b7cdd6e660346da388db4c79134c7adeaac8c7fd0487725dffa39b6757f7f45",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.1",
+      "task": "charge_acidic",
+      "raw_response": "As an AI language model, I cannot directly compute Gasteiger-Marsili partial charges using RDKit. However, I can provide a reasoned approach based on typical chemical principles and the structure provided.\n\nIn the given SMILES string, we have several potential acidic hydrogen atoms:\n\n- A carboxylic acid group (COOH)\n- An alcohol group (OH)\n- A pyrrole-type nitrogen (NH)\n\nTypically, carboxylic acid hydrogens are more acidic than alcohol hydrogens due to the resonance stabilization of the carboxylate anion. Pyrrole-type nitrogen hydrogens are generally less acidic than both carboxylic acid and alcohol hydrogens.\n\nGiven this information, the hydrogen attached to the carboxylic acid oxygen (atom [2]) is likely to be the most acidic.\n\nTherefore, the answer is:\n\n```json\n{\"answer\": \"B\"}\n```",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "05af279fc8576a832847d73cf4db964199a0702c98bb9278d31119c6c465d592",
+      "inference_fingerprint": "7bc7311cdb79e81407a0dca4c8a9abbf478c28e4f6d2b3fa58b4de30dec9368d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.2",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"A\"}",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "47ae12dddfd9c87a189d6e36259614a7b4ae72c5d37950fe18434342f9cf7a17",
+      "inference_fingerprint": "c3db408b5329b86616a93779c611bd1f45fe7b9702c59013aae5047e6770c323",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.3",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "0158ea2b233a0c870dbfa9f87f4ce39f6f4639f565b99b3ed5468733d1d4db58",
+      "inference_fingerprint": "02abe7f2ce609173cd9de3f5a33928d039b7df5512cd1f165e7acea6a46a47bb",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.4",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "423ad20ab7c1f977455f551144925f1616626c91368ef49b99e9a3a317666c3b",
+      "inference_fingerprint": "8812592d1e4b7a4c3dde7af4acf8aedcae4831281bb220af984f6c3536f312f7",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.5",
+      "task": "charge_acidic",
+      "raw_response": "As an AI language model, I cannot execute code or perform computations. However, I can guide you on how to approach this problem using RDKit and Python.\n\nTo determine the most acidic hydrogen atom based on the Gasteiger-Marsili partial charge, you can follow these steps:\n\n1. Install RDKit if you haven't already.\n2. Load the SMILES string of the molecule.\n3. Compute the Gasteiger-Marsili partial charges for all atoms in the molecule.\n4. Identify the hydrogen atoms and their corresponding partial charges.\n5. Determine which hydrogen atom has the highest partial charge.\n\nHere's a sample Python code snippet to help you get started:\n\n```python\nfrom rdkit import Chem\nfrom rdkit.Chem import AllChem\n\n# SMILES string of the molecule\nsmiles = \"CC(=O)[NH:1][C@H](Sc1ccc2ccccc2c1)C(=O)N[C@@H](Cc1ccc(Cl)cc1)C(=O)N[C@@H](Cc1cccnc1)C(=O)N[C@H](C[OH:3])C(=O)N[C@@H](Cc1ccc([NH:2]C(C)=O)cc1)C(=O)N[C@H](Cc1ccc([NH:4]C(C)=O)cc1)C(=O)N[C@H](CC(C)C)C(=O)N[C@@H](CCCCNC(C)C)C(=O)N1CCC[C@H]1C(=O)N[C@H](C)C(N)=O\"\n\n# Load the molecule\nmol = Chem.MolFromSmiles(smiles)\n\n# Compute Gasteiger-Marsili partial charges\nAllChem.ComputeGasteigerMarsiliCharges(mol)\n\n# Find hydrogen atoms and their partial charges\nhydrogen_charges = []\nfor atom in mol.GetAtoms():\n    if atom.GetAtomicNum() == 1:  # Check if the atom is a hydrogen\n        hydrogen_charges.append((atom.GetIdx(), atom.GetPartialCharge()))\n\n# Sort hydrogen atoms by their partial charges in descending order\nhydrogen_charges.sort(key=lambda x: x[1], reverse=True)\n\n# Determine the most acidic hydrogen atom\nmost_acidic_hydrogen = hydrogen_charges[0][0]\n\n# Print the index of the most acidic hydrogen atom\nprint(\"The most acidic hydrogen atom is at index:\", most_acidic_hydrogen)\n```\n\nThis code will output the index of the most acidic hydrogen atom based on the Gasteiger-Marsili partial charge. You can then map this index to the corresponding option (A, B, C, or D) in your question.",
+      "parsed": "D",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "d398b33fc3752e5265f955d5cc6deff2f28252ac8b6c8acf3bf95272bbdbcdaf",
+      "inference_fingerprint": "41123f075840cf2284f010fff4c960abd15cdb17d762f11ee735f0863f36735c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.6",
+      "task": "charge_acidic",
+      "raw_response": "As an AI language model, I cannot directly compute Gasteiger-Marsili partial charges using RDKit. However, based on the structure provided and general principles of acid-base chemistry, I can make an educated guess about the most acidic hydrogen.\n\nIn the given structure, the hydrogen attached to the alcohol oxygen (atom [4]) is likely to be the most acidic due to the electronegativity of the oxygen atom, which stabilizes the negative charge after deprotonation. Alcohols generally have higher pKa values compared to amines, but the presence of electron-withdrawing groups can increase the acidity of the alcohol hydrogen.\n\nTherefore, the most acidic hydrogen is likely to be the one attached to the alcohol oxygen.\n\nThe answer is: {\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "67027f67494ae04075954cadcf26871a25da5dfb4fb4ddd89f8744908941edf6",
+      "inference_fingerprint": "546f322a4ecf60d17fe74a48964cde928626fa06ef4e3f3e33374648a89d3819",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.7",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "df34d362920b5536974031aabd8fdeedca9c31e1fe3c107fc8a2052a877e4e8e",
+      "inference_fingerprint": "99cb5ee40ebb469023e3b46ea249fe38e6e19621afab3f2027b72c0838b97007",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.8",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "c8fcd98c3abe4b818aefe71809c574e6c904a48a78343f918e141a1ecfb485e6",
+      "inference_fingerprint": "f9a5267287a3bbcfe38641eb358a5e72d825ddab6b6ff6cd94efaa3ba74269d2",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.9",
+      "task": "charge_acidic",
+      "raw_response": "As an AI language model, I cannot directly compute Gasteiger-Marsili partial charges using RDKit. However, based on the structure provided and general principles of acid-base chemistry, I can infer the most acidic hydrogen.\n\nIn the given structure, the hydrogen attached to the phenol oxygen (atom [4]) is likely to be the most acidic due to the resonance stabilization of the phenoxide ion formed upon deprotonation. Phenolic hydrogens are generally more acidic than amide or amine hydrogens.\n\nTherefore, the most acidic hydrogen is:\n\n```json\n{\"answer\": \"D\"}\n```",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "c9bf44ed943fced4760927ae03f1623957c81cc199191c0724ae148df7151798",
+      "inference_fingerprint": "a17e3b587a4da2ec7118c6d6c2d4d41f396c0237658ff328332ccd4eb6b66b05",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.10",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"D\"}",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "c497dcbeda287f5bcb806a1d6c582c98fcf5b90c97f80f52c26dbf9665389058",
+      "inference_fingerprint": "eaf76e045910708024a39b8ecb99e12a1f86dca2aa765d9c75fcad74985dfd7d",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.11",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "3853139fcd9704acdc72f0dcefa49f9aa24890679e07b858b1f8863d493af4eb",
+      "inference_fingerprint": "43c870ae769d6290e56908a26957946f031cb33b8b6a4149282411695f968896",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.12",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"C\"}",
+      "parsed": "C",
+      "ground_truth": "C",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "d704f141dad0022b7562a70bda721b2be6df0315e490270a99dc0dfab7cb095a",
+      "inference_fingerprint": "5513332d2e0dd381f9281d64c95d455f7df42dd75a54467942230ca488ce74a9",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.13",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "4556267aa955d1183656d6b882e8d5d8c6eb32428f4f171577f76a3ceff7560a",
+      "inference_fingerprint": "97d031fffdd0bb5b78d11bdd64a82e191e501ec3ee1b3746bab7d909cbf6fa9c",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.14",
+      "task": "charge_acidic",
+      "raw_response": "As an AI language model, I cannot directly compute Gasteiger-Marsili partial charges using RDKit. However, based on the structure provided and general principles of acidity, I can make an educated guess.\n\nIn the given structure, the hydrogen attached to the phenol oxygen (B) is likely to be the most acidic due to the resonance stabilization of the phenoxide ion formed after deprotonation. Amide hydrogens (C) are generally less acidic than phenolic hydrogens, and aniline and pyrrole-type nitrogen hydrogens (A and D) are typically even less acidic.\n\nTherefore, the most acidic hydrogen is likely to be attached to the phenol oxygen.\n\n\\boxed{\\text{B}}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "fallback",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "70fec3e38918ab429e00dca1bf4e500b3dbc5f1cae670cb0c663c6919f9a6ecf",
+      "inference_fingerprint": "7f7753e0a2391e0cda7396341f79edb7bedf275fb91fb3c9de187a2a8b1b5093",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.15",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "D",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "218bf37a1f86fc596b94a90d448ed32d8dbdd4fddd52d755ad69f2b6e620853a",
+      "inference_fingerprint": "884a0a1b317707bc92a1d3543ee5d737907a59dce9d6fd4a27049d0d43101300",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.16",
+      "task": "charge_acidic",
+      "raw_response": "As an AI language model, I cannot directly compute Gasteiger-Marsili partial charges using RDKit. However, I can provide a reasoned approach based on typical chemical principles and the structure provided.\n\nThe structure given is:\n\n```\nCC(C)(C)c1cc(C(C)(C)C)cc(S(=O)(=O)N2CCC(C(=O)[NH:2]CC[NH:3]C([NH2:1])=[NH:4])CC2)c1\n```\n\nHere are the key features of the molecule:\n- There are several nitrogen atoms with different types of bonding and hydrogenation states.\n- The nitrogen atoms are:\n  - `[NH2:1]` (primary amine)\n  - `[NH:2]` (amide nitrogen)\n  - `[NH:3]` (secondary amine)\n  - `[NH:4]` (imine nitrogen)\n\nTo determine the most acidic hydrogen, we need to consider the partial charges on the hydrogen atoms attached to these nitrogen atoms. Generally, the hydrogen attached to the nitrogen with the highest partial negative charge will be the most acidic.\n\nGiven the typical behavior of these functional groups:\n- Primary amines (`[NH2:1]`) usually have less acidic hydrogens compared to secondary amines (`[NH:3]`) and imines (`[NH:4]`).\n- Amide nitrogens (`[NH:2]`) are less basic and thus less likely to have acidic hydrogens.\n- Secondary amines (`[NH:3]`) and imines (`[NH:4]`) are more likely to have acidic hydrogens due to their higher electron-withdrawing effects.\n\nBased on this reasoning, the hydrogen attached to the imine nitrogen (`[NH:4]`) is likely to be the most acidic due to the electron-withdrawing nature of the imine group.\n\nTherefore, the answer is:\n\n```json\n{\"answer\": \"D\"}\n```",
+      "parsed": "D",
+      "ground_truth": "D",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "789da2ac4a7fd7fdef321aad0bdd2b5eb2d0cde54e6423cda099bd5f806658b9",
+      "inference_fingerprint": "6923dd3f635988453f95fbc755e991b12b70610c133af6e831388037584da8dd",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.17",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "0c7c8692fea13ea3374a9bdf28e8a4fb1642ecf0fd318cb01c32c96ece2f4980",
+      "inference_fingerprint": "e6ed9083d74385891da6682441a91fd7e452958e630a2bdb5911b0ba46d6102f",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.18",
+      "task": "charge_acidic",
+      "raw_response": "{\"answer\": \"B\"}",
+      "parsed": "B",
+      "ground_truth": "C",
+      "score": {
+        "correct": false
+      },
+      "error": false,
+      "correction": true,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "bb2b1105f84ef425425c363a624515ea3b8db9d3ff24a9b8229a7e7ca823dde6",
+      "inference_fingerprint": "628d8f61292403228c4484276faa56267254ac7b7af91bd6ac544273401ea4f8",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.19",
+      "task": "charge_acidic",
+      "raw_response": "As an AI language model, I cannot execute code or perform computations. However, I can guide you on how to approach this problem using RDKit and Python.\n\nTo determine the most acidic hydrogen atom based on the Gasteiger-Marsili partial charge, you can follow these steps:\n\n1. Install RDKit if you haven't already.\n2. Load the molecule using RDKit.\n3. Compute the Gasteiger-Marsili partial charges for all atoms in the molecule.\n4. Identify the hydrogen atom with the highest partial charge.\n\nHere's a sample Python script to perform these steps:\n\n```python\nfrom rdkit import Chem\nfrom rdkit.Chem import AllChem\n\n# SMILES string of the molecule\nsmiles = 'CCCCCCNC(=O)[C@@H](Cc1c[nH:3]c2ccccc12)[NH:2]C(=O)[C@@H](CC(=O)[NH:4][OH:1])CC(C)C'\n\n# Load the molecule\nmol = Chem.MolFromSmiles(smiles)\n\n# Compute Gasteiger-Marsili partial charges\nAllChem.ComputeGasteigerMarsiliCharges(mol)\n\n# Find the hydrogen atom with the highest partial charge\nmax_charge = -10.0\nmax_charge_atom = None\nfor atom in mol.GetAtoms():\n    if atom.GetAtomicNum() == 1:  # Check if the atom is a hydrogen\n        charge = atom.GetDoubleProp('_GasteigerCharge')\n        if charge > max_charge:\n            max_charge = charge\n            max_charge_atom = atom\n\n# Print the index of the hydrogen atom with the highest partial charge\nprint(max_charge_atom.GetIdx())\n```\n\nThis script will output the index of the hydrogen atom with the highest Gasteiger-Marsili partial charge. You can then map this index to the corresponding option (A, B, C, or D) based on the provided SMILES notation and the description of the hydrogen atoms.\n\nIf you run this script and get the index of the hydrogen atom with the highest partial charge, you can then map this index to the corresponding option (A, B, C, or D) based on the provided SMILES notation and the description of the hydrogen atoms.\n\nFor example, if the script outputs `1`, it means the hydrogen atom attached to atom `[1]` (alcohol O) has the highest partial charge and is the most acidic. Therefore, the answer would be:\n\n```json\n{\"answer\": \"A\"}\n```\n\nIf",
+      "parsed": "A",
+      "ground_truth": "A",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "9c8cc7aac88d596840e84bc92f3cf2ed66e0ecac898fd0a078ecf570e470c82c",
+      "inference_fingerprint": "b8c2f0e4518dca65df1af06b4b0edc75078548298fbab57a10d9d37fb9440f17",
+      "evaluator_version": "charge-evaluator-v4"
+    },
+    {
+      "sample_id": "charge_acidic.test.20",
+      "task": "charge_acidic",
+      "raw_response": "As an AI language model, I cannot directly compute Gasteiger-Marsili partial charges using RDKit. However, based on the structure provided and general principles of acid-base chemistry, I can infer the most acidic hydrogen.\n\nIn the given structure, the carboxylic acid group (COOH) typically has the most acidic hydrogen due to the resonance stabilization of the carboxylate anion. Amide and sulfonamide groups are less acidic compared to carboxylic acids.\n\nGiven the options:\nA) H attached to atom [1] (amide N)\nB) H attached to atom [2] (carboxylic acid O)\nC) H attached to atom [3] (amide N)\nD) H attached to atom [4] (sulfonamide N)\n\nThe hydrogen attached to the carboxylic acid oxygen (option B) is expected to be the most acidic.\n\nTherefore, the answer is:\n```json\n{\"answer\": \"B\"}\n```",
+      "parsed": "B",
+      "ground_truth": "B",
+      "score": {
+        "correct": true
+      },
+      "error": false,
+      "correction": false,
+      "parse_failure": false,
+      "parse_source": "json",
+      "cache_schema_version": 3,
+      "model": "intern_s1_mini",
+      "sample_fingerprint": "752eb10bbb30c9e9f987c7541f9384f52e56a3dcac9974c0a91a26ead01e767c",
+      "inference_fingerprint": "fc712608c6cffa3f38012e05991e70a59f67efe732a7c6298671304f27ac499b",
+      "evaluator_version": "charge-evaluator-v4"
+    }
+  ],
+  "summary": {
+    "charge_sign": {
+      "correct": 7,
+      "total": 20,
+      "accuracy": 0.35
+    },
+    "charge_comparison": {
+      "correct": 7,
+      "total": 20,
+      "accuracy": 0.35
+    },
+    "charge_ranking": {
+      "correct": 1,
+      "total": 20,
+      "accuracy": 0.05,
+      "mean_kendall_tau": 0.2667
+    },
+    "charge_acidic": {
+      "correct": 17,
+      "total": 20,
+      "accuracy": 0.85
+    },
+    "corrections_used": 10,
+    "coverage": {
+      "requested": 80,
+      "scored": 80,
+      "api_errors": 0,
+      "parse_failures_counted_incorrect": 0,
+      "low_confidence_parses": 2
+    },
+    "reasoning_enabled": null
+  }
+}

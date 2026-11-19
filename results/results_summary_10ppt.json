@@ -1,0 +1,32 @@
+[
+  {
+    "model": "qwen3_235b",
+    "Binary (Acc%)": "70.0",
+    "MCQ (Acc%)": "50.0",
+    "Gen. F1": "0.36",
+    "Gen. Jacc.": "0.24",
+    "Enantiomer (Acc%)": "80.0",
+    "CIP R/S (Acc%)": "60.0",
+    "Enant.Gen (Acc%)": "80.0",
+    "Count (Acc%)": "30.0",
+    "Sign (Acc%)": "70.0",
+    "Comparison (Acc%)": "40.0",
+    "Ranking (τ)": "-0.067",
+    "Acidity (Acc%)": "70.0"
+  },
+  {
+    "model": "tier-0 (no chemistry)",
+    "Binary (Acc%)": "53.4",
+    "MCQ (Acc%)": "30.0",
+    "Gen. F1": "0.42",
+    "Gen. Jacc.": "0.29",
+    "Enantiomer (Acc%)": "66.7",
+    "CIP R/S (Acc%)": "67.0",
+    "Enant.Gen (Acc%)": "100.0",
+    "Count (Acc%)": "21.6",
+    "Sign (Acc%)": "50.0",
+    "Comparison (Acc%)": "25.0",
+    "Ranking (τ)": "-0.006",
+    "Acidity (Acc%)": "71.0"
+  }
+]

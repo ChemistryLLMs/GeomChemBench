@@ -1,0 +1,44 @@
+defaults:
+  - model: qwen3_235b
+  - _self_
+
+hydra:
+  run:
+    dir: .
+  job:
+    chdir: false
+  job_logging:
+    root:
+      level: WARNING
+    loggers:
+      httpx:
+        level: WARNING
+      openai:
+        level: WARNING
+  hydra_logging:
+    root:
+      level: WARNING
+
+api:
+  base_url: ${oc.env:OPENROUTER_BASE_URL,https://openrouter.ai/api/v1}
+
+input: benchmark.json
+output: results/${model.name_safe}.json
+task: null
+limit: null
+limit_per_task: null
+delay: 0.3
+# Seconds before one request is abandoned and retried. 60 suits a hosted API;
+# a local server generating a 4096-token answer needs several minutes.
+timeout: 60
+# Requests sent at once. 1 keeps the sequential behaviour; a local vLLM server
+# batches concurrent requests, so 16-32 there cuts a full run from days to hours.
+# Neither setting changes a response, so neither is part of the cache key.
+concurrency: 1
+max_tokens: 512
+temperature: 0.0
+no_correction: false
+# true = reason, false = do not, null = send no parameter.
+# null is the default so that a run reuses the responses already cached for
+# it; set it explicitly (reasoning_enabled=false) for a model that reasons.
+reasoning_enabled: null

@@ -1,0 +1,1169 @@
+# Models of the two trend experiments, served locally with vLLM on cHARISMa
+# and scored on the full benchmark (5000 questions per task):
+#
+#   size  accuracy against parameter count within one release, Qwen3.5
+#         (dense models fitted; the two MoE models plotted apart)
+#   date  accuracy against release date, ~24-72B open instruct models from
+#         several vendors, 2023-2026
+#
+# Thinking is switched off in the chat template for every hybrid model, the
+# "reasoning off" condition the system prompts ask for. Entries with run: false
+# were scored earlier by their own scripts and are listed for the analysis.
+#
+# Decoding. Every new run is plain greedy decoding: temperature 0 from the
+# runner, and vLLM started with --generation-config vllm so that no model's
+# generation_config.json adds sampling defaults of its own. At temperature 0
+# the only such default that acts is repetition_penalty, which Qwen1.5/2/2.5-72B
+# set to 1.05 and no other model here sets -- the already-run Qwen3.8-27B and
+# Qwen3-235B-2507 set only temperature/top_p/top_k -- so the new runs decode
+# exactly as those did (cluster/trend_config.py vllm_args).
+#
+# Chat templates. Every model is served with the chat template of its Hugging
+# Face tokenizer files; Mixtral is told so explicitly (--tokenizer-mode hf),
+# since vLLM would otherwise switch to Mistral's own tokenizer and request
+# format. The exception is Mistral-Small-24B, served in Mistral's own mode: its
+# Hugging Face files cannot be served as published (see its entry).
+#
+# Storage. The weights of the run: true models (~1.5 TB in all) go to an
+# hpc-workspace on /scratch, not to the shared home quota: model_dir is taken
+# relative to $MODEL_ROOT, or to `ws_find chembench_models`
+# (cluster/trend_pipeline.sh allocates it and keeps it within its budget). The
+# run: false models keep the ~/models paths their runs used.
+#
+# Sources. release_date is the Hugging Face repo creation date (the Hub API's
+# createdAt), not the vendor's announcement; params_b is the total parameter
+# count in billions from the Hub's safetensors metadata, active_params_b the
+# vendor's figure for MoE models; context_len is the native context from
+# config.json. The values were collected for the experiment brief (2026-10).
+# text_params_b, for the multimodal Qwen3.5/3.6/3.8 models only, is counted
+# from the tensor shapes in the checkpoints' safetensors headers (read
+# 2026-10-25): every tensor except the vision tower (names with "visual") and
+# the multi-token-prediction head (mtp.*), which vLLM does not run without
+# speculative decoding -- the parameters that write the answer. The size axis
+# of the analysis uses it; params_b stays the total.
+#
+# Read by cluster/trend_config.py, which checks every field; the slurm scripts,
+# the download script, the pipeline and scripts/trend_analysis.py all go
+# through it.
+#
+# Fields
+#   name_safe        result files, conf/model/<name_safe>.yaml, <workspace>/<name_safe>
+#   label            short name for figures and tables
+#   series           [size], [date], both, or [] for a context point (plotted, not fitted)
+#   max_model_len    vLLM context; 8192 as the earlier runs, the native 4096 where lower
+#   tensor_parallel  must divide the attention heads (and the KV heads, or be a
+#                    multiple of them); head counts are noted per entry
+#   gpus/constraint  bf16 weights take ~2 bytes per parameter, and the card needs
+#                    room for the KV cache on top: <=30B on one 80 GB card, ~33-47B
+#                    on two, ~70B and above on four of one node -- A100 (type_e)
+#                    or H200 (type_h); the H100 nodes (type_f) have only two
+#   time             per job, quoted (an unquoted 12:00:00 is a YAML integer). Every
+#                    run goes in 3-hour pieces on rocky or gpu-ef-quick (whichever
+#                    frees a GPU first), as the gpt-oss-120b run did: short jobs fit
+#                    gaps in the queue that a 20- or 30-hour one cannot, at the cost
+#                    of reloading the weights per piece. chain is how many afterany
+#                    resubmissions submit_trend.sh queues, each resuming from the
+#                    cache the last one left; trend_pipeline.sh resubmits if a chain
+#                    runs out before the run is complete
+#   merge_system_into_user  mirrors conf/model; the chat template refuses a system role
+#   gated            needs HF_TOKEN of an account that accepted the repo's terms
+#   port             only where the hash of name_safe collides with another entry
+#
+# Fine-tune pairs (series ft_pair; scripts/ft_analysis.py). A chemistry
+# fine-tune (role: ft) beside the original model it started from (role: base),
+# grouped by pair; each scored single-call on the full benchmark and, with the
+# tool harness (scripts/tool_harness.py), on the first 100 per task. Every
+# field below is optional, and absent on every model of the two trend series,
+# whose requests and cache keys these fields therefore leave untouched.
+#   pair / role      the pair id and ft | base; series must then hold ft_pair
+#   single_call      false: no single-call run (a base model kept for its tool runs only)
+#   max_tokens       the runner's answer budget (max_tokens=...), for a model that
+#                    reasons before it answers: 6144 on every task, as gpt-oss-120b
+#   reasoning_parser vLLM --reasoning-parser, which keeps the reasoning out of the
+#                    content, so that the JSON response format constrains the answer
+#                    and not the thinking; reasoning_plugin is the file that defines
+#                    a parser vLLM does not ship (--reasoning-parser-plugin)
+#   external_weights weights already on disk at model_dir, outside the workspace:
+#                    never downloaded, never deleted
+#   lora             {base, adapter, chat_template}: a LoRA adapter merged into its
+#                    base offline (cluster/merge_lora.py) and served as one model
+#   native_format    how the model's own training data wrote molecules and answers,
+#                    for the format caveat of the analysis (the prompts stay ours)
+#   tool_port        the tool harness's server port, 19010-19029
+#   tool_parser      vLLM --tool-call-parser; null when the model has no tool format,
+#                    with tools_unsupported saying why (its none condition still runs)
+#   tool_vllm_args   server arguments of the tool job only, after the registry's own
+#                    (a later flag wins): a tokenizer mode, a tool chat template
+#   tool_max_model_len  the tool job's context, 32768 by default
+#
+# Concurrency, request timeout, host memory and the weight-load wait follow from
+# the size (cluster/trend_config.py); concurrency/request_timeout/mem_gb override them.
+
+defaults:
+  partition: rocky
+  cpus_per_task: 8
+
+models:
+
+  # --- size series: Qwen3.5, one release, Qwen3_5ForConditionalGeneration ---
+  # The architecture is multimodal; the vision input is disabled as for Qwen3.8.
+
+  # Header counts, total = text + vision + mtp: 0.873 = 0.752 + 0.101 + 0.020.
+  - name_safe: qwen35_0_8b
+    label: Qwen3.5-0.8B
+    hf_id: Qwen/Qwen3.5-0.8B
+    vendor: Qwen
+    series: [size]
+    params_b: 0.9
+    text_params_b: 0.752
+    release_date: 2026-02-28
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # 2.274 = 1.882 + 0.331 + 0.061.
+  - name_safe: qwen35_2b
+    label: Qwen3.5-2B
+    hf_id: Qwen/Qwen3.5-2B
+    vendor: Qwen
+    series: [size]
+    params_b: 2.3
+    text_params_b: 1.882
+    release_date: 2026-02-28
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # 4.660 = 4.206 + 0.334 + 0.121.
+  - name_safe: qwen35_4b
+    label: Qwen3.5-4B
+    hf_id: Qwen/Qwen3.5-4B
+    vendor: Qwen
+    series: [size]
+    params_b: 4.7
+    text_params_b: 4.206
+    release_date: 2026-02-27
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+    port: 18800   # the hash of qwen35_4b collides with qwen35_0_8b (18978)
+
+  # 9.653 = 8.954 + 0.456 + 0.243.
+  - name_safe: qwen35_9b
+    label: Qwen3.5-9B
+    hf_id: Qwen/Qwen3.5-9B
+    vendor: Qwen
+    series: [size]
+    params_b: 9.7
+    text_params_b: 8.954
+    release_date: 2026-02-27
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # 56 GB of bf16 weights on one 80 GB card, as Qwen3.8-27B ran (11.5 h at
+  # concurrency 32 on an H200). 27.781 = 26.896 + 0.461 + 0.425.
+  - name_safe: qwen35_27b
+    label: Qwen3.5-27B
+    hf_id: Qwen/Qwen3.5-27B
+    vendor: Qwen
+    series: [size, date]
+    params_b: 27.8
+    text_params_b: 26.896
+    release_date: 2026-02-24
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # MoE, Qwen3_5MoeForConditionalGeneration. 72 GB of weights leave no KV cache
+  # on one 80 GB card, so two. 16 query / 2 KV heads (verified): TP 2.
+  # 35.952 = 34.661 + 0.447 + 0.845.
+  - name_safe: qwen35_35b_a3b
+    label: Qwen3.5-35B-A3B
+    hf_id: Qwen/Qwen3.5-35B-A3B
+    vendor: Qwen
+    series: [size]
+    params_b: 36.0
+    active_params_b: 3.0
+    text_params_b: 34.661
+    release_date: 2026-02-24
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 2
+    gpus: 2
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # MoE, 250 GB of bf16 weights: four GPUs of one node. 32 query / 2 KV heads
+  # (verified): TP 4, the KV heads replicated. An FP8 checkpoint exists but
+  # would break the bf16 condition. 125.086 = 122.112 + 0.451 + 2.524.
+  - name_safe: qwen35_122b_a10b
+    label: Qwen3.5-122B-A10B
+    hf_id: Qwen/Qwen3.5-122B-A10B
+    vendor: Qwen
+    series: [size]
+    params_b: 125.1
+    active_params_b: 10.0
+    text_params_b: 122.112
+    release_date: 2026-02-24
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 4
+    gpus: 4
+    constraint: type_e|type_h
+    time: "03:00:00"
+    chain: 6
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # --- date series: non-reasoning instruct models, 2023-2026 ---
+
+  # LlamaForCausalLM, 56 query / 8 KV heads: TP 2. 69 GB of weights. Native
+  # context 4096, so conf/model caps each answer budget to what the prompt
+  # leaves (max_context), and the job checks /tokenize before scoring.
+  - name_safe: yi_34b
+    label: Yi-34B
+    hf_id: 01-ai/Yi-34B-Chat
+    vendor: 01.AI
+    series: [date]
+    params_b: 34.4
+    release_date: 2023-11-22
+    context_len: 4096
+    max_model_len: 4096
+    tensor_parallel: 2
+    gpus: 2
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # LlamaForCausalLM, 64 query / 8 KV heads: TP 4. Native context 4096, capped
+  # like Yi. The repo may carry only pytorch .bin shards; the download script
+  # falls back to them, and mem_gb's default leaves room for reading them.
+  - name_safe: deepseek_67b
+    label: DeepSeek-LLM-67B
+    hf_id: deepseek-ai/deepseek-llm-67b-chat
+    vendor: DeepSeek
+    series: [date]
+    params_b: 67.0
+    release_date: 2023-11-29
+    context_len: 4096
+    max_model_len: 4096
+    tensor_parallel: 4
+    gpus: 4
+    constraint: type_e|type_h
+    time: "03:00:00"
+    chain: 6
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # MixtralForCausalLM, 32 query / 8 KV heads: TP 2, 93 GB of weights. The chat
+  # template raises on a system role, so the system prompt opens the user
+  # message instead (conf/model merge_system_into_user). Hugging Face tokenizer
+  # and template, as for every model (--tokenizer-mode hf).
+  - name_safe: mixtral_8x7b
+    label: Mixtral-8x7B
+    hf_id: mistralai/Mixtral-8x7B-Instruct-v0.1
+    vendor: Mistral AI
+    series: [date]
+    params_b: 46.7
+    active_params_b: 12.9
+    release_date: 2023-12-10
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 2
+    gpus: 2
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--tokenizer-mode", "hf"]
+    merge_system_into_user: true
+    gated: false
+    run: true
+
+  # Qwen2ForCausalLM, 64 query heads and 64 KV heads -- no grouped-query
+  # attention, so the KV cache per token is eight times Qwen2-72B's and half
+  # the usual concurrency keeps requests from queueing past the timeout.
+  - name_safe: qwen15_72b
+    label: Qwen1.5-72B
+    hf_id: Qwen/Qwen1.5-72B-Chat
+    vendor: Qwen
+    series: [date]
+    params_b: 72.3
+    release_date: 2024-01-30
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 4
+    gpus: 4
+    constraint: type_e|type_h
+    time: "03:00:00"
+    chain: 6
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+    concurrency: 32
+
+  # Qwen2ForCausalLM, 64 query / 8 KV heads: TP 4.
+  - name_safe: qwen2_72b
+    label: Qwen2-72B
+    hf_id: Qwen/Qwen2-72B-Instruct
+    vendor: Qwen
+    series: [date]
+    params_b: 72.7
+    release_date: 2024-05-28
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 4
+    gpus: 4
+    constraint: type_e|type_h
+    time: "03:00:00"
+    chain: 6
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # Qwen2ForCausalLM, 64 query / 8 KV heads: TP 4.
+  - name_safe: qwen25_72b
+    label: Qwen2.5-72B
+    hf_id: Qwen/Qwen2.5-72B-Instruct
+    vendor: Qwen
+    series: [date]
+    params_b: 72.7
+    release_date: 2024-09-16
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 4
+    gpus: 4
+    constraint: type_e|type_h
+    time: "03:00:00"
+    chain: 6
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # MistralForCausalLM, 32 query / 8 KV heads; 47 GB on one card. The one
+  # model here served in Mistral's own tokenizer mode, in both jobs. Its
+  # Hugging Face files cannot be served as they are: with tekken.json beside
+  # them transformers 5.17 loads MistralCommonBackend, which has no chat
+  # template, so even --tokenizer-mode hf fails every request (job 4454651,
+  # 2026-10-29: "default chat template is no longer allowed"); without
+  # tekken.json the tokenizer.json of this release splits text with a known
+  # wrong regex (transformers warns, fix_mistral_regex), not as the model was
+  # trained. single_vllm_args sets the mode for the single-call job;
+  # extra_vllm_args keeps hf only because the tool job, already run, is keyed
+  # by its whole argument list, which therefore stays as it was.
+  #
+  # Also the base of the ether0 pair (fine-tune pairs, below). Its tool job runs
+  # in Mistral's own tokenizer mode, where tool calls are Mistral's [TOOL_CALLS]
+  # format: the Hugging Face chat template of this release renders no tools. The
+  # three tool conditions are compared within that job.
+  - name_safe: mistral_small_24b
+    label: Mistral-Small-24B
+    hf_id: mistralai/Mistral-Small-24B-Instruct-2501
+    vendor: Mistral AI
+    series: [date, ft_pair]
+    pair: ether0
+    role: base
+    tool_port: 19010
+    tool_parser: mistral
+    tool_vllm_args: ["--tokenizer-mode", "mistral"]
+    params_b: 23.6
+    release_date: 2025-01-28
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--tokenizer-mode", "hf"]
+    single_vllm_args: ["--tokenizer-mode", "mistral"]
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # Glm4ForCausalLM, 48 query / 2 KV heads: TP 2. 65 GB of weights.
+  - name_safe: glm4_32b
+    label: GLM-4-32B
+    hf_id: zai-org/GLM-4-32B-0414
+    vendor: Zhipu AI
+    series: [date]
+    params_b: 32.6
+    release_date: 2025-04-07
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 2
+    gpus: 2
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # Qwen3ForCausalLM, 64 query / 8 KV heads: TP 2. Hybrid thinking, off.
+  - name_safe: qwen3_32b
+    label: Qwen3-32B
+    hf_id: Qwen/Qwen3-32B
+    vendor: Qwen
+    series: [date]
+    params_b: 32.8
+    release_date: 2025-04-27
+    context_len: 40960
+    max_model_len: 8192
+    tensor_parallel: 2
+    gpus: 2
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # Olmo3ForCausalLM, which vLLM 0.29 runs through its Transformers backend
+  # rather than a native implementation; TP 2 assumes 40 query / 8 KV heads.
+  - name_safe: olmo31_32b
+    label: OLMo-3.1-32B
+    hf_id: allenai/Olmo-3.1-32B-Instruct
+    vendor: Ai2
+    series: [date]
+    params_b: 32.2
+    release_date: 2025-12-10
+    context_len: 65536
+    max_model_len: 8192
+    tensor_parallel: 2
+    gpus: 2
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # Qwen3_5ForConditionalGeneration like Qwen3.5-27B, with the same tensor
+  # counts (27.781 = 26.896 + 0.461 + 0.425); thinking off, vision off.
+  - name_safe: qwen36_27b
+    label: Qwen3.6-27B
+    hf_id: Qwen/Qwen3.6-27B
+    vendor: Qwen
+    series: [date]
+    params_b: 27.8
+    text_params_b: 26.896
+    release_date: 2026-04-21
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # GraniteForCausalLM, a native dense transformer in vLLM, 32 query / 8 KV
+  # heads; 59 GB on one card. No thinking switch in the chat template.
+  - name_safe: granite42_30b
+    label: Granite-4.2-30B
+    hf_id: ibm-granite/granite-4.2-30b
+    vendor: IBM
+    series: [date]
+    params_b: 29.3
+    release_date: 2026-08-07
+    context_len: 131072
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 5
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+
+  # --- already run by their own scripts; listed for the analysis ---
+
+  # Same tensor counts as Qwen3.5-27B (27.781 = 26.896 + 0.461 + 0.425).
+  - name_safe: qwen38_27b
+    label: Qwen3.8-27B
+    hf_id: Qwen/Qwen3.8-27B
+    vendor: Qwen
+    series: [date]
+    params_b: 27.8
+    text_params_b: 26.896
+    release_date: 2026-08-05
+    context_len: 262144   # assumed as Qwen3.5/3.6; not checked
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "06:00:00"
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: false
+    model_dir: ~/models/qwen38_27b
+    port: 18765
+    script: cluster/vllm_eval_qwen38.slurm
+
+  # A context point: another family and an MoE far outside the date series'
+  # size band, served in FP8 -- plotted, never fitted. From the FP8 checkpoint
+  # (Qwen3-235B-A22B-Instruct-2507-FP8) under its OpenRouter id, hence dtype auto.
+  - name_safe: qwen3_235b
+    label: Qwen3-235B-A22B
+    hf_id: Qwen/Qwen3-235B-A22B-Instruct-2507
+    vendor: Qwen
+    series: []
+    params_b: 235.1
+    active_params_b: 22.0
+    release_date: 2025-07-21
+    context_len: 262144
+    max_model_len: 8192
+    tensor_parallel: 4
+    gpus: 4
+    constraint: type_e|type_h
+    time: "03:00:00"
+    dtype: auto
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: false
+    served_name: qwen/qwen3-235b-a22b-2507
+    model_dir: ~/models/qwen3_235b_fp8
+    port: 18767
+    script: cluster/vllm_eval_qwen3_235b.slurm
+
+  # Reasons and cannot be switched off: plotted for context, never fitted.
+  # MXFP4 checkpoint, served under its OpenRouter id.
+  - name_safe: gpt_oss_120b
+    label: gpt-oss-120b
+    hf_id: openai/gpt-oss-120b
+    vendor: OpenAI
+    series: []
+    params_b: 116.8
+    active_params_b: 5.1
+    release_date: 2025-08-04
+    context_len: 131072
+    max_model_len: 16384
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    dtype: auto
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--reasoning-parser", "openai_gptoss"]
+    merge_system_into_user: false
+    gated: false
+    run: false
+    reasoning: true
+    served_name: openai/gpt-oss-120b
+    model_dir: ~/models/gpt_oss_120b
+    port: 18766
+    script: cluster/vllm_eval_gpt_oss.slurm
+
+  # --- fine-tune pairs: a chemistry fine-tune beside the model it started from ---
+  # Single-call on the full benchmark (5000 per task) for every ft and base
+  # model; the tool harness (none / bare / rdkit, first 100 per task) for every
+  # base model, and for each fine-tune where its own chat template has a tool
+  # format -- otherwise its none condition runs and bare/rdkit are recorded as
+  # unsupported (tools_unsupported). Not fitted in either trend series.
+  # Our prompts are the standard for every model, the fine-tunes included;
+  # native_format records how each fine-tune was trained to see molecules.
+
+  # ether0 (FutureHouse) <- Mistral-Small-24B-Instruct-2501 (above, role base).
+  # A reasoning model trained with RL; it cannot be told not to think. It writes
+  # <|think_start|>...<|think_end|> then <|answer_start|>...<|answer_end|>, four
+  # added tokens that are not special, so they stay in the text. No parser vLLM
+  # ships uses them: cluster/vllm_plugins/ether0_reasoning.py defines one (vLLM's
+  # BaseThinkingReasoningParser with those two think tokens), so that the JSON
+  # response format applies after <|think_end|>; the job's smoke check fails
+  # fast unless the reasoning comes back separated and the content parses as
+  # JSON. Answer budget 6144, as gpt-oss-120b. Fallback, if the plugin cannot be
+  # loaded: reasoning_parser and max_tokens null -- JSON mode then forbids the
+  # thinking -- which changes the cache key (max_tokens) and the tool key.
+  # Weights: the 88 GB float32 checkpoint already in ~/models/ether0, served in
+  # bf16 (47 GB, one card). Its chat template renders no tools and raises on a
+  # tool message: tools unsupported.
+  - name_safe: ether0
+    label: ether0
+    hf_id: futurehouse/ether0
+    vendor: FutureHouse
+    series: [ft_pair]
+    pair: ether0
+    role: ft
+    params_b: 23.6
+    release_date: 2025-06-04
+    context_len: 32768
+    max_model_len: 16384
+    tensor_parallel: 1
+    gpus: 1
+    # Two replicas for the single-call run: one GPU ran 64 requests with its KV
+    # cache 70-100% full, ~400 answers an hour (jobs 4454099-4454100). Since
+    # 2026-10-30, at 11,237 of 55,000 answers; the cache key is unchanged.
+    data_parallel: 2
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 6
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--tokenizer-mode", "hf"]
+    merge_system_into_user: false
+    gated: false
+    run: true
+    reasoning: true
+    max_tokens: 6144
+    reasoning_parser: ether0
+    reasoning_plugin: cluster/vllm_plugins/ether0_reasoning.py
+    # Published in float32 (88 GB); served in bf16. The workspace copy is the
+    # float32 original in ~/models/ether0 cast once by cluster/convert_bf16.py,
+    # bit for bit the weights vLLM's own cast puts on the GPU, half the bytes
+    # to read. If it is gone the download fetches the float32 repo instead.
+    native_format: "SMILES in English questions; reasons in <|think_start|>...<|think_end|>, answers one molecule (SMILES) in <|answer_start|>...<|answer_end|>, no JSON"
+    tool_port: 19011
+    tools_unsupported: "its chat template renders no tools and raises on any role but system, user and assistant; no tool format is documented"
+
+  # ChemDFM-v2.0-14B and ChemDFM-R-14B (OpenDFM, AGPL-3.0) <- Qwen2.5-14B, the
+  # pretrained model; the instruct model of that base is the comparator. Both
+  # keep Qwen2.5's chat template with its <tool_call> JSON format: hermes.
+  - name_safe: qwen25_14b
+    label: Qwen2.5-14B
+    hf_id: Qwen/Qwen2.5-14B-Instruct
+    vendor: Qwen
+    series: [ft_pair]
+    pair: chemdfm
+    role: base
+    params_b: 14.8
+    release_date: 2024-09-16
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+    tool_port: 19012
+    tool_parser: hermes
+
+  # Qwen2ForCausalLM, 40 query / 8 KV heads, 48 layers.
+  - name_safe: chemdfm_v2_14b
+    label: ChemDFM-v2.0-14B
+    hf_id: OpenDFM/ChemDFM-v2.0-14B
+    vendor: OpenDFM
+    series: [ft_pair]
+    pair: chemdfm
+    role: ft
+    params_b: 14.8
+    release_date: 2025-10-26
+    context_len: 131072
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+    native_format: "plain SMILES in natural-language dialogue (domain pre-training plus instruction tuning)"
+    tool_port: 19013
+    tool_parser: hermes
+
+  # The reasoning model of the pair. It reasons only when its system prompt asks
+  # for <think> </think> and <answer> </answer> tags (model card); our system
+  # prompts ask for no reasoning, so it is run as the other models are, with
+  # thinking off. No vLLM parser could separate it anyway: <think> is not a
+  # token of the Qwen2.5 vocabulary (deepseek_r1 and qwen3 look the think
+  # tokens up by id), and a parser on text would have to be written and trusted
+  # blind. So: no reasoning parser; JSON mode forbids thinking in the single
+  # calls, and in the harness's free-form turns any thinking stays in the
+  # content, where the parser reads the JSON that ends it. Budget 6144 all the
+  # same, so that such turns are not cut short -- which also keys these runs
+  # apart from any run with the default budget.
+  - name_safe: chemdfm_r_14b
+    label: ChemDFM-R-14B
+    hf_id: OpenDFM/ChemDFM-R-14B
+    vendor: OpenDFM
+    series: [ft_pair]
+    pair: chemdfm
+    role: ft
+    params_b: 14.8
+    release_date: 2025-10-26
+    context_len: 131072
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 4
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+    reasoning: true
+    max_tokens: 6144
+    reasoning_in_content: true
+    native_format: "plain SMILES; reasons in <think>...</think> and answers in <answer>...</answer> when its reasoning system prompt asks for it"
+    tool_port: 19014
+    tool_parser: hermes
+
+  # Intern-S1-mini (Shanghai AI Lab) <- Qwen3-8B (+ InternViT-300M vision
+  # tower). InternS1ForConditionalGeneration; the tokenizer needs
+  # trust_remote_code. Its template has Qwen3's thinking switch: off
+  # (enable_thinking false), as for every hybrid model, so no reasoning parser.
+  # Tool calls in InternLM's <|action_start|><|plugin|> {"name", "parameters"}
+  # <|action_end|> format, read by cluster/vllm_plugins/intern_s1_tools.py
+  # (intern_s1_lenient): its tokenizer is a slow one, and vLLM's slow
+  # detokenizer put a space between the two tags, which vLLM's internlm parser
+  # then did not read -- both smoke tests recorded tools unsupported (jobs
+  # 4468678 and 4472035). The plugin turns those spaces off where the tool is
+  # offered. Its hashed port collides with qwen35_122b_a10b's.
+  - name_safe: qwen3_8b
+    label: Qwen3-8B
+    hf_id: Qwen/Qwen3-8B
+    vendor: Qwen
+    series: [ft_pair]
+    pair: intern_s1
+    role: base
+    params_b: 8.2
+    release_date: 2025-04-27
+    context_len: 40960
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+    tool_port: 19015
+    tool_parser: hermes
+
+  - name_safe: intern_s1_mini
+    label: Intern-S1-mini
+    hf_id: internlm/Intern-S1-mini
+    vendor: Shanghai AI Lab
+    series: [ft_pair]
+    pair: intern_s1
+    role: ft
+    params_b: 8.5
+    text_params_b: 8.2
+    release_date: 2025-08-18
+    context_len: 65536
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {enable_thinking: false}
+    extra_vllm_args: ["--trust-remote-code", "--limit-mm-per-prompt", '{"image": 0, "video": 0}']
+    merge_system_into_user: false
+    gated: false
+    run: true
+    port: 18820
+    native_format: "scientific multimodal pre-training (text, SMILES, protein sequences, images); thinking by default"
+    tool_port: 19016
+    tool_parser: intern_s1_lenient
+    tool_vllm_args: ["--tool-parser-plugin", "cluster/vllm_plugins/intern_s1_tools.py"]
+
+  # ChemLLM-7B-Chat-1.5-DPO (AI4Chem) <- InternLM2. The paper (arXiv:2402.06852,
+  # Fig. 3) starts from InternLM2-Base-7B, tunes it on general instructions to
+  # its own "InternLM2-chat", then on ChemData; it compares itself with the
+  # official InternLM2-Chat-7B, the chat model of the same base -- the
+  # comparator here. Both need trust_remote_code (the InternLM2 tokenizer).
+  # InternLM2-Chat-7B's tool format is InternLM's plugin role (system
+  # name=<|plugin|>, <|action_start|><|plugin|> ... <|action_end|>, environment
+  # name=<|plugin|>), which its Hugging Face template does not render: the tool
+  # job uses cluster/chat_templates/internlm2_tool.jinja, which renders it and is
+  # otherwise the Hugging Face template. ChemLLM's own template renders no tools
+  # and drops tool messages: tools unsupported. Both run on vLLM's older model
+  # runner: the default V2 runner calls InternLM2ForCausalLM.forward without
+  # intermediate_tensors, which vLLM 0.29's class requires (both tool jobs
+  # failed at start, 2026-10-29, jobs 4468666 and 4468670).
+  # Tokenizers (both ship the same tokenizer.model). For model_type internlm2
+  # vLLM 0.29 bypasses the remote code and builds transformers' TokenizersBackend
+  # from tokenizer.model; that one tokenizes exactly as sentencepiece itself
+  # does (checked 2026-10-29 on 1,203 strings from the questions, on SMILES and
+  # JSON), its special tokens at 92538-92543 -- unlike InternLM2's own fast
+  # tokenizer under transformers 5.17, which drops word-initial spaces and puts
+  # the special tokens past the vocabulary, but which vLLM never loads.
+  # ChemLLM (model_type internlm) gets its own slow tokenizer, which
+  # sentencepiece 0.2.2 refuses to load: piece 354 is a literal NUL character.
+  # Its copy in cluster/hf_configs/chemllm_7b (config_files) loads the model
+  # with that one piece renamed to U+2400, and then tokenizes exactly as
+  # sentencepiece does, on the same strings.
+  # InternLM2's tool calls are read by cluster/vllm_plugins/internlm2_tools.py
+  # (internlm2_lenient): vLLM's internlm parser raises on a malformed call and on
+  # a second call in one turn, and the server then answers with a 400 instead of
+  # the model's turn -- about 40% of the bare and rdkit questions of job 4469153.
+  - name_safe: internlm2_chat_7b
+    label: InternLM2-Chat-7B
+    hf_id: internlm/internlm2-chat-7b
+    vendor: Shanghai AI Lab
+    series: [ft_pair]
+    pair: chemllm
+    role: base
+    params_b: 7.7
+    release_date: 2024-01-10
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--trust-remote-code"]
+    merge_system_into_user: false
+    gated: false
+    run: true
+    tool_port: 19017
+    tool_parser: internlm2_lenient
+    tool_vllm_args: ["--chat-template", "cluster/chat_templates/internlm2_tool.jinja",
+                     "--tool-parser-plugin", "cluster/vllm_plugins/internlm2_tools.py"]
+    v1_model_runner: true
+
+  # Its config carries rope_scaling {"type": "dynamic", "base": 1000000} with no
+  # factor and no rope_theta: vLLM 0.29 refuses dynamic scaling without a factor
+  # (and would otherwise read base 10000). ChemLLM's own modeling code builds
+  # dynamic-NTK RoPE from config.rotary with base 1e6 and scaling_factor 1.0, which
+  # equals plain RoPE up to its 32768 positions -- far beyond our 8192 -- so the
+  # server is told exactly that: plain RoPE, theta 1e6. transformers 5 refuses
+  # the config while building it, before --hf-overrides could apply, and also
+  # the remote class's own default (rotary dynamic); the tokenizer loads the
+  # same config. So cluster/hf_configs/chemllm_7b replaces both files in the
+  # model directory (config_files): the same config.json with rotary
+  # {"rope_type": "default", "rope_theta": 1000000} and no rope_scaling, and
+  # configuration_internlm.py with that one default changed (2026-10-29); its
+  # tokenization_internlm.py is the slow tokenizer fixed as described above
+  # (ChemLLM has no fast one).
+  - name_safe: chemllm_7b
+    label: ChemLLM-7B-1.5
+    hf_id: AI4Chem/ChemLLM-7B-Chat-1_5-DPO
+    vendor: AI4Chem
+    series: [ft_pair]
+    pair: chemllm
+    role: ft
+    params_b: 7.7
+    release_date: 2024-04-02
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--trust-remote-code"]
+    config_files: cluster/hf_configs/chemllm_7b
+    merge_system_into_user: false
+    gated: false
+    run: true
+    native_format: "ChemData dialogues built from templates; plain SMILES in text"
+    tool_port: 19018
+    tools_unsupported: "its chat template renders no tools and drops tool messages; the authors document no tool format"
+    v1_model_runner: true
+
+  # LlaSMol-Mistral-7B (OSU NLP, CC BY 4.0) <- Mistral-7B-v0.1, the pretrained
+  # model: a LoRA adapter (r 16, alpha 16, on q/k/v/o/gate/up/down) merged into
+  # it offline (cluster/merge_lora.py, ~16 GB of RAM) and served as one model.
+  # The base has no chat template; LlaSMol's code (utils/general_prompter.py)
+  # writes "<s>[INST] {question} [/INST]" and " {answer}</s>", no system role:
+  # cluster/chat_templates/llasmol.jinja renders that (one BOS per turn, where
+  # their reference code may prepend a second), and the system prompt goes into
+  # the user message. Comparators: Mistral-7B-Instruct-v0.1 for the single
+  # calls (the instruct model of the same base, same month), v0.3 for the tool
+  # runs -- v0.1 has no function calling; v0.3 is a newer base (v0.3, extended
+  # vocabulary) of the same size, a caveat the analysis repeats.
+  - name_safe: mistral_7b_v01
+    label: Mistral-7B-v0.1
+    hf_id: mistralai/Mistral-7B-Instruct-v0.1
+    vendor: Mistral AI
+    series: [ft_pair]
+    pair: llasmol
+    role: base
+    params_b: 7.2
+    release_date: 2023-09-27
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--tokenizer-mode", "hf"]
+    merge_system_into_user: true
+    gated: false
+    run: true
+
+  # Tool runs only. Mistral's own tokenizer mode, as Mistral-Small-24B's tool job.
+  - name_safe: mistral_7b_v03
+    label: Mistral-7B-v0.3
+    hf_id: mistralai/Mistral-7B-Instruct-v0.3
+    vendor: Mistral AI
+    series: [ft_pair]
+    pair: llasmol
+    role: base
+    single_call: false
+    params_b: 7.2
+    release_date: 2024-05-22
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 2
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--tokenizer-mode", "hf"]
+    merge_system_into_user: false
+    gated: false
+    run: true
+    tool_port: 19019
+    tool_parser: mistral
+    tool_vllm_args: ["--tokenizer-mode", "mistral"]
+
+  - name_safe: llasmol_mistral_7b
+    label: LlaSMol-Mistral-7B
+    hf_id: osunlp/LlaSMol-Mistral-7B
+    vendor: OSU NLP
+    series: [ft_pair]
+    pair: llasmol
+    role: ft
+    params_b: 7.2
+    release_date: 2024-02-13
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: ["--tokenizer-mode", "hf", "--chat-template", "cluster/chat_templates/llasmol.jinja"]
+    merge_system_into_user: true
+    gated: false
+    run: true
+    lora: {base: mistralai/Mistral-7B-v0.1, adapter: osunlp/LlaSMol-Mistral-7B, chat_template: cluster/chat_templates/llasmol.jinja}
+    native_format: "SMolInstruct templates: molecules wrapped in <SMILES> </SMILES> tags, answers in task-specific tags, no system prompt"
+    tool_port: 19020
+    tools_unsupported: "tuned from a pretrained model on SMolInstruct only; its chat template has user and assistant turns, no tool format"
+
+  # ChemCraft-7B (Peking University and IDEA Research, CC BY-NC-SA 4.0) <-
+  # Qwen2.5-7B-Instruct: SFT on chemistry tool-use trajectories, then GRPO with
+  # tools in the loop (arXiv:2601.17687) -- the one fine-tune of the pairs
+  # trained to call tools. Its repo holds several checkpoints; the final RL one,
+  # rl_models/chemagent-epoch-1-lr-7e-7/global_step_300, is served, from the
+  # copy in ~/models/chemcraft (float32, 30 GB, downloaded 2026-09-18; the whole
+  # repo is ~155 GB). Qwen2ForCausalLM, 28 query / 4 KV heads, 28 layers.
+  # Qwen2.5's chat template with its <tool_call> JSON format: hermes. Its
+  # trajectories reason in plain text, then "Output: <answer> ... </answer>",
+  # with no think tags: no reasoning parser, and the task budgets of its base.
+  # release_date is the repo's creation; params_b counts this checkpoint.
+  - name_safe: qwen25_7b
+    label: Qwen2.5-7B
+    hf_id: Qwen/Qwen2.5-7B-Instruct
+    vendor: Qwen
+    series: [ft_pair]
+    pair: chemcraft
+    role: base
+    params_b: 7.6
+    release_date: 2024-09-16
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+    tool_port: 19021
+    tool_parser: hermes
+
+  - name_safe: chemcraft_7b
+    label: ChemCraft-7B
+    hf_id: OzymandisLi/ChemCraft-7B
+    vendor: PKU / IDEA
+    series: [ft_pair]
+    pair: chemcraft
+    role: ft
+    params_b: 7.6
+    release_date: 2026-04-07
+    context_len: 32768
+    max_model_len: 8192
+    tensor_parallel: 1
+    gpus: 1
+    constraint: type_e|type_f|type_h
+    time: "03:00:00"
+    chain: 3
+    partition: rocky,gpu-ef-quick
+    dtype: bfloat16
+    chat_template_kwargs: {}
+    extra_vllm_args: []
+    merge_system_into_user: false
+    gated: false
+    run: true
+    model_dir: ~/models/chemcraft/rl_models/chemagent-epoch-1-lr-7e-7/global_step_300
+    external_weights: true
+    native_format: "SMILES in English questions; reasons in plain text, calls chemistry tools in <tool_call>, answers in <answer> </answer>, no JSON"
+    tool_port: 19022
+    tool_parser: hermes

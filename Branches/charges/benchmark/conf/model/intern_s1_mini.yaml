@@ -1,0 +1,7 @@
+name: intern_s1_mini
+name_safe: intern_s1_mini
+# No response_format: none of vLLM 0.29's structured-output backends takes its
+# tokenizer (xgrammar and guidance need a fast one, outlines has no JSON-object
+# mode, lm-format-enforcer does not import under transformers 5), and the run
+# failed with a server error on every request (job 4468642, 2026-10-29).
+json_mode: false

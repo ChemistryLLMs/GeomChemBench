@@ -1,0 +1,23 @@
+hydra:
+  run:
+    dir: .
+  job:
+    chdir: false
+
+input: ../../chirality/raw_data/chiral_molecules.csv
+achiral_input: ../../chirality/raw_data/achiral_molecules.csv
+output: benchmark.json
+n_sign: 5000
+n_comparison: 5000
+n_ranking: 5000
+n_acidic: 5000
+seed: 42
+limit: null
+# charge_sign draws atoms from this |q| band and balances signs within each
+# element, so the element symbol no longer determines the answer.
+sign_band_min: 0.02
+sign_band_max: 0.15
+# Path to the released evaluation artifacts whose structures this build must
+# not reuse. A directory is read as every */benchmark/benchmark.json under it.
+# null reproduces the evaluation set itself; the 3M job points it at Branches/.
+holdout: null

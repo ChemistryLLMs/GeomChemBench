@@ -1,0 +1,21 @@
+hydra:
+  run:
+    dir: .
+  job:
+    chdir: false
+
+input: ../raw_data/chiral_molecules.csv
+achiral_input: ../raw_data/achiral_molecules.csv
+output: benchmark.json
+n_enantiomer: 5000
+n_rs: 5000
+n_convert: 5000
+n_count: 5000
+achiral_fp_limit: 50000
+seed: 42
+# Reproduces the committed artifact without materializing a 150k-entry FP index.
+limit: 30000
+# Path to the released evaluation artifacts whose structures this build must
+# not reuse. A directory is read as every */benchmark/benchmark.json under it.
+# null reproduces the evaluation set itself; the 3M job points it at Branches/.
+holdout: null
