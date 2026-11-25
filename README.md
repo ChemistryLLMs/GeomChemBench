@@ -720,11 +720,13 @@ does not get a model much further either:
 
 - On `chirality_rs`, a model that is right on every molecule without a centre and on half
   of the others scores 66.7%, which is where both the shortcut solution and the fingerprint
-  classifier stop. In the paper only Grok-4.6 is above it (95%); for the other seven
-  models the answer does not depend on the true configuration.
+  classifier stop. In the paper only Grok-4.6 (95%) and Claude Opus 5.5 (98%) are above it.
+  GPT-5.6-Luna (59%) follows the configuration with the sign inverted by a wrong convention,
+  and for the other seven models the answer does not depend on the true configuration.
 - On `chirality_enantiomer`, no model is above the shortcut solution, which only compares
-  the stereo tags of the two strings (95.6%), and the answers follow that rule even where it
-  fails.
+  the stereo tags of the two strings (95.6% on all questions, 92% on the first 100). The
+  answers of the locally served models follow that rule even where it fails. Claude Opus 5.5
+  is level with it (99 of its 100 questions) but is right on 7 of the 8 where the rule fails.
 
 ```bash
 # Run the ML baseline (all 8 tasks, ~10 min on CPU)

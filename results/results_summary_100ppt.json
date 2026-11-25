@@ -153,13 +153,47 @@
     "Acidity (Acc%)": "87.0"
   },
   {
+    "model": "codex_gpt_56_luna_low",
+    "Binary (Acc%)": "67.0",
+    "MCQ (Acc%)": "67.0",
+    "Gen. F1": "0.51",
+    "Gen. Jacc.": "0.40",
+    "Gen. Valid%": "94.6",
+    "Enantiomer (Acc%)": "93.0",
+    "CIP R/S (Acc%)": "59.0",
+    "Enant.Gen (Acc%)": "99.0",
+    "Enant.Gen Valid%": "99.0",
+    "Count (Acc%)": "79.0",
+    "Sign (Acc%)": "78.0",
+    "Comparison (Acc%)": "45.0",
+    "Ranking (τ)": "0.330",
+    "Acidity (Acc%)": "70.0"
+  },
+  {
+    "model": "claude_opus_55_high",
+    "Binary (Acc%)": "73.0",
+    "MCQ (Acc%)": "86.0",
+    "Gen. F1": "0.64",
+    "Gen. Jacc.": "0.53",
+    "Gen. Valid%": "100.0",
+    "Enantiomer (Acc%)": "99.0",
+    "CIP R/S (Acc%)": "98.0",
+    "Enant.Gen (Acc%)": "100.0",
+    "Enant.Gen Valid%": "100.0",
+    "Count (Acc%)": "100.0",
+    "Sign (Acc%)": "99.0",
+    "Comparison (Acc%)": "98.0",
+    "Ranking (τ)": "0.927",
+    "Acidity (Acc%)": "89.0"
+  },
+  {
     "model": "tier-0 (no chemistry)",
     "Binary (Acc%)": "53.4",
     "MCQ (Acc%)": "30.0",
     "Gen. F1": "0.42",
     "Gen. Jacc.": "0.29",
     "Gen. Valid%": "—",
-    "Enantiomer (Acc%)": "66.7",
+    "Enantiomer (Acc%)": "95.6",
     "CIP R/S (Acc%)": "67.0",
     "Enant.Gen (Acc%)": "100.0",
     "Enant.Gen Valid%": "—",
@@ -167,6 +201,6 @@
     "Sign (Acc%)": "50.0",
     "Comparison (Acc%)": "25.0",
     "Ranking (τ)": "-0.006",
-    "Acidity (Acc%)": "63.2"
+    "Acidity (Acc%)": "76.3"
   }
 ]
