@@ -55,6 +55,7 @@ from benchmark_runner import (  # noqa: E402
     model_request_options,
     prepare_run,
     reasoning_enabled,
+    request_timeout,
     save_output,
 )
 from benchmark_validation import (  # noqa: E402
@@ -307,7 +308,7 @@ def main(cfg: DictConfig) -> None:
         SYSTEM_PROMPTS,
         DEFAULT_SYSTEM_PROMPT,
         CORRECTION_FORMAT,
-        timeout=float(cfg.get("timeout", 60.0)),
+        timeout=request_timeout(cfg),
         reasoning_enabled=reasoning_enabled(cfg),
         **client_options(cfg),
     )

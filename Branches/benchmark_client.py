@@ -127,6 +127,17 @@ class TaskClient:
                                 4096-token enumeration budget outright, and a
                                 correction quotes only as much of the unreadable
                                 answer as leaves its own budget room.
+
+    One more is for hosted models that count their reasoning in ``max_tokens``:
+
+    ``reasoning_headroom``      tokens added to every request's ``max_tokens``,
+                                corrections included. Anthropic models bill
+                                thinking and answer against one cap, so the
+                                512-token answer budget would cut their
+                                reasoning short; Grok's reasoning was never
+                                counted against it. With the headroom the
+                                answer keeps its usual budget and the reasoning
+                                gets room of its own.
     """
 
     def __init__(
@@ -142,8 +153,10 @@ class TaskClient:
         max_context: int | None = None,
         json_mode: bool = True,
         reasoning_effort: str | None = None,
+        reasoning_headroom: int | None = None,
     ):
         self._client = OpenAI(api_key=api_key, base_url=base_url, timeout=timeout)
+        self.reasoning_headroom = reasoning_headroom
         self.system_prompts = system_prompts
         self.default_system = default_system
         self.correction_formats = correction_formats or {}
@@ -267,6 +280,8 @@ class TaskClient:
     ) -> str:
         """Call the model and return the response text. Raises on error."""
         messages = self.messages(prompt, task)
+        if self.reasoning_headroom:
+            max_tokens += self.reasoning_headroom
         if self.max_context is not None:
             max_tokens = self.fit_max_tokens(model, messages, max_tokens)
         self._local.max_tokens = max_tokens

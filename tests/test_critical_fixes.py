@@ -2484,7 +2484,8 @@ def test_timeout_and_concurrency_leave_the_cache_key_alone():
 def test_every_runner_passes_the_configured_timeout_to_its_client():
     for branch in ("tautomers", "chirality", "charges"):
         source = (ROOT / f"Branches/{branch}/benchmark/run_benchmark.py").read_text()
-        assert 'timeout=float(cfg.get("timeout", 60.0))' in source
+        # request_timeout: conf/model's timeout where a model sets one, else the run's.
+        assert "timeout=request_timeout(cfg)" in source
         config = OmegaConf.load(ROOT / f"Branches/{branch}/benchmark/conf/run.yaml")
         assert config.timeout == 60 and config.concurrency == 1
 

@@ -471,6 +471,40 @@ def test_new_options_move_the_cache_key_only_when_set():
         assert free != plain and free_config == {**plain_config, "json_mode": False}
 
 
+def test_reasoning_headroom_moves_the_cache_key_and_widens_every_request():
+    runner = _runner("chirality")
+    probe = {"sample_id": "probe.test.1", "task": "chirality_rs", "input": "q"}
+    base = {"temperature": 0.0, "max_tokens": 512, "no_correction": False}
+
+    def key(**model):
+        cfg = OmegaConf.create({**base, "model": {"name": "m", "name_safe": "m", **model}})
+        config = runner.build_inference_config(cfg, "http://x/v1")
+        return config, benchmark_cache.inference_fingerprint(probe, "m", config)
+
+    plain_config, plain = key()
+    roomy_config, roomy = key(reasoning_headroom=64000)
+    assert roomy != plain and roomy_config == {**plain_config, "reasoning_headroom": 64000}
+    # A timeout never changes a response, so it never moves the key.
+    assert key(timeout=1200)[1] == plain
+
+    client, fake = _client(reasoning_headroom=64000)
+    client.call_model("m", "QUESTION", max_tokens=512, json_mode=True, task="demo")
+    client.correction_request("m", original_prompt="QUESTION", bad_response="nonsense",
+                              task="demo", max_tokens=2048)
+    assert [call["max_tokens"] for call in fake.calls] == [64512, 66048]
+
+
+def test_the_opus_config_reasons_at_high_effort_with_room_in_every_branch():
+    for branch in BRANCHES:
+        path = ROOT / f"Branches/{branch}/benchmark/conf/model/claude_opus_55_high.yaml"
+        cfg = OmegaConf.create({"timeout": 60, "model": OmegaConf.load(path)})
+        assert benchmark_runner.client_options(cfg) == {
+            "reasoning_effort": "high", "reasoning_headroom": 64000}
+        assert benchmark_runner.request_timeout(cfg) == 1200.0
+    # Every other model keeps the run's timeout.
+    assert benchmark_runner.request_timeout(OmegaConf.create({"timeout": 60, "model": {}})) == 60.0
+
+
 def test_a_model_without_json_mode_never_asks_for_it():
     client, fake = _client(json_mode=False)
     client.call_model("m", "QUESTION", max_tokens=512, json_mode=True, task="demo")

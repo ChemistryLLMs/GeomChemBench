@@ -201,6 +201,25 @@ def reasoning_effort(cfg) -> str | None:
     return None if value is None else str(value)
 
 
+def reasoning_headroom(cfg) -> int | None:
+    """Tokens added to every request's max_tokens for reasoning, from conf/model; None adds none."""
+    value = _model_option(cfg, "reasoning_headroom")
+    return None if value is None else int(value)
+
+
+def request_timeout(cfg) -> float:
+    """Seconds before a request is abandoned: conf/model's ``timeout``, else the run's.
+
+    A model that reasons for tens of thousands of tokens needs minutes per
+    answer, and abandoning it at the run's 60 s would bill the call and retry
+    it. Not part of the cache key: it never changes a response.
+    """
+    value = _model_option(cfg, "timeout")
+    if value is None:
+        value = cfg.get("timeout", 60.0)
+    return float(value)
+
+
 def max_context(cfg) -> int | None:
     """The served context length requests must fit, from conf/model; None for no cap."""
     value = _model_option(cfg, "max_context")
@@ -229,6 +248,9 @@ def model_request_options(cfg) -> dict:
     effort = reasoning_effort(cfg)
     if effort is not None:
         options["reasoning_effort"] = effort
+    headroom = reasoning_headroom(cfg)
+    if headroom is not None:
+        options["reasoning_headroom"] = headroom
     # A digest of the server's chat template and reasoning plugin, by content
     # (cluster/trend_config.py single_call_fingerprint): set only for the models
     # served with one, so that editing the file keys new runs apart.
@@ -256,6 +278,9 @@ def client_options(cfg) -> dict:
     effort = reasoning_effort(cfg)
     if effort is not None:
         options["reasoning_effort"] = effort
+    headroom = reasoning_headroom(cfg)
+    if headroom is not None:
+        options["reasoning_headroom"] = headroom
     return options
 
 

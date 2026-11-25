@@ -1,0 +1,11 @@
+name: anthropic/claude-opus-5.5
+name_safe: claude_opus_55_high
+# Opus 5.5 always reasons; effort is the only control (its default is medium).
+reasoning_effort: high
+# Thinking counts against max_tokens on Anthropic models. 64000 on top of the
+# usual answer budget (512, or 4096 for tautomer enumeration) is above the
+# longest reasoning Grok-4.6 produced on CIP (35,911 tokens), whose reasoning
+# was never counted against max_tokens; Opus 5.5 caps output at 128,000.
+reasoning_headroom: 64000
+# Seconds per request: 64k tokens of thinking take several minutes.
+timeout: 1200
