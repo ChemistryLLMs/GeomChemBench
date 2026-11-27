@@ -21,7 +21,8 @@ print("inputs in G:", np.mean([inp[k] in gt[k] for k in ids]), "|G| median", np.
       "share |G|=2", np.mean(sizes == 2).round(3), "share >=9", np.mean(sizes >= 9).round(3))
 s100 = np.array([len(gt[k]) for k in ids[:100]]); print("first 100: |G| median", np.median(s100), "share 2", np.mean(s100 == 2))
 models = [("gpt_oss_120b", 5000), ("qwen38_27b", 5000), ("qwen3_235b", 5000), ("grok_46", 100), ("gemini_38_flash", 100),
-          ("kimi_k2", 100), ("glm_5", 100), ("deepseek_v32", 100)]
+          ("kimi_k2", 100), ("glm_5", 100), ("deepseek_v32", 100), ("claude_opus_55_high", 100),
+          ("codex_gpt_56_luna_low", 100)]
 out = {}
 for m, n in models:
     rows = [r for r in json.loads((R / f"{m}_{n}ppt.json").read_text())["results"] if r["task"] == "tautomer_enumeration"]

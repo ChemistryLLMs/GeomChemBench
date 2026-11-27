@@ -32,7 +32,7 @@ import trend_analysis as tr  # noqa: E402
 RESULTS = ROOT / "Branches/chirality/benchmark/results"
 OUT = ROOT / "output" / "trend"
 
-# The runs of Supplementary Table S13 (tab:s_rewrite), in its order.
+# The runs of the SI rewriting table (tab:s_rewrite), in its order.
 SINGLE = {"qwen25_7b": "Qwen2.5-7B", "qwen35_9b": "Qwen3.5-9B", "qwen35_27b": "Qwen3.5-27B"}
 # Labels as in panel a: "(agent)" is the Codex harness of Supplementary Section S9, at low
 # effort unless "high" is given; the others ran through OpenRouter, at the default effort

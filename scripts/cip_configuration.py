@@ -14,7 +14,7 @@ With R and S questions in equal numbers, accuracy on them is about (x + y) / 2,
 so lines parallel to x + y = 100 are lines of equal accuracy.
 
 Runs: every single call on the full benchmark (5,000 questions per task, 3,332 of
-CIP with a centre), the five API models of Table 2 and the Codex agent on the
+CIP with a centre), the API models of the main table and the Codex agent on the
 first 100 questions per task (72 with a centre), and the +Python+RDKit runs of
 main-text Table 3 on those 100. The shortcut solution of CIP (the most common label
 for each shape of the stereo tag) is drawn as a star.
@@ -73,8 +73,10 @@ PLACED = {
     "mistral_small_24b+rdkit": (0, -5, "center", "top"),
 }
 # Runs named on the figure; every other point is left unlabelled.
-NAMED = {"grok_46", "gpt_oss_120b", "gemini_38_flash", "ether0", "codex_gpt_56_luna_low",
+NAMED = {"grok_46", "claude_opus_55_high", "gpt_oss_120b", "gemini_38_flash", "ether0", "codex_gpt_56_luna_low",
          "qwen35_27b+rdkit", "qwen35_4b+rdkit", "mistral_small_24b+rdkit", "codex_gpt_56_luna_low+rdkit"}
+# Runs drawn above the others: Claude Opus 5.5 falls on the point of Qwen3.5-27B + RDKit.
+ON_TOP = {"claude_opus_55_high"}
 
 
 def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
@@ -138,6 +140,8 @@ def collect() -> list[dict]:
                      **r_shares(cip_rows(RESULTS / f"{name}_100ppt.json", 100))})
     runs.append({"run": "codex_gpt_56_luna_low", "label": "GPT-5.6-Luna (agent)", "questions": 100,
                  "kind": "reasoning", **r_shares(cip_rows(RESULTS / "codex_gpt_56_luna_low_100ppt.json", 100))})
+    runs.append({"run": "claude_opus_55_high", "label": "Claude Opus 5.5", "questions": 100,
+                 "kind": "reasoning", **r_shares(cip_rows(RESULTS / "claude_opus_55_high_100ppt.json", 100))})
     for name in TABLE3_TOOLS:
         path = RESULTS / f"{name}_tools_rdkit_100ppt.json"
         runs.append({"run": f"{name}+rdkit", "label": f"{LABELS.get(name, name)} + RDKit", "questions": 100,
@@ -208,7 +212,7 @@ def draw_on(ax, runs: list[dict], shortcut: dict) -> None:
 
     colour = {"single": NO_REASONING, "reasoning": REASONING, "tool": TOOL}
     order = {"single": 0, "reasoning": 1, "tool": 2}
-    for run in sorted(runs, key=lambda r: order[r["kind"]]):
+    for run in sorted(runs, key=lambda r: (r["run"] in ON_TOP, order[r["kind"]])):
         x, y = 100 * (1 - run["on_S"]["share"]), 100 * run["on_R"]["share"]
         if not (math.isfinite(x) and math.isfinite(y)):
             continue
